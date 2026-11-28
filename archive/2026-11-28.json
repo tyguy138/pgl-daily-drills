@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-28",
+  "name": "Pace, Shooting & Defense",
+  "summary": "Warm up the handle with stop-and-go dribbling, hit step-in jumpers, slide and contest on defense, then finish tired at the rim.",
+  "drills": [
+    {
+      "id": "daily-2026-11-28-1",
+      "name": "Stop-Start Dribble Lines",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Learn to stop on a dime and go again with the ball still alive.",
+      "steps": [
+        "Start on the baseline in a low stance with the ball in your right hand.",
+        "Dribble hard for three dribbles, then stop and keep pounding in place for two.",
+        "Go again for three dribbles. Repeat to half court.",
+        "Come back with your left hand.",
+        "Last trip, switch hands with a crossover every time you stop."
+      ],
+      "cues": [
+        "Stop low",
+        "Ball stays alive",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-11-28-2",
+      "name": "Step-In Elbow Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Step into your shot from one step back so your feet and hands arrive together.",
+      "steps": [
+        "Stand one big step behind the right elbow with the ball in your shot pocket.",
+        "Step in with your inside foot, then your outside foot, and rise into your shot.",
+        "Get your own rebound and go to the left elbow.",
+        "Alternate elbows. Count your makes out of 20.",
+        "If you make 14 or more, back up one step and keep going."
+      ],
+      "cues": [
+        "Feet then shot",
+        "Hold the follow-through",
+        "Same shot every time"
+      ]
+    },
+    {
+      "id": "daily-2026-11-28-3",
+      "name": "Shot Contest Slides",
+      "category": "DF",
+      "seconds": 180,
+      "equipment": "Nothing, or 2 cones",
+      "summary": "Slide hard, then contest a shot with a high hand without leaving your feet.",
+      "steps": [
+        "Get in a stance on one lane line.",
+        "Slide across the lane to the other line in four or five slides.",
+        "Stop, lift your high hand straight up and call out \"Shot!\" Do not jump.",
+        "Hold the contest for one count, then slide back.",
+        "Do 30 seconds on, 15 seconds rest. Repeat four rounds."
+      ],
+      "cues": [
+        "Stay low",
+        "Hand straight up",
+        "Don't leave your feet"
+      ]
+    },
+    {
+      "id": "daily-2026-11-28-4",
+      "name": "Elbow Turn Sprint Layups",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop, 1 cone",
+      "summary": "Sprint out, turn tight, and finish strong at the rim with tired legs.",
+      "steps": [
+        "Put a cone at the right elbow. Start under the rim with the ball.",
+        "Dribble hard to the cone and turn tight around it.",
+        "Attack the rim and finish with a right-hand layup.",
+        "Grab the ball and go again right away. Do six reps.",
+        "Switch the cone to the left elbow and finish left-handed. Six more reps.",
+        "Rest 30 seconds and do one more round on each side."
+      ],
+      "cues": [
+        "Tight turn",
+        "Explode to the rim",
+        "Finish soft"
+      ]
+    }
+  ]
+}
