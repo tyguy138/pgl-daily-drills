@@ -1,86 +1,87 @@
 {
-  "date": "2026-11-29",
-  "name": "Handles, Scoring & Defense",
-  "summary": "Tight handles, range-building jumpers and contact-free finishes, then a defensive footwork box to close.",
+  "date": "2026-11-30",
+  "name": "Attack Off the Dribble",
+  "summary": "Wake up your handle, then score off the bounce with pull-ups and off-hand finishes, and close with layup sprints that test you tired.",
   "drills": [
     {
-      "id": "daily-2026-11-29-1",
-      "name": "Tight Box Dribbles",
+      "id": "daily-2026-11-30-1",
+      "name": "Low-High Dribble Switches",
       "category": "BH",
       "seconds": 180,
-      "equipment": "1 ball, 4 cones",
-      "summary": "Keep the ball alive in a small space with quick, low dribbles.",
+      "equipment": "1 ball",
+      "summary": "Change dribble height on command to control the ball at any speed.",
       "steps": [
-        "Set 4 cones in a box about one big step wide.",
-        "Stay in the box and pound crossovers for 30 seconds.",
-        "Switch to between-the-legs for 30 seconds, then behind-the-back.",
-        "Step one foot out of the box and back on every move.",
-        "Finish with 30 seconds of any combo, weak hand first."
+        "Get in a low stance with the ball in your right hand.",
+        "Pound three low dribbles at knee height.",
+        "Pop up to three high dribbles at hip height.",
+        "Cross over and repeat with your left hand.",
+        "Keep switching for the full time without stopping."
       ],
       "cues": [
-        "Stay low",
         "Eyes up",
-        "Quick hands"
+        "Pound it hard",
+        "Stay in stance"
       ]
     },
     {
-      "id": "daily-2026-11-29-2",
-      "name": "Ladder Distance Makes",
+      "id": "daily-2026-11-30-2",
+      "name": "Two-Dribble Wing Pull-Ups",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball, hoop",
-      "summary": "Build range one step at a time, earning every step back with a make.",
+      "equipment": "1 ball, 2 cones",
+      "summary": "Get to your spot in two dribbles and rise into a balanced jumper.",
       "steps": [
-        "Start 5 feet in front of the rim.",
-        "Make 2 in a row, then take one big step back.",
-        "Miss twice in a row and move one step in.",
-        "Keep going until you reach the three-point line.",
-        "If you get there, work back in the same way."
+        "Place a cone on each wing at the three-point line.",
+        "Start at the right cone and take two hard dribbles toward the elbow.",
+        "Stop on balance, square up and shoot.",
+        "Get your rebound and go to the left cone.",
+        "Alternate sides and count your makes."
       ],
       "cues": [
-        "Same shot",
-        "Legs first",
+        "Hard two dribbles",
+        "Stop on balance",
         "Hold the finish"
       ]
     },
     {
-      "id": "daily-2026-11-29-3",
-      "name": "Reach-Around Rim Finishes",
+      "id": "daily-2026-11-30-3",
+      "name": "Off-Hand Glass Finishes",
       "category": "FN",
-      "seconds": 240,
-      "equipment": "1 ball, hoop, 1 cone",
-      "summary": "Finish away from a shot blocker by carrying the ball wide and long.",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Build a reliable finish with your weak hand off the backboard.",
       "steps": [
-        "Put a cone in the middle of the lane as the shot blocker.",
-        "Drive from the wing and gather to the side of the cone.",
-        "Swing the ball away from the cone and reach long to the glass.",
-        "Finish with the hand farthest from the cone.",
-        "Go 5 from each wing, then switch to the baseline side."
+        "Start at the left block if you are right-handed, right block if left-handed.",
+        "Take one dribble with your weak hand toward the rim.",
+        "Lay it high off the square with your weak hand.",
+        "Catch it and step back out to the block.",
+        "Do 10 makes, then move out to the wing and drive in for 10 more."
       ],
       "cues": [
-        "Ball away",
-        "Reach long",
-        "Soft off glass"
+        "Weak hand only",
+        "High off glass",
+        "Knee up"
       ]
     },
     {
-      "id": "daily-2026-11-29-4",
-      "name": "Four-Corner Defensive Box",
-      "category": "DF",
-      "seconds": 180,
-      "equipment": "4 cones",
-      "summary": "Slide, drop, close out and sprint around a box to train every defensive movement.",
+      "id": "daily-2026-11-30-4",
+      "name": "Four-Line Layup Sprints",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Sprint, touch a line and score a layup every rep while your legs get tired.",
       "steps": [
-        "Set 4 cones in a box about 4 big steps apart.",
-        "Slide right to the first cone in a low stance.",
-        "Backpedal to the next cone, then close out with short choppy steps.",
-        "Sprint to the last cone and drop back into your stance.",
-        "Rest 15 seconds after each lap and switch directions."
+        "Start under the rim with the ball.",
+        "Speed dribble to the free throw line extended and back, then make a layup.",
+        "Speed dribble to half court and back, then make a layup.",
+        "Speed dribble to the far free throw line extended and back, then make a layup.",
+        "Speed dribble to the far baseline and back, then make a layup.",
+        "Rest 30 seconds and repeat for the full time."
       ],
       "cues": [
-        "Butt down",
-        "Chop your feet",
-        "Hands active"
+        "Push the pace",
+        "Finish strong",
+        "Breathe and go"
       ]
     }
   ]
