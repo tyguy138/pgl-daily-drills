@@ -1,435 +1,440 @@
 {
-  "week": "2026-11-23",
+  "week": "2026-11-30",
   "workouts": [
     {
       "id": "daily-handles",
-      "summary": "Rock defenders with between-the-legs rhythm, snap the ball back on crossovers, then chain five moves at game speed with your eyes up.",
+      "summary": "Pull the ball back and forth, sell fakes with your shoulders, and chain double crosses at game speed with your eyes up.",
       "drills": [
         {
-          "id": "week-2026-11-23-daily-handles-1",
-          "name": "Rocker Between-the-Legs",
+          "id": "week-2026-11-30-daily-handles-1",
+          "name": "One-Hand Push-Pull Dribbles",
           "category": "BH",
           "seconds": 180,
           "equipment": "1 ball",
-          "summary": "Rock your weight front to back and push the ball through your legs on time.",
+          "summary": "Push the ball out in front and pull it back without losing control.",
           "steps": [
-            "Start in a staggered stance with your right foot forward.",
-            "Rock your weight forward, then back, as you dribble through your legs.",
-            "Keep the ball below your knees the whole time.",
-            "Go 45 seconds, then switch your front foot and repeat.",
-            "Finish by adding a hard first step out of every third rep."
+            "Get in a low stance with the ball in your right hand.",
+            "Push the dribble forward, then pull it back to your hip.",
+            "Keep it hard and below your waist.",
+            "Go 45 seconds per hand, twice through."
           ],
           "cues": [
             "Eyes up",
-            "Rock and push",
+            "Hand on top",
             "Stay low"
           ]
         },
         {
-          "id": "week-2026-11-23-daily-handles-2",
-          "name": "Snatch-Back Crossovers",
+          "id": "week-2026-11-30-daily-handles-2",
+          "name": "In-and-Out Shoulder Fakes",
           "category": "BH",
-          "seconds": 240,
+          "seconds": 210,
           "equipment": "1 ball",
-          "summary": "Cross over hard, then pull the ball straight back before a defender can reach.",
+          "summary": "Fake the crossover with your shoulder and hand, then keep the ball on the same side.",
           "steps": [
-            "Take two hard dribbles forward at 75% speed.",
-            "Cross the ball low and quick to your other hand.",
-            "Snatch the ball back toward your back hip with one dribble.",
-            "Explode forward again and cross back the other way.",
-            "Work the length of the driveway and back, then go to game speed."
+            "Start at the bottom of the driveway in a low stance.",
+            "Ride the ball in toward your body, then push it back out.",
+            "Dip your inside shoulder to sell the fake.",
+            "Take two hard dribbles forward after each fake.",
+            "Switch hands every trip."
           ],
           "cues": [
-            "Cross low",
-            "Snatch it back",
-            "Then explode"
+            "Sell the shoulder",
+            "Ride the ball",
+            "Then go"
           ]
         },
         {
-          "id": "week-2026-11-23-daily-handles-3",
-          "name": "Five-Move Finish Chains",
+          "id": "week-2026-11-30-daily-handles-3",
+          "name": "Double-Cross Escape Reps",
           "category": "BH",
           "seconds": 240,
           "equipment": "1 ball",
-          "summary": "String five moves together without stopping, then attack the garage line at full speed.",
+          "summary": "Hit two quick crossovers, then explode out with a long first step.",
           "steps": [
-            "Pick a chain: pound, cross, between, behind, hesitation.",
-            "Do the chain standing in place with your eyes on a spot on the garage.",
-            "Add a hard drive of three dribbles after the last move.",
-            "Walk back and repeat, starting with your weak hand.",
-            "Make up a new chain each minute and go full speed."
+            "Walk the first three reps to get the hands clean.",
+            "Cross right to left, then right again fast.",
+            "Keep both crosses low and tight to your knees.",
+            "Push out with a long step and two hard dribbles.",
+            "Speed it up to game speed once it is clean.",
+            "Start with the left hand for the second half."
           ],
           "cues": [
-            "No stopping",
-            "Eyes on spot",
-            "Finish fast"
+            "Low and quick",
+            "Eyes up",
+            "Long first step"
           ]
         }
       ]
     },
     {
       "id": "guard-iq",
-      "summary": "Study film to count fast-break numbers, see how drives create kick-out shots, and watch the ball swing to an open shooter.",
+      "summary": "Study film like a point guard this week: grade shots, track transition defense and find the gaps in a zone.",
       "drills": [
         {
-          "id": "week-2026-11-23-guard-iq-1",
-          "name": "Film: Count the Break",
+          "id": "week-2026-11-30-guard-iq-1",
+          "name": "Film: Grade Every Shot",
           "category": "IQ",
           "seconds": 600,
           "equipment": "Game film on a phone or laptop",
-          "summary": "Count the attackers and defenders on every fast break and judge the guard's choice.",
+          "summary": "Decide if every shot was a good shot for that player at that moment.",
           "steps": [
-            "Watch 10 minutes of game film and watch transition after steals and long rebounds.",
-            "Pause as the ball crosses half court and count: 2-on-1, 3-on-2 or even.",
-            "Say out loud what the ball handler should do: attack, pass or pull it out.",
-            "Play it and see if they made the right call.",
+            "Watch 10 minutes of game film and watch every shot.",
+            "Pause after each shot and say: good, okay or bad.",
+            "Say why: open or contested, time on the clock, who shot it.",
+            "Ask what a better pass would have been on bad shots.",
             "Write one or two takeaways in your notebook."
           ],
           "cues": [
-            "Count the numbers",
-            "Call it first",
-            "Then check"
+            "Good, okay, bad",
+            "Say why",
+            "Better option?"
           ]
         },
         {
-          "id": "week-2026-11-23-guard-iq-2",
-          "name": "Film: Drive and Kick Spacing",
+          "id": "week-2026-11-30-guard-iq-2",
+          "name": "Film: Get Back and Match Up",
           "category": "IQ",
           "seconds": 600,
           "equipment": "Game film on a phone or laptop",
-          "summary": "Watch where shooters move when a teammate drives to the rim.",
+          "summary": "Watch how a team gets back on defense after a miss or a make.",
           "steps": [
-            "Watch 10 minutes of game film and watch the players without the ball on every drive.",
-            "Pause when the driver reaches the paint.",
-            "Say where each shooter went: corner, wing or slot.",
-            "Point to the defender who left their player to help.",
+            "Watch 10 minutes of game film and watch transition defense.",
+            "After each change of possession, find who sprints back first.",
+            "Pause and say who is guarding the ball and who has the rim.",
+            "Spot any mismatch or open player and say it out loud.",
             "Write one or two takeaways in your notebook."
           ],
           "cues": [
-            "Watch the shooters",
-            "Find the helper",
-            "Who's open?"
+            "Who stops ball?",
+            "Who has rim?",
+            "Find the mismatch"
           ]
         },
         {
-          "id": "week-2026-11-23-guard-iq-3",
-          "name": "Film: Swing-Swing Ball Movement",
+          "id": "week-2026-11-30-guard-iq-3",
+          "name": "Film: Zone Offense Gaps",
           "category": "IQ",
           "seconds": 600,
           "equipment": "Game film on a phone or laptop",
-          "summary": "See how quick passes around the arc beat a defense that is out of position.",
+          "summary": "Find the seams in a zone and see how guards attack them.",
           "steps": [
-            "Watch 10 minutes of game film and watch every possession with two or more quick passes.",
-            "Pause after each pass and say which defender is late.",
-            "Count how many passes it took to get an open shot.",
-            "Notice who held the ball too long and killed the advantage.",
+            "Find a game where one team plays zone.",
+            "Watch 10 minutes of game film and watch the gaps between defenders.",
+            "Pause when a guard dribbles into a gap and say who has to help.",
+            "Say where the open pass is when two defenders step up.",
             "Write one or two takeaways in your notebook."
           ],
           "cues": [
-            "Count the passes",
-            "Spot the late defender",
-            "Don't hold it"
+            "Split two defenders",
+            "Who helps?",
+            "Find the open man"
           ]
         }
       ]
     },
     {
       "id": "score-the-rim",
-      "summary": "Finish off the glass with your weak hand, add soft scoops and spin-backs, and attack the rim out of a crossover.",
+      "summary": "Soft finger rolls, balanced jump stops, patient pivots and split finishes with both hands.",
       "drills": [
         {
-          "id": "week-2026-11-23-score-the-rim-1",
-          "name": "Weak-Hand Wing Finishes",
+          "id": "week-2026-11-30-score-the-rim-1",
+          "name": "Glass Spot Finger Rolls",
           "category": "FN",
-          "seconds": 180,
+          "seconds": 150,
           "equipment": "1 ball, hoop",
-          "summary": "Score off the glass from the wing using only your weak hand.",
+          "summary": "Roll the ball high off the glass with a soft touch.",
           "steps": [
-            "Start on the wing on your weak-hand side.",
-            "Take one hard dribble with your weak hand and step into a two-step finish.",
-            "Lay it high off the top corner of the box.",
-            "Rebound, go back out and repeat.",
-            "After 90 seconds, switch to the other wing using that weak hand on the reverse side."
+            "Start one big step off the right block.",
+            "Take one dribble and finish with a right-hand finger roll.",
+            "Lift the ball high and let it roll off your fingertips.",
+            "Rebound and go to the left side with the left hand.",
+            "Keep alternating sides."
           ],
           "cues": [
-            "Weak hand only",
+            "Soft fingers",
             "High off glass",
-            "Knee up"
+            "Both hands"
           ]
         },
         {
-          "id": "week-2026-11-23-score-the-rim-2",
-          "name": "Underhand Scoop Finishes",
+          "id": "week-2026-11-30-score-the-rim-2",
+          "name": "Two-Foot Jump Stop Finishes",
           "category": "FN",
           "seconds": 180,
           "equipment": "1 ball, hoop",
-          "summary": "Use a soft underhand scoop to finish around a big defender's reach.",
+          "summary": "Drive, land balanced on two feet, then finish strong off the glass.",
           "steps": [
-            "Start at the top of the key.",
-            "Drive hard at the rim with two dribbles.",
-            "Gather early and extend the ball low, palm up.",
-            "Flip it softly off the glass before the shot-blocker arrives.",
-            "Alternate sides of the rim each rep."
+            "Start at the wing with the ball.",
+            "Attack the rim with two hard dribbles.",
+            "Land on two feet in the paint with the ball at your chin.",
+            "Go straight up and finish off the glass.",
+            "Alternate wings and finishing hands."
           ],
           "cues": [
-            "Palm up",
-            "Soft touch",
-            "Finish early"
+            "Land balanced",
+            "Chin the ball",
+            "Straight up"
           ]
         },
         {
-          "id": "week-2026-11-23-score-the-rim-3",
-          "name": "Crossover Rim Attacks",
+          "id": "week-2026-11-30-score-the-rim-3",
+          "name": "Inside Pivot Up-Fakes",
+          "category": "FN",
+          "seconds": 180,
+          "equipment": "1 ball, hoop",
+          "summary": "Jump stop, show the shot, pivot and finish on the other side.",
+          "steps": [
+            "Drive from the slot and jump stop in the lane.",
+            "Sell an up-fake with the ball high.",
+            "Pivot through toward the basket.",
+            "Finish with the hand away from the imaginary defender.",
+            "Do both directions."
+          ],
+          "cues": [
+            "Sell the fake",
+            "Stay low",
+            "Then finish"
+          ]
+        },
+        {
+          "id": "week-2026-11-30-score-the-rim-4",
+          "name": "Cone Gap Split Finishes",
           "category": "BH",
-          "seconds": 180,
-          "equipment": "1 ball, hoop",
-          "summary": "Beat an imaginary defender with a crossover and get downhill to the rim.",
-          "steps": [
-            "Start at the three-point line on the wing.",
-            "Jab toward one side, then cross over low to the other hand.",
-            "Take a long first step past your imaginary defender.",
-            "Get to the rim in two dribbles or less and finish.",
-            "Alternate wings and directions each rep."
-          ],
-          "cues": [
-            "Cross low",
-            "Long first step",
-            "Two dribbles max"
-          ]
-        },
-        {
-          "id": "week-2026-11-23-score-the-rim-4",
-          "name": "Spin-Back Lane Finishes",
-          "category": "FN",
           "seconds": 240,
-          "equipment": "1 ball, hoop",
-          "summary": "Spin off a defender in the lane and finish with either hand at game speed.",
+          "equipment": "1 ball, 2 cones, hoop",
+          "summary": "Split two cones at speed and finish before help arrives.",
           "steps": [
-            "Drive from the elbow toward the block.",
-            "Plant your inside foot and spin back toward the middle, keeping the ball tight.",
-            "Finish with the hand farthest from the defender.",
-            "Work both elbows and both spin directions.",
-            "Go game speed once the spin is clean."
+            "Set two cones a step apart at the free-throw line.",
+            "Start at half court and attack the gap.",
+            "Cross or hesi to split between the cones.",
+            "Get to the rim in two dribbles or less.",
+            "Finish right side with right hand, left side with left.",
+            "Go game speed once the split is clean."
           ],
           "cues": [
-            "Ball tight",
-            "Spin and see",
-            "Far hand finish"
+            "Split the gap",
+            "Low through",
+            "Finish fast"
           ]
         }
       ]
     },
     {
       "id": "shot-lab",
-      "summary": "Build shot rhythm with a dip-and-lift mid-range, catch threes off a self-pass, then pull up out of a hang dribble.",
+      "summary": "Build rhythm on one-step makes, catch flare threes and pull up out of a between-the-legs dribble.",
       "drills": [
         {
-          "id": "week-2026-11-23-shot-lab-1",
-          "name": "Dip-and-Lift Mid-Range",
+          "id": "week-2026-11-30-shot-lab-1",
+          "name": "One-Step Rhythm Makes",
           "category": "SH",
           "seconds": 180,
-          "equipment": "1 ball, hoop, rebounder optional",
-          "summary": "Dip the ball to your hip on the catch and lift it into one smooth shot.",
+          "equipment": "1 ball, hoop",
+          "summary": "Step into every shot with the same rhythm from short range.",
           "steps": [
-            "Start at the right elbow with the ball in your hands.",
-            "Dip the ball to your shooting hip as you bend your knees.",
-            "Lift the ball and shoot in one motion, holding your follow-through.",
-            "Make 5, then move to the free-throw line and the left elbow.",
-            "Keep rotating spots until time is up."
+            "Start 8 feet from the rim straight on.",
+            "Hold the ball, step in with your inside foot, then shoot.",
+            "Hold your follow-through until the ball lands.",
+            "Make 5, then move to the left and right elbows."
           ],
           "cues": [
-            "Dip and lift",
-            "One motion",
+            "Step and shoot",
+            "Same rhythm",
             "Hold it"
           ]
         },
         {
-          "id": "week-2026-11-23-shot-lab-2",
-          "name": "Spin-Pass Catch Threes",
+          "id": "week-2026-11-30-shot-lab-2",
+          "name": "Five-Spot Flare Catches",
           "category": "SH",
           "seconds": 240,
           "equipment": "1 ball, hoop, rebounder optional",
-          "summary": "Toss a spin pass to yourself and catch it ready to shoot a three.",
+          "summary": "Drift away from the paint, catch on balance and shoot.",
           "steps": [
-            "Stand a step inside the arc on the wing.",
-            "Spin the ball out in front so it bounces back to you.",
-            "Hop into the catch with your feet set and hands ready.",
-            "Shoot the three with your feet under your shoulders.",
-            "Rotate corner, wing and top on both sides."
+            "Start in the paint facing out.",
+            "Flare back to a three-point spot with your hands ready.",
+            "Catch a pass or self-toss and square up.",
+            "Shoot right away on balance.",
+            "Hit all five spots: corners, wings, top."
           ],
           "cues": [
             "Hands ready",
             "Feet set",
-            "Shoot it high"
+            "Quick release"
           ]
         },
         {
-          "id": "week-2026-11-23-shot-lab-3",
-          "name": "Hang Dribble Pull-Ups",
+          "id": "week-2026-11-30-shot-lab-3",
+          "name": "Between-Legs Into Jumpers",
           "category": "SH",
-          "seconds": 300,
-          "equipment": "1 ball, hoop, rebounder optional",
-          "summary": "Hang the dribble to freeze the defender, then rise up for a pull-up jumper.",
+          "seconds": 270,
+          "equipment": "1 ball, hoop",
+          "summary": "Hit a between-the-legs dribble and rise into a pull-up.",
           "steps": [
-            "Start at half court and push the ball at game speed.",
-            "At the three-point line, hang the dribble and lift your eyes to the rim.",
-            "Take one hard dribble to the elbow and stop on balance.",
-            "Rise straight up and shoot.",
-            "Alternate going left and right each rep."
+            "Start at the wing just inside the arc.",
+            "Hit one between-the-legs dribble.",
+            "Take one hard dribble and gather into the shot.",
+            "Rise straight up and land in the same spot.",
+            "Switch wings every 5 shots.",
+            "Go game speed once it is clean."
           ],
           "cues": [
-            "Sell the hang",
-            "Stop on balance",
-            "Straight up"
+            "Low dribble",
+            "Straight up",
+            "Land balanced"
           ]
         }
       ]
     },
     {
       "id": "lockdown",
-      "summary": "Sharpen your ready stance, turn the ball handler on every dribble, then sprint out and stop the drive with a partner.",
+      "summary": "Swing your feet on the sideline, stay down on shot fakes and pressure a live dribbler.",
       "drills": [
         {
-          "id": "week-2026-11-23-lockdown-1",
-          "name": "Sprint-Chop Ready Stances",
+          "id": "week-2026-11-30-lockdown-1",
+          "name": "Sideline Swing Step Slides",
           "category": "DF",
           "seconds": 180,
-          "equipment": "Cones",
-          "summary": "Sprint to a cone, chop your feet and land in a perfect stance.",
+          "equipment": "None",
+          "summary": "Slide, swing your hips and change direction without crossing your feet.",
           "steps": [
-            "Set two cones about 5 big steps apart.",
-            "Sprint from one cone to the other.",
-            "Chop your feet short and fast for the last two steps.",
-            "Land in stance: wide feet, low hips, hands active.",
-            "Hold for two seconds, then sprint back."
+            "Start on the sideline in a low stance.",
+            "Slide 3 steps toward the baseline.",
+            "Swing step to turn your hips and slide back the other way.",
+            "Keep your hands active and your chest up.",
+            "Work up the whole sideline and back."
           ],
           "cues": [
-            "Chop chop",
-            "Hips low",
-            "Hands active"
+            "Stay low",
+            "Don't cross feet",
+            "Hips turn"
           ]
         },
         {
-          "id": "week-2026-11-23-lockdown-2",
-          "name": "Dribbler Turn Battles",
+          "id": "week-2026-11-30-lockdown-2",
+          "name": "Partner Shot-Fake Discipline",
+          "category": "DF",
+          "seconds": 180,
+          "equipment": "1 ball, partner",
+          "summary": "Close out and stay on the floor when your partner fakes.",
+          "steps": [
+            "Partner holds the ball at the wing; you start in the paint.",
+            "Close out with short, choppy steps and a high hand.",
+            "Partner shot fakes; you stay down and keep your stance.",
+            "Partner then shoots or drives two dribbles; you contain.",
+            "Switch roles every 5 reps."
+          ],
+          "cues": [
+            "High hand",
+            "Stay down",
+            "Chop steps"
+          ]
+        },
+        {
+          "id": "week-2026-11-30-lockdown-3",
+          "name": "Half-Court Ball Pressure Duels",
           "category": "DF",
           "seconds": 240,
           "equipment": "1 ball, partner",
-          "summary": "Stay in front of a dribbler and make them change direction as many times as you can.",
+          "summary": "Pick up your partner at half court and keep them out of the paint.",
           "steps": [
-            "Your partner dribbles slowly from baseline toward half court inside the lane width.",
-            "Slide and beat them to their spot to force a turn.",
-            "Keep your chest in front of the ball and do not reach.",
-            "Count how many times you turn them by half court.",
-            "Switch roles each trip and speed it up after two rounds."
+            "Partner starts with the ball at half court.",
+            "Guard them at arm's length in a low stance.",
+            "Beat them to their spot and keep them on one side.",
+            "Rep ends at the paint, a turnover or 8 seconds.",
+            "Switch roles every rep.",
+            "Go game speed once your feet are clean."
           ],
           "cues": [
             "Beat the spot",
-            "Chest on ball",
-            "No reaching"
-          ]
-        },
-        {
-          "id": "week-2026-11-23-lockdown-3",
-          "name": "Sprint-Close Contain Duels",
-          "category": "DF",
-          "seconds": 240,
-          "equipment": "1 ball, partner",
-          "summary": "Sprint at a shooter, break down under control, then stop their drive.",
-          "steps": [
-            "Start under the rim with the ball. Your partner waits on the wing.",
-            "Pass to your partner and sprint at them.",
-            "Chop your feet with a hand high to take away the shot.",
-            "Your partner drives and you slide to stop them in three dribbles.",
-            "Switch roles every rep and play to 5 stops."
-          ],
-          "cues": [
-            "Sprint then chop",
-            "Hand high",
-            "Stay in front"
+            "Chest in front",
+            "Active hands"
           ]
         }
       ]
     },
     {
       "id": "engine",
-      "summary": "Build your engine with tempo strides, cone sprints and slide intervals, then finish with full-speed fast-break layups on short rest.",
+      "summary": "Push the pace with dribble sprints, defensive box runs and timed rim runs on short rest.",
       "drills": [
         {
-          "id": "week-2026-11-23-engine-1",
-          "name": "Quarter-Court Tempo Strides",
-          "category": "CN",
-          "seconds": 120,
-          "equipment": "None",
-          "summary": "Stride the court at building speeds to get your engine running.",
-          "steps": [
-            "Start on the baseline.",
-            "Jog to the free-throw line, run to half court, then sprint to the far baseline.",
-            "Walk back along the sideline.",
-            "Repeat until time is up, sprinting a little harder each trip."
-          ],
-          "cues": [
-            "Build it up",
-            "Tall and relaxed",
-            "Walk back"
-          ]
-        },
-        {
-          "id": "week-2026-11-23-engine-2",
-          "name": "Cone Star Sprints",
+          "id": "week-2026-11-30-engine-1",
+          "name": "Three-Quarter Court Push Repeats",
           "category": "CN",
           "seconds": 180,
-          "equipment": "5 cones",
-          "summary": "Sprint out and back to cones in a star shape around you.",
-          "steps": [
-            "Place one cone in the middle and four cones about 5 steps away in a star.",
-            "Sprint from the middle to a cone and touch it.",
-            "Backpedal to the middle, then go to the next cone.",
-            "Do all four cones, rest 15 seconds and go again."
-          ],
-          "cues": [
-            "Touch and go",
-            "Low turns",
-            "Quick back"
-          ]
-        },
-        {
-          "id": "week-2026-11-23-engine-3",
-          "name": "Lane Slide Intervals",
-          "category": "DF",
-          "seconds": 180,
-          "equipment": "None",
-          "summary": "Slide lane line to lane line in stance for short, hard bursts.",
-          "steps": [
-            "Get in stance on one lane line.",
-            "Slide to the other lane line and touch it with your hand.",
-            "Slide back without standing up.",
-            "Go 20 seconds hard, rest 10 seconds, repeat until time is up."
-          ],
-          "cues": [
-            "Don't stand up",
-            "Push off",
-            "Touch the line"
-          ]
-        },
-        {
-          "id": "week-2026-11-23-engine-4",
-          "name": "Fast-Break Finish Repeats",
-          "category": "CN",
-          "seconds": 240,
           "equipment": "1 ball",
-          "summary": "Push the ball coast to coast at full speed and finish, with almost no rest.",
+          "summary": "Push the ball three-quarters of the floor at speed and jog back.",
           "steps": [
             "Start on the baseline with the ball.",
-            "Speed dribble the full court and finish with a layup.",
-            "Grab the ball and speed dribble back for a layup on the other end.",
-            "Rest 15 seconds after each round trip.",
-            "Alternate your finishing hand each layup."
+            "Speed dribble to the far free-throw line.",
+            "Stop on balance, then jog back with the ball.",
+            "Rest 10 seconds and go again.",
+            "Switch dribble hands every rep."
           ],
           "cues": [
-            "Push it ahead",
-            "Full speed",
-            "Make it count"
+            "Push ahead",
+            "Eyes up",
+            "Stop balanced"
+          ]
+        },
+        {
+          "id": "week-2026-11-30-engine-2",
+          "name": "Cone Weave Dribble Runs",
+          "category": "CN",
+          "seconds": 180,
+          "equipment": "1 ball, 5 cones",
+          "summary": "Weave through cones at speed and sprint the rest of the floor.",
+          "steps": [
+            "Set 5 cones in a line from the baseline to half court.",
+            "Dribble through the cones using crossovers.",
+            "Sprint the dribble from half court to the far baseline.",
+            "Jog back along the sideline.",
+            "Go again with 15 seconds of rest."
+          ],
+          "cues": [
+            "Tight to cones",
+            "Then sprint",
+            "Eyes up"
+          ]
+        },
+        {
+          "id": "week-2026-11-30-engine-3",
+          "name": "Slide-Backpedal Box Runs",
+          "category": "DF",
+          "seconds": 150,
+          "equipment": "4 cones",
+          "summary": "Move around a box using every defensive movement.",
+          "steps": [
+            "Set 4 cones in a box about 5 big steps apart.",
+            "Sprint forward to cone two.",
+            "Slide right to cone three.",
+            "Backpedal to cone four and slide back to the start.",
+            "Rest 15 seconds and go the other direction."
+          ],
+          "cues": [
+            "Stay low",
+            "Quick feet",
+            "Chest up"
+          ]
+        },
+        {
+          "id": "week-2026-11-30-engine-4",
+          "name": "Twenty-Second Rim Runs",
+          "category": "CN",
+          "seconds": 210,
+          "equipment": "1 ball, hoop",
+          "summary": "Score as many full-court layups as you can in 20 seconds.",
+          "steps": [
+            "Start at one baseline with the ball.",
+            "Speed dribble the length of the floor and finish.",
+            "Grab it and go back to the other basket.",
+            "Count your makes in 20 seconds.",
+            "Rest 20 seconds and try to beat your count."
+          ],
+          "cues": [
+            "Push the pace",
+            "Finish strong",
+            "Beat your count"
           ]
         }
       ]
@@ -439,376 +444,370 @@
     "beginner": [
       {
         "id": "daily-handles",
-        "summary": "This week we control the ball at three heights, then add simple crossovers and between-the-legs moves while walking with eyes up.",
+        "summary": "Wake up your fingertips, build a steady rhythm with each hand, then cross over and freeze with your eyes up.",
         "drills": [
           {
-            "id": "week-2026-11-23-beginner-daily-handles-1",
-            "name": "Knee-to-Hip Dribble Heights",
+            "id": "week-2026-11-30-beginner-daily-handles-1",
+            "name": "Fingertip Ball Wake-Ups",
+            "category": "BH",
+            "seconds": 120,
+            "equipment": "1 ball",
+            "summary": "Get a feel for the ball with your fingertips before you dribble.",
+            "steps": [
+              "Stand tall and tap the ball fast from hand to hand in front of your face.",
+              "Move the taps down to your chest, then your waist, then your knees.",
+              "Circle the ball around your waist 10 times each way.",
+              "Finish with 20 hard dribbles with each hand, waist high."
+            ],
+            "cues": [
+              "Fingertips only",
+              "Eyes up",
+              "Quick hands"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-beginner-daily-handles-2",
+            "name": "Side Pull Rhythm Dribbles",
             "category": "BH",
             "seconds": 150,
             "equipment": "1 ball",
-            "summary": "Control the ball low, then high, with each hand.",
+            "summary": "Pull the ball forward and back at your side with one hand.",
             "steps": [
-              "Stand in an athletic stance with the ball in your right hand.",
-              "Dribble at knee height for 10 hard dribbles.",
-              "Switch to hip height for 10 dribbles.",
-              "Repeat with your left hand.",
-              "Keep your eyes on the garage or the rim the whole time."
+              "Get in a low stance with the ball at your right side.",
+              "Dribble the ball forward, then pull it back, staying on your right side.",
+              "Keep your hand on top of the ball for 30 seconds.",
+              "Switch to your left hand for 30 seconds.",
+              "Repeat both hands, a little faster each round."
             ],
             "cues": [
-              "Eyes up",
-              "Push it down",
-              "Fingers, not palm"
+              "Hand on top",
+              "Stay low",
+              "Eyes up"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-daily-handles-2",
-            "name": "Driveway Crossover Lines",
+            "id": "week-2026-11-30-beginner-daily-handles-3",
+            "name": "Crossover Freeze Stops",
             "category": "BH",
-            "seconds": 180,
+            "seconds": 150,
             "equipment": "1 ball",
-            "summary": "Walk the length of the driveway with clean, low crossovers.",
+            "summary": "Cross the ball low and quick, then stop in control.",
             "steps": [
-              "Start at one end of the driveway.",
-              "Walk forward and cross the ball from hand to hand.",
-              "Keep each crossover below your knees.",
-              "Turn at the end and walk back the same way.",
-              "Speed up a little once it feels easy."
+              "Get in a low stance and dribble in place.",
+              "Cross the ball low from right to left, then left to right.",
+              "After 5 crossovers, freeze with the ball on your hip, ready to shoot or pass.",
+              "Hold for 2 seconds, then start again.",
+              "Pick a spot on the garage door or wall and keep your eyes on it the whole time."
             ],
             "cues": [
               "Low and quick",
-              "Eyes up",
-              "Catch it soft"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-beginner-daily-handles-3",
-            "name": "Between-Legs Walk Series",
-            "category": "BH",
-            "seconds": 180,
-            "equipment": "1 ball",
-            "summary": "Step and dribble between your legs with both hands while walking.",
-            "steps": [
-              "Step forward with your left foot.",
-              "Bounce the ball between your legs from right hand to left.",
-              "Step with your right foot and go back left to right.",
-              "Walk to the end of the driveway and back.",
-              "Stop and reset if you lose the ball."
-            ],
-            "cues": [
-              "Step, then dribble",
-              "Low bounce",
-              "Eyes up"
+              "Eyes on target",
+              "Freeze strong"
             ]
           }
         ]
       },
       {
         "id": "guard-iq",
-        "summary": "This week you study how a point guard brings the ball up and how they call the play.",
+        "summary": "Watch one point guard's passing and then watch for back cuts, so you start seeing the game like a point guard.",
         "drills": [
           {
-            "id": "week-2026-11-23-beginner-guard-iq-1",
-            "name": "Film: Bringing It Up",
+            "id": "week-2026-11-30-beginner-guard-iq-1",
+            "name": "Film: Point Guard Pass Count",
             "category": "IQ",
             "seconds": 600,
             "equipment": "Game film on a phone or laptop",
-            "summary": "Watch one point guard bring the ball up the floor against pressure.",
+            "summary": "Watch one point guard and track every pass they make.",
             "steps": [
               "Watch 10 minutes of game film and follow only the point guard.",
-              "Watch each time they bring the ball past half court.",
-              "Pause when a defender picks them up and say which hand they dribble with.",
-              "Notice if they speed up, slow down or pass ahead.",
+              "Count every pass they make and note where it goes: wing, corner, post or top.",
+              "Pause after each pass and say out loud why they made it.",
+              "Notice when they hold the ball too long and what happens next.",
               "Write one or two takeaways in your notebook."
             ],
             "cues": [
-              "One player only",
-              "Pause and say it",
-              "Watch the hands"
+              "Follow one player",
+              "Say it out loud",
+              "Write it down"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-guard-iq-2",
-            "name": "Film: Point Guard's Calls",
+            "id": "week-2026-11-30-beginner-guard-iq-2",
+            "name": "Film: Back-Cut Moments",
             "category": "IQ",
             "seconds": 600,
             "equipment": "Game film on a phone or laptop",
-            "summary": "Watch how the point guard tells the team what to run.",
+            "summary": "Find the moments when a player cuts behind a defender who is overplaying.",
             "steps": [
-              "Watch 10 minutes of game film and watch the point guard after they cross half court.",
-              "Look for hand signals, pointing or yelling to teammates.",
-              "Pause after each call and say what the team does next.",
-              "Count how many times they call something.",
+              "Watch 10 minutes of game film and look for back cuts.",
+              "Watch for a defender standing in the passing lane with their hand out.",
+              "Pause when you see it and say if the offense should cut.",
+              "Check if the passer saw the cut and got them the ball.",
               "Write one or two takeaways in your notebook."
             ],
             "cues": [
-              "Watch the hands",
-              "What happens next?",
-              "Count the calls"
+              "Spot the overplay",
+              "Pause and call it",
+              "Write it down"
             ]
           }
         ]
       },
       {
         "id": "score-the-rim",
-        "summary": "This week we build soft touch close to the rim, then add one and two dribbles to finish with both hands.",
+        "summary": "Build clean layups by gathering with two hands, driving straight to the rim and using the right hand on each side.",
         "drills": [
           {
-            "id": "week-2026-11-23-beginner-score-the-rim-1",
-            "name": "Right-Left Bank Spots",
+            "id": "week-2026-11-30-beginner-score-the-rim-1",
+            "name": "Two-Hand Gather Layups",
+            "category": "FN",
+            "seconds": 120,
+            "equipment": "1 ball, hoop",
+            "summary": "Catch the ball strong with two hands before every layup.",
+            "steps": [
+              "Start on the right block, two steps from the rim.",
+              "Take one dribble, gather the ball with two hands at your chest.",
+              "Step and finish off the glass with your right hand.",
+              "Do 5 makes, then switch to the left side and left hand."
+            ],
+            "cues": [
+              "Two hands gather",
+              "Chin the ball",
+              "Soft off glass"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-beginner-score-the-rim-2",
+            "name": "Top-of-Key Straight Drives",
             "category": "FN",
             "seconds": 150,
             "equipment": "1 ball, hoop",
-            "summary": "Bank in short layups off the square with the correct hand.",
+            "summary": "Drive in a straight line from the top and finish at the rim.",
             "steps": [
-              "Stand one big step from the rim on the right side.",
-              "Step and lay it off the top corner of the square with your right hand.",
-              "Get your rebound and move to the left side.",
-              "Finish with your left hand off the glass.",
-              "Keep alternating sides until time runs out."
+              "Start at the top of the key in triple threat.",
+              "Push out with a long first step and dribble straight at the rim.",
+              "Gather, take your two steps and lay it in off the glass.",
+              "Go right side with right hand, then left side with left hand.",
+              "Get your rebound, jog back to the top and go again."
             ],
             "cues": [
-              "Top corner",
-              "Outside hand",
-              "Soft touch"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-beginner-score-the-rim-2",
-            "name": "One-Dribble Lane Layups",
-            "category": "FN",
-            "seconds": 180,
-            "equipment": "1 ball, hoop",
-            "summary": "Take one strong dribble from the lane line and finish.",
-            "steps": [
-              "Start at the block on the right side, two steps out.",
-              "Take one dribble toward the rim with your right hand.",
-              "Go right foot, left foot, and finish with your right hand.",
-              "Rebound and repeat from the left side with your left hand.",
-              "Make 5 from each side, then keep going."
-            ],
-            "cues": [
-              "One big dribble",
-              "Knee up",
-              "High off glass"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-beginner-score-the-rim-3",
-            "name": "Wing Rip-and-Go Layups",
-            "category": "FN",
-            "seconds": 180,
-            "equipment": "1 ball, hoop",
-            "summary": "Rip the ball from the wing and drive straight to a layup.",
-            "steps": [
-              "Start on the right wing in triple threat.",
-              "Rip the ball low across your body.",
-              "Drive with your right hand and take two dribbles to the rim.",
-              "Finish with your right hand off the glass.",
-              "Repeat on the left wing with your left hand."
-            ],
-            "cues": [
-              "Rip it low",
-              "Go strong",
+              "Long first step",
+              "Straight line",
               "Finish high"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-beginner-score-the-rim-3",
+            "name": "Hand-Choice Layup Rounds",
+            "category": "FN",
+            "seconds": 180,
+            "equipment": "1 ball, hoop",
+            "summary": "Use the hand farther from the defender on each side of the rim.",
+            "steps": [
+              "Start at the right wing and drive to the rim.",
+              "Finish with your right hand off the glass.",
+              "Rebound and dribble out to the left wing.",
+              "Drive and finish with your left hand off the glass.",
+              "Keep switching sides and count your makes."
+            ],
+            "cues": [
+              "Outside hand",
+              "Eyes on square",
+              "Control speed"
             ]
           }
         ]
       },
       {
         "id": "shot-lab",
-        "summary": "This week we start close with bank shots, then catch on a self-toss, then shoot off two dribbles.",
+        "summary": "Lock in your follow-through close to the rim, catch ready to shoot, then add one dribble into your shot.",
         "drills": [
           {
-            "id": "week-2026-11-23-beginner-shot-lab-1",
-            "name": "Short Bank Shot Series",
+            "id": "week-2026-11-30-beginner-shot-lab-1",
+            "name": "Hold-the-Finish Short Jumpers",
             "category": "SH",
-            "seconds": 150,
+            "seconds": 120,
             "equipment": "1 ball, hoop",
-            "summary": "Use the backboard from short angles to groove your form.",
+            "summary": "Shoot short jumpers and hold your follow-through every time.",
             "steps": [
-              "Stand on the right block, a few feet from the rim.",
-              "Shoot off the top corner of the square.",
-              "Hold your follow-through until the ball lands.",
-              "Move to the left block and repeat.",
-              "Make 5 from each side, then step back one step."
+              "Stand 4 feet in front of the rim.",
+              "Shoot with good balance and hold your finish until the ball lands.",
+              "Make 5, then take one step back.",
+              "Move around the rim to the left and right side."
             ],
             "cues": [
+              "Hold the finish",
               "Elbow in",
-              "Hold it",
-              "Hit the corner"
+              "Land balanced"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-shot-lab-2",
-            "name": "Self-Toss Catch Jumpers",
+            "id": "week-2026-11-30-beginner-shot-lab-2",
+            "name": "Hands-Ready Spot Catches",
             "category": "SH",
-            "seconds": 180,
+            "seconds": 150,
             "equipment": "1 ball, hoop, rebounder optional",
-            "summary": "Spin the ball out, catch on balance and shoot.",
+            "summary": "Show your hands and have your feet ready before the catch.",
             "steps": [
-              "Stand at the free-throw line facing the rim.",
-              "Toss the ball a few feet in front of you with backspin.",
-              "Hop to it and catch with both feet landing together.",
-              "Rise straight up and shoot.",
-              "Rebound and repeat from both elbows."
+              "Pick a spot 10-12 feet from the rim.",
+              "Show your hands as a target with knees bent.",
+              "Catch a pass from your rebounder or a self-toss with a bounce.",
+              "Shoot right away with no extra dribble.",
+              "Move to a new spot after 3 makes."
             ],
             "cues": [
               "Hands ready",
               "Feet set",
-              "Up and out"
+              "Catch and go"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-shot-lab-3",
-            "name": "Two-Dribble Middle Jumpers",
+            "id": "week-2026-11-30-beginner-shot-lab-3",
+            "name": "Dribble-Into-Rhythm Jumpers",
             "category": "SH",
             "seconds": 180,
-            "equipment": "1 ball, hoop, rebounder optional",
-            "summary": "Take two controlled dribbles and stop on balance to shoot.",
+            "equipment": "1 ball, hoop",
+            "summary": "Take one dribble and step into your shot on balance.",
             "steps": [
-              "Start on the right wing just inside the three-point line.",
-              "Take two dribbles toward the middle with your right hand.",
-              "Stop on two feet with your shoulders square.",
-              "Shoot and hold your follow-through.",
-              "Repeat from the left wing dribbling with your left hand."
+              "Start at the top of the key, facing the rim.",
+              "Take one dribble right to the elbow.",
+              "Stop on balance with your feet square to the rim.",
+              "Rise and shoot, then hold the finish.",
+              "Do 5 shots, then go to the left elbow."
             ],
             "cues": [
-              "Stop strong",
-              "Square up",
-              "Hold it"
+              "One dribble",
+              "Stop square",
+              "Up and in"
             ]
           }
         ]
       },
       {
         "id": "lockdown",
-        "summary": "This week we lock in a good stance, slide back under control, then guard a partner at a slow speed.",
+        "summary": "Build a quick, low stance, slide without crossing your feet and stay in front of a partner at half speed.",
         "drills": [
           {
-            "id": "week-2026-11-23-beginner-lockdown-1",
-            "name": "Stance Freeze Checks",
+            "id": "week-2026-11-30-beginner-lockdown-1",
+            "name": "Quick Feet Stance Chatter",
             "category": "DF",
             "seconds": 120,
             "equipment": "None",
-            "summary": "Hold a strong defensive stance and check each body part.",
+            "summary": "Stay low and keep your feet quick in a defensive stance.",
             "steps": [
-              "Get in stance: feet wide, knees bent, back flat.",
-              "Hold for 20 seconds with your hands active.",
-              "Stand up and rest for 10 seconds.",
-              "Check feet, hips, back and hands each time you drop.",
-              "Repeat until time runs out."
+              "Get in stance: feet wide, knees bent, back flat, hands out.",
+              "Chop your feet fast in place for 15 seconds.",
+              "Rest 15 seconds standing up.",
+              "Repeat, keeping your hips low each time."
             ],
             "cues": [
-              "Sit down",
-              "Chest up",
-              "Hands active"
+              "Sit low",
+              "Quick feet",
+              "Hands out"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-lockdown-2",
-            "name": "Lane Line Retreats",
+            "id": "week-2026-11-30-beginner-lockdown-2",
+            "name": "Line-to-Line Push Steps",
             "category": "DF",
             "seconds": 150,
             "equipment": "None",
-            "summary": "Drop-step and slide back down the lane line.",
+            "summary": "Slide across the lane with push steps and never cross your feet.",
             "steps": [
-              "Start at the free-throw line in your stance.",
-              "Open your hip and slide back toward the baseline at an angle.",
-              "Change direction every three slides.",
-              "Reach the baseline, jog back and go again.",
-              "Stay low the whole way."
+              "Start in stance on one lane line.",
+              "Push off your back foot and step with your lead foot.",
+              "Slide to the other lane line and touch it with your hand.",
+              "Slide back the other way.",
+              "Keep your head level the whole time."
             ],
             "cues": [
-              "Open the hip",
-              "Don't cross feet",
-              "Stay low"
+              "Push, don't hop",
+              "No crossed feet",
+              "Head level"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-lockdown-3",
-            "name": "Partner Walk-Up Contain",
+            "id": "week-2026-11-30-beginner-lockdown-3",
+            "name": "Nose-on-the-Ball Partner Shuffles",
             "category": "DF",
-            "seconds": 180,
+            "seconds": 150,
             "equipment": "1 ball, partner",
-            "summary": "Stay in front of a partner who dribbles at walking speed.",
+            "summary": "Stay in front of a partner who dribbles side to side at half speed.",
             "steps": [
-              "Your partner starts at half court with the ball.",
-              "Get in stance an arm's length away.",
-              "Partner walks and dribbles side to side toward the baseline.",
-              "Slide to keep your nose on the ball.",
-              "Switch roles after each trip down the floor."
+              "Your partner dribbles from sideline to lane line at half speed.",
+              "Stay an arm's length away in stance.",
+              "Keep your nose lined up with the ball.",
+              "Go 30 seconds, then switch roles."
             ],
             "cues": [
               "Nose on ball",
               "Arm's length",
-              "Slide, don't reach"
+              "Stay low"
             ]
           }
         ]
       },
       {
         "id": "engine",
-        "summary": "This week we build your engine with controlled strides, dribble sprints and slide-then-sprint repeats.",
+        "summary": "Build your guard engine with short runs, cone turns and quick touches, with rest between each round.",
         "drills": [
           {
-            "id": "week-2026-11-23-beginner-engine-1",
-            "name": "Baseline Jog-Stride Repeats",
+            "id": "week-2026-11-30-beginner-engine-1",
+            "name": "Half-Court Touch Runs",
             "category": "CN",
             "seconds": 120,
             "equipment": "None",
-            "summary": "Jog one way, run at 75% back, with short rest.",
+            "summary": "Run to half court and back at a steady pace.",
             "steps": [
               "Start on the baseline.",
-              "Jog to the far baseline.",
-              "Turn and stride back at 75% speed.",
-              "Rest 10 seconds and repeat.",
-              "Keep your arms pumping and breathe steady."
+              "Run to half court and touch the line with your hand.",
+              "Run back and touch the baseline.",
+              "Do 3 trips, then rest 20 seconds.",
+              "Repeat for the full time."
             ],
             "cues": [
-              "Tall and loose",
-              "Pump the arms",
-              "Breathe"
+              "Bend and touch",
+              "Steady pace",
+              "Breathe out"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-engine-2",
-            "name": "Two-Cone Dribble Sprints",
+            "id": "week-2026-11-30-beginner-engine-2",
+            "name": "Three-Cone Triangle Runs",
             "category": "CN",
             "seconds": 150,
-            "equipment": "1 ball, 2 cones",
-            "summary": "Dribble hard between two cones and jog back.",
+            "equipment": "3 cones",
+            "summary": "Run around a cone triangle and turn sharp at each cone.",
             "steps": [
-              "Set two cones about 15 steps apart.",
-              "Dribble fast to the far cone with your right hand.",
-              "Stop, turn and jog back with the ball.",
-              "Next rep, use your left hand.",
-              "Rest 10 seconds between reps."
+              "Set 3 cones in a triangle about 5 big steps apart.",
+              "Run to each cone and plant hard to turn.",
+              "Go around the triangle twice, then rest 20 seconds.",
+              "Switch direction each round."
             ],
             "cues": [
-              "Push it out",
-              "Eyes up",
-              "Stop on balance"
+              "Low turns",
+              "Plant and go",
+              "Stay balanced"
             ]
           },
           {
-            "id": "week-2026-11-23-beginner-engine-3",
-            "name": "Slide Then Sprint Repeats",
+            "id": "week-2026-11-30-beginner-engine-3",
+            "name": "Elbow-to-Elbow Quick Touches",
             "category": "CN",
-            "seconds": 180,
-            "equipment": "2 cones",
-            "summary": "Defensive slide, then turn and sprint like you're getting back.",
+            "seconds": 150,
+            "equipment": "None",
+            "summary": "Shuffle and touch each elbow as fast as you can in short bursts.",
             "steps": [
-              "Set one cone at the elbow and one at half court.",
-              "Slide from the lane line to the elbow cone.",
-              "Turn and sprint to the half-court cone.",
-              "Walk back to the start.",
-              "Repeat, sliding the other direction each time."
+              "Start at the right elbow in stance.",
+              "Shuffle to the left elbow and touch the floor.",
+              "Shuffle back and touch the right elbow.",
+              "Go hard for 20 seconds, then rest 20 seconds.",
+              "Count your touches and try to beat them each round."
             ],
             "cues": [
-              "Low slides",
-              "Turn and go",
-              "Walk to recover"
+              "Fast feet",
+              "Touch the floor",
+              "Beat your count"
             ]
           }
         ]
@@ -817,479 +816,496 @@
     "advanced": [
       {
         "id": "daily-handles",
-        "summary": "Advanced combo handles at game speed, finishing with a tired-legs round to keep your handle sharp late in games.",
+        "summary": "Combo moves at full speed with your eyes up, finishing with handles while you are tired.",
         "drills": [
           {
-            "id": "week-2026-11-23-advanced-daily-handles-1",
-            "name": "Two-Count Rhythm Changes",
+            "id": "week-2026-11-30-advanced-daily-handles-1",
+            "name": "Shuffle-Cross Rhythm Rounds",
             "category": "BH",
             "seconds": 240,
             "equipment": "1 ball",
-            "summary": "Change your dribble rhythm to break a defender's timing.",
+            "summary": "Slide side to side while you cross the ball hard and low.",
             "steps": [
-              "Pound twice hard with your right hand, then cross on the third beat.",
-              "Switch the rhythm: one soft dribble, then one hard push-cross.",
-              "Mix slow-slow-fast and fast-fast-slow patterns for 60 seconds each hand.",
-              "Finish with 60 seconds of random rhythm changes at full speed."
+              "Get in a low stance on a driveway line.",
+              "Slide three steps right while you cross the ball every step.",
+              "Slide three steps left and keep crossing.",
+              "Every fourth trip, add a between-the-legs cross.",
+              "Keep your eyes on a spot at head height the whole time."
             ],
             "cues": [
               "Eyes up",
-              "Break the beat",
-              "Hard on three"
+              "Low and hard",
+              "Feet keep moving"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-daily-handles-2",
-            "name": "Wrap-Through Counter Sets",
+            "id": "week-2026-11-30-advanced-daily-handles-2",
+            "name": "Inside-Out Hesi Drags",
             "category": "BH",
-            "seconds": 270,
+            "seconds": 240,
             "equipment": "1 ball",
-            "summary": "Chain between-the-legs into behind-the-back counters on the move.",
+            "summary": "Fake inside, hang the dribble, then drag the ball past your hip and go.",
             "steps": [
-              "Attack forward three steps, then go between the legs.",
-              "Counter right away with a behind-the-back the other way.",
-              "Explode two hard dribbles out of the counter.",
-              "Go up and back on the driveway, leading with each hand."
+              "Start at one end of the driveway at game speed.",
+              "Throw an inside-out move with your right hand.",
+              "Hesitate with a high dribble and a quick shoulder lift.",
+              "Drag the ball back low and burst three hard steps.",
+              "Jog back and repeat with your left hand.",
+              "Alternate hands every rep."
             ],
             "cues": [
-              "Ball tight",
-              "Counter fast",
-              "Low and long"
+              "Sell the fake",
+              "Drag it low",
+              "Burst out"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-daily-handles-3",
-            "name": "Clock-Face Attack Angles",
-            "category": "BH",
-            "seconds": 300,
-            "equipment": "1 ball",
-            "summary": "Attack from different angles and pick the right combo for each one.",
-            "steps": [
-              "Stand in the middle and picture a clock around you.",
-              "Call a number out loud, then attack that direction with two hard dribbles.",
-              "Use a combo move at the end: hesi-cross, in-and-out, or spin.",
-              "Retreat dribble back to the middle and call the next number.",
-              "Never call the same number twice in a row."
-            ],
-            "cues": [
-              "Call it, go",
-              "Sharp angles",
-              "Retreat, reset"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-advanced-daily-handles-4",
-            "name": "Gassed Handle Finisher",
+            "id": "week-2026-11-30-advanced-daily-handles-3",
+            "name": "Spin-Escape Pace Changes",
             "category": "BH",
             "seconds": 300,
             "equipment": "1 ball",
-            "summary": "Run your best combos while your legs are tired.",
+            "summary": "Spin out of pressure, then change speed to lose your defender.",
             "steps": [
-              "Do 20 seconds of fast high-knee dribbling in place.",
-              "Right away, do 20 seconds of your best three-move combo moving forward.",
-              "Rest 10 seconds, then repeat the round.",
-              "Keep the ball below your hip on every move, even when tired."
+              "Dribble toward a spot like a defender is cutting you off.",
+              "Plant and spin with the ball tight to your hip.",
+              "Come out of the spin slow for two dribbles.",
+              "Explode for three fast dribbles.",
+              "Next rep, spin the other way with the other hand."
             ],
             "cues": [
-              "Tired, still tight",
+              "Ball on hip",
+              "Slow then fast",
+              "Chin up"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-advanced-daily-handles-4",
+            "name": "Ninety-Second Fatigue Handles",
+            "category": "BH",
+            "seconds": 300,
+            "equipment": "1 ball",
+            "summary": "Nonstop combo moves for 90 seconds to keep your handle sharp when you are gassed.",
+            "steps": [
+              "Set your timer for 90 seconds on, 60 seconds off.",
+              "Go hard: cross, between, behind, then a hesi and three-step burst.",
+              "Turn and repeat the chain going the other way.",
+              "Never stop dribbling until the timer ends.",
+              "Do two rounds, starting with your left hand on round two."
+            ],
+            "cues": [
+              "Stay low tired",
               "Eyes up",
-              "No loose dribbles"
+              "Clean every move"
             ]
           }
         ]
       },
       {
         "id": "guard-iq",
-        "summary": "Deep film study on beating traps, reading the low man, and spotting coaching adjustments out of timeouts.",
+        "summary": "Read the game in layers this week: hunt mismatches, read both sides at once and chart one defender's habits.",
         "drills": [
           {
-            "id": "week-2026-11-23-advanced-guard-iq-1",
-            "name": "Film: Blitz Escape Routes",
+            "id": "week-2026-11-30-advanced-guard-iq-1",
+            "name": "Film: Switch Hunting",
             "category": "IQ",
             "seconds": 600,
             "equipment": "Game film on a phone or laptop",
-            "summary": "Study how guards beat a trap on the pick-and-roll.",
+            "summary": "Watch 10 minutes of game film and watch how guards find and attack mismatches after switches.",
             "steps": [
-              "Watch 10 minutes of game film and find every pick-and-roll where the defense traps the ball.",
-              "Pause when the trap arrives and say the open player out loud: roller, short roll, or weak-side shooter.",
-              "Watch how the handler escapes: retreat dribble, split, or early pass.",
-              "Note who rotates to cover the roller each time.",
-              "Write two takeaways in your notebook about beating a blitz."
+              "Pick a college or pro game and watch 10 minutes.",
+              "Watch for every switch on a screen.",
+              "Pause after each switch and say out loud who the mismatch is.",
+              "Say if the offense attacked it fast or let it go.",
+              "Write one or two takeaways in your notebook."
             ],
             "cues": [
-              "Find the 4-on-3",
-              "Pass early",
-              "Who's open?"
+              "Spot the switch",
+              "Who's mismatched?",
+              "Attack or reset"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-guard-iq-2",
-            "name": "Film: Tagger and Low Man",
+            "id": "week-2026-11-30-advanced-guard-iq-2",
+            "name": "Film: Two-Side Reads",
             "category": "IQ",
             "seconds": 600,
             "equipment": "Game film on a phone or laptop",
-            "summary": "Read several help defenders at once on every drive.",
+            "summary": "Watch 10 minutes of game film and read the ball side and the weak side at the same time.",
             "steps": [
-              "Watch 10 minutes of game film and focus on the weak-side defenders on drives.",
-              "Pause when the ball gets in the paint and name the low man and the next defender up.",
-              "Say out loud who is open if each one helps: dunker, corner, or wing.",
-              "Rewind and check if the passer made the right read.",
-              "Write two takeaways in your notebook about where the open man comes from."
+              "Watch 10 minutes of film from the wide camera angle.",
+              "On each drive, watch the ball and the weak-side defenders together.",
+              "Pause when help comes and say the open pass out loud.",
+              "Check if the ball handler saw the same thing.",
+              "Write one or two takeaways in your notebook."
             ],
             "cues": [
-              "Find the helper",
-              "Read two deep",
-              "Make the extra pass"
+              "See both sides",
+              "Who helped?",
+              "Name the pass"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-guard-iq-3",
-            "name": "Film: Timeout Adjustments",
+            "id": "week-2026-11-30-advanced-guard-iq-3",
+            "name": "Film: Defender Tendency Chart",
             "category": "IQ",
             "seconds": 600,
             "equipment": "Game film on a phone or laptop",
-            "summary": "Scout what each team changes after a timeout in a close game.",
+            "summary": "Watch 10 minutes of game film and chart one defender's habits like a scout.",
             "steps": [
-              "Watch 10 minutes of game film from the last quarter of a close game.",
-              "Before each timeout, write what the offense and defense are doing.",
-              "After the timeout, pause on the first possession and say what changed.",
-              "Note who gets the ball and which matchup each team hunts.",
-              "Write two takeaways in your notebook on how you would counter it."
+              "Pick one guard defender and follow only them for 10 minutes.",
+              "Mark in your notebook how they guard ball screens: over, under or switch.",
+              "Mark how they close out: high hands, short or flying by.",
+              "Pause after each possession and say how you would attack them.",
+              "Write your best two attack plans in your notebook."
             ],
             "cues": [
-              "What changed?",
-              "Who gets it?",
-              "Have a counter"
+              "One defender",
+              "Find the habit",
+              "Plan the attack"
             ]
           }
         ]
       },
       {
         "id": "score-the-rim",
-        "summary": "Advanced finishing with both hands off tempo changes, stride stops and tired legs.",
+        "summary": "Game-speed finishes off different feet, angles and delays, ending with a tired finishing series.",
         "drills": [
           {
-            "id": "week-2026-11-23-advanced-score-the-rim-1",
-            "name": "Off-Hand Glass Angles",
+            "id": "week-2026-11-30-advanced-score-the-rim-1",
+            "name": "Mixed-Foot Takeoff Finishes",
             "category": "FN",
             "seconds": 240,
             "equipment": "1 ball, hoop",
-            "summary": "Use the glass with your off hand from tough angles.",
+            "summary": "Finish off either foot so defenders can't time your jump.",
             "steps": [
-              "Start on the left block and finish with your left hand off the glass.",
-              "Move to the short corner, then to a steep angle near the baseline.",
-              "Hit three makes at each spot before moving.",
-              "Switch sides and use your right hand on the right side."
+              "Start at the wing and drive hard to the rim.",
+              "Finish off the normal foot, then the same-side foot next rep.",
+              "Use your right hand on the right side and left hand on the left side.",
+              "Switch wings every two reps.",
+              "Count makes and beat your score next round."
             ],
             "cues": [
-              "High off glass",
-              "Soft touch",
-              "Off hand only"
+              "Either foot",
+              "Soft off glass",
+              "Go full speed"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-score-the-rim-2",
-            "name": "Stride-Stop Counter Finishes",
+            "id": "week-2026-11-30-advanced-score-the-rim-2",
+            "name": "Shoulder-Dip Rim Turns",
             "category": "FN",
-            "seconds": 270,
+            "seconds": 240,
             "equipment": "1 ball, hoop",
-            "summary": "Stop on a 1-2 step in the lane and finish with a counter.",
+            "summary": "Dip your shoulder to turn the corner and finish tight to the rim.",
             "steps": [
-              "Drive hard from the wing to the block area.",
-              "Stop on a 1-2 stride stop with the ball chinned.",
-              "Shot fake, then finish with a step-through or a quick go-up.",
-              "Alternate wings and alternate the counter each rep."
+              "Start at the three-point line on the wing.",
+              "Attack the baseline with a low shoulder dip past an imaginary defender.",
+              "Turn the corner tight and stay close to the paint line.",
+              "Finish with the outside hand off the glass.",
+              "Repeat from the other wing."
             ],
             "cues": [
-              "Chin the ball",
-              "Sell the fake",
-              "Strong finish"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-advanced-score-the-rim-3",
-            "name": "Tempo Shift Lane Attacks",
-            "category": "FN",
-            "seconds": 270,
-            "equipment": "1 ball, hoop, 2 cones",
-            "summary": "Slow down, then explode past a cone and finish at full speed.",
-            "steps": [
-              "Set a cone at the top of the key and one at the elbow.",
-              "Dribble slow to the first cone, then hit a hesi or in-and-out.",
-              "Explode past the elbow cone and finish with the outside hand.",
-              "Switch sides each rep and change the move every time."
-            ],
-            "cues": [
-              "Slow to fast",
-              "Long first step",
+              "Dip the shoulder",
+              "Turn tight",
               "Outside hand"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-score-the-rim-4",
-            "name": "Wall-Up Burst Finishes",
+            "id": "week-2026-11-30-advanced-score-the-rim-3",
+            "name": "Gather-Delay Finishes",
             "category": "FN",
             "seconds": 300,
             "equipment": "1 ball, hoop",
-            "summary": "Sprint, attack and finish under control when you are tired.",
+            "summary": "Hold your gather a beat to let the shot-blocker go first.",
             "steps": [
-              "Start at half court and sprint-dribble to the rim for a layup.",
-              "Rebound, speed-dribble back out to half court.",
-              "Attack again with a different finish: reverse, floater or off-hand.",
-              "Keep going nonstop and count your makes.",
-              "Try to beat your total next week."
+              "Drive from the top at full speed.",
+              "Gather two-handed and hold the ball for a short beat.",
+              "Pump fake with your chin, not your feet.",
+              "Finish with either hand after the fake.",
+              "Mix in a reverse finish every third rep."
             ],
             "cues": [
-              "Under control",
-              "Eyes on the rim",
+              "Hold the beat",
+              "Let him fly",
               "Finish strong"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-advanced-score-the-rim-4",
+            "name": "Pressure Paint Finish Series",
+            "category": "FN",
+            "seconds": 300,
+            "equipment": "1 ball, hoop, 2 cones",
+            "summary": "Two-move combos into a choice of finish while the clock pushes you.",
+            "steps": [
+              "Put one cone at the elbow and one in the lane.",
+              "Hit a combo move at the elbow cone at full speed.",
+              "At the lane cone, pick a finish: floater, layup or reverse.",
+              "Get your rebound and sprint back out to start again.",
+              "Go nonstop for the whole timer and count makes."
+            ],
+            "cues": [
+              "Combo then read",
+              "Pick your finish",
+              "Sprint back"
             ]
           }
         ]
       },
       {
         "id": "shot-lab",
-        "summary": "Advanced shooting off movement and combo dribbles, ending with pressure makes on tired legs.",
+        "summary": "Clean arc, moving catches and tough pull-ups, finishing with shots on tired legs.",
         "drills": [
           {
-            "id": "week-2026-11-23-advanced-shot-lab-1",
-            "name": "Swish-Only Warm Makes",
+            "id": "week-2026-11-30-advanced-shot-lab-1",
+            "name": "Arc Window Warm-Ups",
             "category": "SH",
-            "seconds": 180,
+            "seconds": 240,
             "equipment": "1 ball, hoop",
-            "summary": "Groove your shot close in, counting only clean swishes.",
+            "summary": "Warm up with high-arc makes from five feet out to the elbows.",
             "steps": [
-              "Start one step in front of the rim and shoot one-handed.",
-              "Move back a step after three swishes in a row.",
-              "Add your guide hand once you reach the free-throw line.",
-              "Rims and banks do not count."
+              "Start five feet from the rim, straight on.",
+              "Make three shots with a high arc that drop clean.",
+              "Move back a step and repeat.",
+              "Stop at the elbow, then work back in.",
+              "Hold your follow-through every shot."
             ],
             "cues": [
-              "Hold the finish",
               "High arc",
-              "Swish only"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-advanced-shot-lab-2",
-            "name": "Curl-Cut Elbow Catches",
-            "category": "SH",
-            "seconds": 270,
-            "equipment": "1 ball, hoop, 1 cone; rebounder optional",
-            "summary": "Curl tight around a screen and shoot on the catch.",
-            "steps": [
-              "Set a cone on the block as your screen.",
-              "Start in the corner and curl tight around the cone to the elbow.",
-              "Catch a pass from your rebounder or self-toss and shoot right away.",
-              "Alternate elbows and keep your feet ready before the catch."
-            ],
-            "cues": [
-              "Tight curl",
-              "Feet ready",
-              "Shoot on time"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-advanced-shot-lab-3",
-            "name": "Two-Move Escape Jumpers",
-            "category": "SH",
-            "seconds": 300,
-            "equipment": "1 ball, hoop",
-            "summary": "Create space with a two-move combo, then rise into a jumper.",
-            "steps": [
-              "Start at the top of the key facing the rim.",
-              "Hit a two-move combo: hesi-cross or between-behind.",
-              "Rise into a pull-up from the elbow or wing.",
-              "Make three at each spot, then move around the arc."
-            ],
-            "cues": [
-              "Sell the move",
-              "Square up",
+              "Hold it",
               "Same release"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-shot-lab-4",
-            "name": "Make-Five Pressure Spots",
+            "id": "week-2026-11-30-advanced-shot-lab-2",
+            "name": "Lateral Slide Catch Threes",
             "category": "SH",
-            "seconds": 300,
-            "equipment": "1 ball, hoop; rebounder optional",
-            "summary": "Hit game-pressure threes with sprints between spots.",
+            "seconds": 240,
+            "equipment": "1 ball, hoop, rebounder optional",
+            "summary": "Slide into your catch and shoot threes with balanced feet.",
             "steps": [
-              "Pick five spots around the three-point line.",
-              "At each spot, shoot five shots and you must make three.",
-              "If you miss the target, sprint to half court and back, then retry.",
-              "Move to the next spot only after you hit three."
+              "Start at the corner three with the ball or a rebounder ready.",
+              "Slide two steps toward the wing.",
+              "Self-pass or catch on the hop and square your feet.",
+              "Shoot the three on rhythm.",
+              "Slide back the other way for the next shot."
             ],
             "cues": [
-              "Same shot",
-              "Breathe, shoot",
-              "Win the spot"
+              "Hop to catch",
+              "Square up",
+              "Rise up"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-advanced-shot-lab-3",
+            "name": "Pivot-Fake Rip Jumpers",
+            "category": "SH",
+            "seconds": 300,
+            "equipment": "1 ball, hoop",
+            "summary": "Shot fake, rip through, one hard dribble and pull up.",
+            "steps": [
+              "Catch at the wing three with a jab or shot fake.",
+              "Rip the ball low across your body.",
+              "Take one hard dribble right or left.",
+              "Pull up from the mid-range on balance.",
+              "Change the direction each rep."
+            ],
+            "cues": [
+              "Sell the shot",
+              "Rip low",
+              "Stop on balance"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-advanced-shot-lab-4",
+            "name": "Baseline Sprint Pull-Up Sets",
+            "category": "SH",
+            "seconds": 300,
+            "equipment": "1 ball, hoop",
+            "summary": "Sprint, then shoot pull-ups on tired legs.",
+            "steps": [
+              "Start on the baseline with the ball.",
+              "Sprint dribble to half court and back to the top of the key.",
+              "Pull up for a jumper at the free-throw line or three.",
+              "Get the rebound and go again right away.",
+              "Keep track of makes and try to beat it next week."
+            ],
+            "cues": [
+              "Legs under you",
+              "Same form tired",
+              "Next shot"
             ]
           }
         ]
       },
       {
         "id": "lockdown",
-        "summary": "Advanced on-ball defense: active hands, hip turns, and live contain battles against a partner.",
+        "summary": "Hip turns and cutoffs alone, then live full-court and closeout battles with a partner.",
         "drills": [
           {
-            "id": "week-2026-11-23-advanced-lockdown-1",
-            "name": "Deflection Hand Slides",
+            "id": "week-2026-11-30-advanced-lockdown-1",
+            "name": "Reverse-Run Hip Drops",
             "category": "DF",
             "seconds": 240,
             "equipment": "None",
-            "summary": "Slide at game speed with active hands swiping at the ball.",
+            "summary": "Drop your hip, run to recover, then flip back into a stance.",
             "steps": [
-              "Get in a low stance on the sideline.",
-              "Slide across the lane with your lead hand swiping up at an imaginary ball.",
-              "Your trail hand stays up to take away the pass.",
-              "Go 30 seconds hard, rest 15, repeat."
+              "Start in stance at the top of the key.",
+              "Drop-step your right hip and run three steps.",
+              "Plant and flip back into a stance facing up.",
+              "Slide two steps, then drop the other hip.",
+              "Keep going down the floor and back."
             ],
             "cues": [
-              "Low hips",
-              "Swipe up",
-              "Don't cross feet"
+              "Open the hip",
+              "Run then slide",
+              "Stay low"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-lockdown-2",
-            "name": "Hip-Turn Run-Outs",
+            "id": "week-2026-11-30-advanced-lockdown-2",
+            "name": "Ghost Drive Cutoff Reps",
             "category": "DF",
-            "seconds": 270,
-            "equipment": "None",
-            "summary": "Turn your hips and run to cut off a blow-by, then square up again.",
+            "seconds": 240,
+            "equipment": "2 cones",
+            "summary": "Beat an imaginary driver to the spot and cut off the lane.",
             "steps": [
-              "Slide three steps toward the sideline.",
-              "Open your hips and sprint three steps to beat the driver.",
-              "Stop, square up in stance, and slide back the other way.",
-              "Zig-zag the full court, then switch the starting direction."
+              "Put two cones on the baseline, one on each side of the lane.",
+              "Start in stance at the free-throw line.",
+              "On your own call, slide hard to cut off one cone.",
+              "Beat it with your chest and plant your outside foot.",
+              "Recover to the middle and go to the other cone."
             ],
             "cues": [
-              "Open the hips",
-              "Beat him there",
-              "Square up"
+              "Beat the spot",
+              "Chest first",
+              "Outside foot"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-lockdown-3",
-            "name": "Two-Closeout Contain Rounds",
+            "id": "week-2026-11-30-advanced-lockdown-3",
+            "name": "Full-Court Turn-and-Contain",
             "category": "DF",
             "seconds": 300,
             "equipment": "1 ball, partner",
-            "summary": "Close out on two shooters, then contain the drive.",
+            "summary": "Turn the dribbler full court, then contain them in the half court.",
             "steps": [
-              "Start under the rim with your partner on one wing.",
-              "Close out on the partner, then they pass back and move to the other wing.",
-              "Close out again; this time they can shoot or drive.",
-              "Contain the drive for three dribbles, then switch roles."
+              "Your partner dribbles from the baseline at game speed.",
+              "Force them to change direction at least three times.",
+              "At half court they go live to score.",
+              "Contain and contest, then switch roles.",
+              "Play every rep like a real possession."
+            ],
+            "cues": [
+              "Turn them",
+              "Nose on ball",
+              "Contest every shot"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-advanced-lockdown-4",
+            "name": "Closeout-and-Contest Stand-Offs",
+            "category": "DF",
+            "seconds": 300,
+            "equipment": "1 ball, partner",
+            "summary": "Close out under control, then guard a live shooter one-on-one.",
+            "steps": [
+              "Start under the rim with your partner on the wing.",
+              "Pass to your partner and close out with short, choppy steps.",
+              "Partner can shoot, drive or shot fake.",
+              "Contest with a high hand or stay in front on the drive.",
+              "Play to one stop, then switch roles."
             ],
             "cues": [
               "Chop your feet",
               "High hand",
-              "Stay in front"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-advanced-lockdown-4",
-            "name": "Live Spin Cutoffs",
-            "category": "DF",
-            "seconds": 300,
-            "equipment": "1 ball, partner",
-            "summary": "Cut off a live dribbler who uses spins and counters.",
-            "steps": [
-              "Partner starts at the top of the key with the ball.",
-              "They attack with a spin, crossover or hesi in a lane-wide space.",
-              "Beat them to the spot and force them to pick up the ball.",
-              "Play to a stop, a score, or 5 dribbles, then switch roles."
-            ],
-            "cues": [
-              "Beat the spin",
-              "Chest in front",
-              "Make him stop"
+              "Don't fly by"
             ]
           }
         ]
       },
       {
         "id": "engine",
-        "summary": "Advanced guard conditioning: shuttles, transition rim runs and a late-game circuit with short rest.",
+        "summary": "Short bursts with short rest, ending in a full-speed late-game circuit.",
         "drills": [
           {
-            "id": "week-2026-11-23-advanced-engine-1",
-            "name": "Fourth-Quarter Shuttle Repeats",
+            "id": "week-2026-11-30-advanced-engine-1",
+            "name": "Baseline-to-Elbow Burst Sets",
             "category": "CN",
             "seconds": 240,
-            "equipment": "Cones",
-            "summary": "Hard shuttles with short rest, like back-to-back possessions.",
+            "equipment": "None",
+            "summary": "Quick sprints to the elbows and back with short rest.",
             "steps": [
-              "Set cones at the baseline, free-throw line, half court and far free-throw line.",
-              "Sprint to each cone and back to the baseline.",
-              "Rest 20 seconds, then go again.",
-              "Hit every cone with your hand each time."
+              "Start on the baseline.",
+              "Sprint to the right elbow and backpedal to the baseline.",
+              "Sprint to the left elbow and backpedal back.",
+              "Rest 15 seconds after every four sprints.",
+              "Repeat until the timer ends."
             ],
             "cues": [
-              "Touch and go",
-              "Low turns",
-              "Push the pace"
+              "First step fast",
+              "Touch the line",
+              "Breathe in rest"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-engine-2",
-            "name": "Rim-Run Transition Repeats",
+            "id": "week-2026-11-30-advanced-engine-2",
+            "name": "Cone Box Reaction Sprints",
             "category": "CN",
-            "seconds": 270,
+            "seconds": 240,
+            "equipment": "4 cones",
+            "summary": "Sprint and slide around a cone box at game speed.",
+            "steps": [
+              "Set four cones in a square about 15 feet apart.",
+              "Sprint forward, slide right, backpedal and slide left.",
+              "Change direction after each lap.",
+              "Rest 20 seconds after every two laps.",
+              "Keep your feet quick at every cone."
+            ],
+            "cues": [
+              "Sharp cuts",
+              "Low at cones",
+              "Game speed"
+            ]
+          },
+          {
+            "id": "week-2026-11-30-advanced-engine-3",
+            "name": "Tempo Change Court Runs",
+            "category": "CN",
+            "seconds": 300,
             "equipment": "1 ball",
-            "summary": "Sprint the floor in transition lanes and finish at the rim.",
+            "summary": "Dribble full court switching between jog, stride and sprint.",
             "steps": [
-              "Start at the baseline with the ball.",
-              "Speed-dribble to the far rim and finish a layup.",
-              "Grab the ball and sprint back down the sideline lane.",
-              "Finish at the near rim, then rest 15 seconds.",
-              "Repeat, using your off hand every other trip."
+              "Start on the baseline with the ball.",
+              "Jog dribble to the free-throw line.",
+              "Stride to half court, then sprint to the far baseline.",
+              "Finish with a layup and dribble back the same way.",
+              "Rest 20 seconds after each round trip."
             ],
             "cues": [
-              "Fill the lane",
-              "Finish fast",
-              "Sprint back"
+              "Change gears",
+              "Push the ball",
+              "Finish strong"
             ]
           },
           {
-            "id": "week-2026-11-23-advanced-engine-3",
-            "name": "Closeout Burnout Rounds",
-            "category": "DF",
-            "seconds": 240,
-            "equipment": "Cones",
-            "summary": "Back-to-back closeouts and slides to keep your stance when tired.",
-            "steps": [
-              "Set four cones around the three-point line.",
-              "Sprint from the rim and close out to the first cone.",
-              "Slide two steps, then sprint back to the rim.",
-              "Go to each cone in order, rest 15 seconds, repeat."
-            ],
-            "cues": [
-              "Chop, chop",
-              "Hands high",
-              "Stay low"
-            ]
-          },
-          {
-            "id": "week-2026-11-23-advanced-engine-4",
-            "name": "Overtime Mini-Game Circuit",
+            "id": "week-2026-11-30-advanced-engine-4",
+            "name": "Last-Minute Circuit Rounds",
             "category": "CN",
-            "seconds": 330,
-            "equipment": "1 ball, cones",
-            "summary": "A nonstop game-speed circuit of attacks, sprints and free throws.",
+            "seconds": 300,
+            "equipment": "1 ball, 2 cones",
+            "summary": "A late-game circuit of sprints, slides and a layup with no stopping.",
             "steps": [
-              "Attack from the wing with a combo move and finish at the rim.",
+              "Put one cone at each elbow.",
+              "Slide elbow to elbow four times.",
               "Sprint to half court and back.",
-              "Shoot two free throws right away.",
-              "Slide the full lane width and back twice.",
-              "Repeat the circuit nonstop and track your free-throw makes."
+              "Grab the ball and dribble full court for a layup.",
+              "Rest 30 seconds, then go again until the timer ends."
             ],
             "cues": [
-              "Game speed",
-              "Calm at the line",
+              "Finish the round",
+              "Stay low tired",
               "No walking"
             ]
           }
