@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-01",
+  "name": "Space Creation & Finishing",
+  "summary": "Create space with the snatch-back, knock down bank shots, then finish strong at the rim when you're tired.",
+  "drills": [
+    {
+      "id": "daily-2026-12-01-1",
+      "name": "Snatch-Back Control Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Learn to pull the ball back hard and stay balanced to create space.",
+      "steps": [
+        "Start in a low stance with the ball in your right hand.",
+        "Take two hard dribbles forward, then plant your front foot.",
+        "Pull the ball back with one hard dribble as you hop back into balance.",
+        "Hold your stance for one second with your eyes on the rim.",
+        "Do 90 seconds right hand, then 90 seconds left hand."
+      ],
+      "cues": [
+        "Plant and pull",
+        "Chest up",
+        "Eyes on rim"
+      ]
+    },
+    {
+      "id": "daily-2026-12-01-2",
+      "name": "Bank Shot Angle Makes",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Use the glass from the angles where it helps you most.",
+      "steps": [
+        "Start on the right block, about 8 feet out at a 45-degree angle.",
+        "Aim for the top corner of the square and bank it in.",
+        "Make 5, then move out to 12 feet on the same angle.",
+        "Repeat both distances on the left side.",
+        "Use any time left to go game speed with one dribble into the shot."
+      ],
+      "cues": [
+        "Top corner",
+        "Soft touch",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-01-3",
+      "name": "Snatch-Back to Rim Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Freeze the defense with a snatch-back, then attack the rim.",
+      "steps": [
+        "Start at the wing, just inside the three-point line.",
+        "Drive two hard dribbles toward the elbow.",
+        "Snatch back one dribble as if setting up a jumper.",
+        "Explode back downhill and finish with the outside hand off the glass.",
+        "Alternate wings every rep."
+      ],
+      "cues": [
+        "Sell the jumper",
+        "Then explode",
+        "Finish high"
+      ]
+    },
+    {
+      "id": "daily-2026-12-01-4",
+      "name": "Baseline Reset Dribble Sprints",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Push your pace with the ball and still finish under fatigue.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Speed dribble to the far free throw line.",
+        "Snatch back two dribbles, then sprint dribble back to the rim for a layup.",
+        "Jog back to the baseline to start the next rep.",
+        "Go for 40 seconds, rest 20 seconds, and repeat 4 times."
+      ],
+      "cues": [
+        "Full speed",
+        "Ball stays low",
+        "Make the layup"
+      ]
+    }
+  ]
+}

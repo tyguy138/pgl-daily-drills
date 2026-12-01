@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-02",
+  "name": "Drive Reads & Defense",
+  "summary": "Warm up your handle on the move, read a help defender on drives, sharpen your retreat slides, then finish with tired-legs jumpers.",
+  "drills": [
+    {
+      "id": "daily-2026-12-02-1",
+      "name": "Side-Shuffle Dribble Lines",
+      "category": "BH",
+      "seconds": 150,
+      "equipment": "1 ball",
+      "summary": "Keep a live dribble while your feet slide sideways.",
+      "steps": [
+        "Start on the baseline in a low stance, ball in your right hand.",
+        "Slide sideways to the free throw line while pounding the ball low.",
+        "Slide back with the ball in your left hand.",
+        "Next trip, cross the ball over every two slides.",
+        "Keep your chest facing one way the whole time."
+      ],
+      "cues": [
+        "Stay low",
+        "Eyes up",
+        "Feet don't cross"
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-2",
+      "name": "Help-Side Read Drives",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, hoop, partner",
+      "summary": "Read the help defender on your drive and make the right play.",
+      "steps": [
+        "Partner stands on the opposite block as the help defender.",
+        "Start at the wing and drive hard to the middle.",
+        "If your partner steps up into the lane, stop and hit a pull-up jumper.",
+        "If your partner stays home, finish at the rim.",
+        "Switch to the other wing after five reps."
+      ],
+      "cues": [
+        "See the help",
+        "Decide early",
+        "Strong stop"
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-3",
+      "name": "Drop-Step Retreat Slides",
+      "category": "DF",
+      "seconds": 180,
+      "equipment": "Nothing",
+      "summary": "Open your hips when beaten and slide back in front.",
+      "steps": [
+        "Start in stance at the top of the key.",
+        "Drop-step back with your right foot and open your hips.",
+        "Take three hard slides, then hold stance for three seconds.",
+        "Drop-step with the left foot and repeat.",
+        "Work your way to the baseline, then jog back and go again."
+      ],
+      "cues": [
+        "Open the gate",
+        "Low hips",
+        "Hands active"
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-4",
+      "name": "Half-Court Return Jumpers",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, hoop",
+      "summary": "Sprint, get back to your spot, and make shots on tired legs.",
+      "steps": [
+        "Start at the right elbow with the ball.",
+        "Set the ball down, sprint to half court and back.",
+        "Pick up the ball and shoot an elbow jumper.",
+        "Rebound, go to the left elbow and repeat.",
+        "Keep going until the timer ends and count your makes."
+      ],
+      "cues": [
+        "Sprint all out",
+        "Feet set",
+        "Same shot tired"
+      ]
+    }
+  ]
+}

@@ -1,88 +1,174 @@
 {
-  "date": "2026-11-30",
-  "name": "Attack Off the Dribble",
-  "summary": "Wake up your handle, then score off the bounce with pull-ups and off-hand finishes, and close with layup sprints that test you tired.",
+  "date": "2026-12-01",
+  "name": "Space Creation & Finishing",
+  "summary": "Create space with the snatch-back, knock down bank shots, then finish strong at the rim when you're tired.",
   "drills": [
     {
-      "id": "daily-2026-11-30-1",
-      "name": "Low-High Dribble Switches",
+      "id": "daily-2026-12-01-1",
+      "name": "Snatch-Back Control Dribbles",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Change dribble height on command to control the ball at any speed.",
+      "summary": "Learn to pull the ball back hard and stay balanced to create space.",
       "steps": [
-        "Get in a low stance with the ball in your right hand.",
-        "Pound three low dribbles at knee height.",
-        "Pop up to three high dribbles at hip height.",
-        "Cross over and repeat with your left hand.",
-        "Keep switching for the full time without stopping."
+        "Start in a low stance with the ball in your right hand.",
+        "Take two hard dribbles forward, then plant your front foot.",
+        "Pull the ball back with one hard dribble as you hop back into balance.",
+        "Hold your stance for one second with your eyes on the rim.",
+        "Do 90 seconds right hand, then 90 seconds left hand."
       ],
       "cues": [
-        "Eyes up",
-        "Pound it hard",
-        "Stay in stance"
+        "Plant and pull",
+        "Chest up",
+        "Eyes on rim"
       ]
     },
     {
-      "id": "daily-2026-11-30-2",
-      "name": "Two-Dribble Wing Pull-Ups",
+      "id": "daily-2026-12-01-2",
+      "name": "Bank Shot Angle Makes",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball, 2 cones",
-      "summary": "Get to your spot in two dribbles and rise into a balanced jumper.",
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Use the glass from the angles where it helps you most.",
       "steps": [
-        "Place a cone on each wing at the three-point line.",
-        "Start at the right cone and take two hard dribbles toward the elbow.",
-        "Stop on balance, square up and shoot.",
-        "Get your rebound and go to the left cone.",
-        "Alternate sides and count your makes."
+        "Start on the right block, about 8 feet out at a 45-degree angle.",
+        "Aim for the top corner of the square and bank it in.",
+        "Make 5, then move out to 12 feet on the same angle.",
+        "Repeat both distances on the left side.",
+        "Use any time left to go game speed with one dribble into the shot."
       ],
       "cues": [
-        "Hard two dribbles",
-        "Stop on balance",
+        "Top corner",
+        "Soft touch",
         "Hold the finish"
       ]
     },
     {
-      "id": "daily-2026-11-30-3",
-      "name": "Off-Hand Glass Finishes",
+      "id": "daily-2026-12-01-3",
+      "name": "Snatch-Back to Rim Finishes",
       "category": "FN",
-      "seconds": 180,
-      "equipment": "1 ball",
-      "summary": "Build a reliable finish with your weak hand off the backboard.",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Freeze the defense with a snatch-back, then attack the rim.",
       "steps": [
-        "Start at the left block if you are right-handed, right block if left-handed.",
-        "Take one dribble with your weak hand toward the rim.",
-        "Lay it high off the square with your weak hand.",
-        "Catch it and step back out to the block.",
-        "Do 10 makes, then move out to the wing and drive in for 10 more."
+        "Start at the wing, just inside the three-point line.",
+        "Drive two hard dribbles toward the elbow.",
+        "Snatch back one dribble as if setting up a jumper.",
+        "Explode back downhill and finish with the outside hand off the glass.",
+        "Alternate wings every rep."
       ],
       "cues": [
-        "Weak hand only",
-        "High off glass",
-        "Knee up"
+        "Sell the jumper",
+        "Then explode",
+        "Finish high"
       ]
     },
     {
-      "id": "daily-2026-11-30-4",
-      "name": "Four-Line Layup Sprints",
+      "id": "daily-2026-12-01-4",
+      "name": "Baseline Reset Dribble Sprints",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Sprint, touch a line and score a layup every rep while your legs get tired.",
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Push your pace with the ball and still finish under fatigue.",
       "steps": [
-        "Start under the rim with the ball.",
-        "Speed dribble to the free throw line extended and back, then make a layup.",
-        "Speed dribble to half court and back, then make a layup.",
-        "Speed dribble to the far free throw line extended and back, then make a layup.",
-        "Speed dribble to the far baseline and back, then make a layup.",
-        "Rest 30 seconds and repeat for the full time."
+        "Start on the baseline with the ball.",
+        "Speed dribble to the far free throw line.",
+        "Snatch back two dribbles, then sprint dribble back to the rim for a layup.",
+        "Jog back to the baseline to start the next rep.",
+        "Go for 40 seconds, rest 20 seconds, and repeat 4 times."
       ],
       "cues": [
-        "Push the pace",
-        "Finish strong",
-        "Breathe and go"
+        "Full speed",
+        "Ball stays low",
+        "Make the layup"
       ]
     }
-  ]
+  ],
+  "next": {
+    "date": "2026-12-02",
+    "name": "Drive Reads & Defense",
+    "summary": "Warm up your handle on the move, read a help defender on drives, sharpen your retreat slides, then finish with tired-legs jumpers.",
+    "drills": [
+      {
+        "id": "daily-2026-12-02-1",
+        "name": "Side-Shuffle Dribble Lines",
+        "category": "BH",
+        "seconds": 150,
+        "equipment": "1 ball",
+        "summary": "Keep a live dribble while your feet slide sideways.",
+        "steps": [
+          "Start on the baseline in a low stance, ball in your right hand.",
+          "Slide sideways to the free throw line while pounding the ball low.",
+          "Slide back with the ball in your left hand.",
+          "Next trip, cross the ball over every two slides.",
+          "Keep your chest facing one way the whole time."
+        ],
+        "cues": [
+          "Stay low",
+          "Eyes up",
+          "Feet don't cross"
+        ]
+      },
+      {
+        "id": "daily-2026-12-02-2",
+        "name": "Help-Side Read Drives",
+        "category": "IQ",
+        "seconds": 240,
+        "equipment": "1 ball, hoop, partner",
+        "summary": "Read the help defender on your drive and make the right play.",
+        "steps": [
+          "Partner stands on the opposite block as the help defender.",
+          "Start at the wing and drive hard to the middle.",
+          "If your partner steps up into the lane, stop and hit a pull-up jumper.",
+          "If your partner stays home, finish at the rim.",
+          "Switch to the other wing after five reps."
+        ],
+        "cues": [
+          "See the help",
+          "Decide early",
+          "Strong stop"
+        ]
+      },
+      {
+        "id": "daily-2026-12-02-3",
+        "name": "Drop-Step Retreat Slides",
+        "category": "DF",
+        "seconds": 180,
+        "equipment": "Nothing",
+        "summary": "Open your hips when beaten and slide back in front.",
+        "steps": [
+          "Start in stance at the top of the key.",
+          "Drop-step back with your right foot and open your hips.",
+          "Take three hard slides, then hold stance for three seconds.",
+          "Drop-step with the left foot and repeat.",
+          "Work your way to the baseline, then jog back and go again."
+        ],
+        "cues": [
+          "Open the gate",
+          "Low hips",
+          "Hands active"
+        ]
+      },
+      {
+        "id": "daily-2026-12-02-4",
+        "name": "Half-Court Return Jumpers",
+        "category": "CN",
+        "seconds": 240,
+        "equipment": "1 ball, hoop",
+        "summary": "Sprint, get back to your spot, and make shots on tired legs.",
+        "steps": [
+          "Start at the right elbow with the ball.",
+          "Set the ball down, sprint to half court and back.",
+          "Pick up the ball and shoot an elbow jumper.",
+          "Rebound, go to the left elbow and repeat.",
+          "Keep going until the timer ends and count your makes."
+        ],
+        "cues": [
+          "Sprint all out",
+          "Feet set",
+          "Same shot tired"
+        ]
+      }
+    ]
+  }
 }
