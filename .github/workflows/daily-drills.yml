@@ -2,8 +2,10 @@ name: Daily drills
 
 on:
   schedule:
-    - cron: "0 10 * * *"   # every day at 10:00 UTC = 3 AM in Kelowna (2 AM in winter)
-  workflow_dispatch:        # "Run workflow" button in GitHub, for a fresh set any time
+    # Makes TOMORROW's workout (GitHub often starts these hours late, so it runs well ahead of midnight).
+    - cron: "0 17 * * *"   # 17:00 UTC = 9-10 AM in Kelowna
+    - cron: "0 1 * * *"    # backup at 01:00 UTC = 5-6 PM in Kelowna; does nothing if the day is already made
+  workflow_dispatch:        # "Run workflow" button in GitHub: makes any missing day (today or tomorrow)
 
 permissions:
   contents: write

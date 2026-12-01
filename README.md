@@ -2,8 +2,10 @@
 
 Two GitHub jobs ask Claude (Opus 5.5) for fresh workouts in Point Guard Lab's style:
 
-- **Every morning** (about 3 AM Kelowna time), `generate.py daily` writes the **Workout of the Day** to
-  `today.json`: 4 new drills, a new name every day.
+- **Every day, a day ahead** (runs late morning, with a backup run in the evening), `generate.py daily` makes
+  **tomorrow's Workout of the Day**: 4 new drills and a plain name. `today.json` holds today's workout at the top
+  and tomorrow's under `next`; the app switches at midnight. (GitHub starts scheduled jobs hours late, so making
+  it the same morning often left players without one until the afternoon.)
 - **Every Monday** (about 2 AM), `generate.py weekly` writes `weekly.json`: new drills for each regular
   workout (Handles, Basketball IQ, Score at the Rim, Shot Lab, Lockdown, Engine). **The names and focus stay the
   same**; only the drills inside change. Handles stays ball handling, Lockdown stays defense, and so on.

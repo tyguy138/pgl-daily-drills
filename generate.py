@@ -12,7 +12,7 @@ import re
 import sys
 from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Dict, List, Literal
+from typing import Dict, List, Literal, Optional
 from zoneinfo import ZoneInfo
 
 import anthropic
@@ -317,14 +317,12 @@ def ask_daily(client: anthropic.Anthropic, prompt: str) -> DailyWorkout:
     return workout
 
 
-def run_daily(client: anthropic.Anthropic) -> int:
-    day = now()
+def make_daily(client: anthropic.Anthropic, day: datetime) -> Optional[dict]:
+    """Writes one day's Workout of the Day to archive/YYYY-MM-DD.json and returns it (None if Claude failed)."""
     avoid = BUILT_IN + recent_daily_names() + names_in([WEEKLY_FILE])  # don't repeat this week's drills
     workout = with_retry(lambda: ask_daily(client, daily_prompt(day, avoid)))
     if workout is None:
-        print("No valid workout today; leaving yesterday's file in place.", file=sys.stderr)
-        return 1
-
+        return None
     stamp = day.strftime("%Y-%m-%d")
     payload = {
         "date": stamp,
@@ -332,9 +330,33 @@ def run_daily(client: anthropic.Anthropic) -> int:
         "summary": workout.summary,
         "drills": [{"id": f"daily-{stamp}-{i + 1}", **d.model_dump()} for i, d in enumerate(workout.drills)],
     }
-    save(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", TODAY_FILE, ARCHIVE / f"{stamp}.json")
-    print(f"Wrote {workout.name}: " + ", ".join(d.name for d in workout.drills))
-    return 0
+    (ARCHIVE / f"{stamp}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
+    print(f"Wrote {stamp} {workout.name}: " + ", ".join(d.name for d in workout.drills))
+    return payload
+
+
+def run_daily(client: anthropic.Anthropic) -> int:
+    """Makes tomorrow's Workout of the Day a day early (Dec 1: GitHub starts scheduled jobs up to 13 hours late,
+    so a workout made the same morning often wasn't ready until the afternoon). today.json holds today's workout
+    at the top (what app build 5 and older read) and tomorrow's under "next", which newer apps switch to at
+    midnight. Days already in the archive aren't made again, so extra or repeated runs cost nothing."""
+    today = now()
+    days = {}
+    for day in (today, today + timedelta(days=1)):
+        stamp = day.strftime("%Y-%m-%d")
+        path = ARCHIVE / f"{stamp}.json"
+        days[stamp] = json.loads(path.read_text()) if path.exists() else make_daily(client, day)
+    current, upcoming = days.values()
+    if current is None and upcoming is None:
+        print("No valid workout; leaving the old file in place.", file=sys.stderr)
+        return 1
+    payload = dict(current or upcoming)
+    if current and upcoming:
+        payload["next"] = upcoming
+    TODAY_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
+    if upcoming is None:
+        print("Tomorrow's workout failed; the backup run will try again.", file=sys.stderr)
+    return 0   # publish whatever was made; the step above already said what failed
 
 
 # MARK: - Weekly (the regular workouts, same names, new drills)
