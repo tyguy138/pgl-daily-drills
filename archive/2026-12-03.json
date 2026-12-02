@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-03",
+  "name": "Drive Reads & Finishing",
+  "summary": "Warm up your handle, read a help defender on the drive, finish wide around the rim, then hit jumpers on tired legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-03-1",
+      "name": "Under-Leg Rhythm Series",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Get your hands and feet in sync with steady between-the-legs dribbles.",
+      "steps": [
+        "Stand in a wide stance with the ball in your right hand.",
+        "Dribble between your legs front to back, right to left, ten times.",
+        "Switch and go back to front, left to right, ten times.",
+        "Walk forward, one between-the-legs dribble every step.",
+        "Finish with ten fast reps in place, both directions."
+      ],
+      "cues": [
+        "Low and wide",
+        "Eyes up",
+        "Soft hands"
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-2",
+      "name": "Partner Help-Step Reads",
+      "category": "IQ",
+      "seconds": 180,
+      "equipment": "1 ball, 1 cone, partner",
+      "summary": "Read the help defender on your drive and make the right play fast.",
+      "steps": [
+        "Set a cone on the wing. Your partner stands in the paint as the help defender.",
+        "Start at the top and drive hard toward the rim.",
+        "Your partner steps up to stop you, or stays home.",
+        "If they step up, kick it to the cone spot with a bounce pass. If they stay home, finish at the rim.",
+        "Do 10 reps, then switch drive hands for 10 more."
+      ],
+      "cues": [
+        "See the help",
+        "Decide early",
+        "Pass on time"
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-3",
+      "name": "Wide-Angle Wing Finishes",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Finish around an imaginary shot blocker by taking a wide path to the rim.",
+      "steps": [
+        "Start on the right wing.",
+        "Drive baseline side with one hard dribble.",
+        "Take a long last step wide of the rim and finish with the outside hand.",
+        "Use the glass on every rep.",
+        "Do 8 makes from the right, then 8 from the left."
+      ],
+      "cues": [
+        "Long last step",
+        "Protect the ball",
+        "Use the glass"
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-4",
+      "name": "Tired-Legs Elbow Makes",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Shoot with good form after a sprint, the way you shoot late in games.",
+      "steps": [
+        "Start at the right elbow with the ball.",
+        "Sprint to half court and back with the ball in your hands.",
+        "Square up and shoot an elbow jumper.",
+        "Rebound, go to the other elbow, and repeat.",
+        "Count your makes. Try to beat your score next time."
+      ],
+      "cues": [
+        "Feet set first",
+        "Hold the finish",
+        "Breathe, then shoot"
+      ]
+    }
+  ]
+}
