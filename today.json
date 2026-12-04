@@ -1,172 +1,170 @@
 {
-  "date": "2026-12-03",
-  "name": "Drive Reads & Finishing",
-  "summary": "Warm up your handle, read a help defender on the drive, finish wide around the rim, then hit jumpers on tired legs.",
+  "date": "2026-12-04",
+  "name": "Change of Pace Scoring",
+  "summary": "Change speeds with the ball, then score from the corner, at the rim and on tired legs.",
   "drills": [
     {
-      "id": "daily-2026-12-03-1",
-      "name": "Under-Leg Rhythm Series",
+      "id": "daily-2026-12-04-1",
+      "name": "Speed Dribble Brake Taps",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Get your hands and feet in sync with steady between-the-legs dribbles.",
+      "summary": "Go fast, hit the brakes, stay in control.",
       "steps": [
-        "Stand in a wide stance with the ball in your right hand.",
-        "Dribble between your legs front to back, right to left, ten times.",
-        "Switch and go back to front, left to right, ten times.",
-        "Walk forward, one between-the-legs dribble every step.",
-        "Finish with ten fast reps in place, both directions."
+        "Start on the baseline in a low stance.",
+        "Speed dribble out in front of you for four hard dribbles.",
+        "Hit the brakes with two quick, low tap dribbles at your side.",
+        "Explode again and repeat to half court, then come back.",
+        "Switch hands each trip."
       ],
       "cues": [
-        "Low and wide",
-        "Eyes up",
-        "Soft hands"
+        "Push it out",
+        "Sit and tap",
+        "Eyes up"
       ]
     },
     {
-      "id": "daily-2026-12-03-2",
-      "name": "Partner Help-Step Reads",
-      "category": "IQ",
-      "seconds": 180,
-      "equipment": "1 ball, 1 cone, partner",
-      "summary": "Read the help defender on your drive and make the right play fast.",
-      "steps": [
-        "Set a cone on the wing. Your partner stands in the paint as the help defender.",
-        "Start at the top and drive hard toward the rim.",
-        "Your partner steps up to stop you, or stays home.",
-        "If they step up, kick it to the cone spot with a bounce pass. If they stay home, finish at the rim.",
-        "Do 10 reps, then switch drive hands for 10 more."
-      ],
-      "cues": [
-        "See the help",
-        "Decide early",
-        "Pass on time"
-      ]
-    },
-    {
-      "id": "daily-2026-12-03-3",
-      "name": "Wide-Angle Wing Finishes",
-      "category": "FN",
-      "seconds": 180,
-      "equipment": "1 ball",
-      "summary": "Finish around an imaginary shot blocker by taking a wide path to the rim.",
-      "steps": [
-        "Start on the right wing.",
-        "Drive baseline side with one hard dribble.",
-        "Take a long last step wide of the rim and finish with the outside hand.",
-        "Use the glass on every rep.",
-        "Do 8 makes from the right, then 8 from the left."
-      ],
-      "cues": [
-        "Long last step",
-        "Protect the ball",
-        "Use the glass"
-      ]
-    },
-    {
-      "id": "daily-2026-12-03-4",
-      "name": "Tired-Legs Elbow Makes",
+      "id": "daily-2026-12-04-2",
+      "name": "Spin-Out Corner Catches",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Shoot with good form after a sprint, the way you shoot late in games.",
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Toss to yourself, catch on balance and shoot the corner three.",
       "steps": [
-        "Start at the right elbow with the ball.",
-        "Sprint to half court and back with the ball in your hands.",
-        "Square up and shoot an elbow jumper.",
-        "Rebound, go to the other elbow, and repeat.",
-        "Count your makes. Try to beat your score next time."
+        "Stand in the lane facing the corner.",
+        "Toss the ball with backspin so it bounces once in the corner.",
+        "Run to it, catch with feet already lined up to the rim.",
+        "Rise and shoot. Count your makes.",
+        "Switch corners every five shots."
       ],
       "cues": [
-        "Feet set first",
-        "Hold the finish",
-        "Breathe, then shoot"
+        "Feet before ball",
+        "Hold your finish",
+        "Same shot"
+      ]
+    },
+    {
+      "id": "daily-2026-12-04-3",
+      "name": "Brake-and-Go Rim Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop, 1 cone",
+      "summary": "Slow down at the cone, then burst to a strong layup.",
+      "steps": [
+        "Set a cone at the top of the key.",
+        "Jog the ball to the cone and hang one slow dribble.",
+        "Burst past it with a long first step toward the rim.",
+        "Finish with the outside hand off the glass.",
+        "Go five from the right, five from the left, then repeat."
+      ],
+      "cues": [
+        "Slow then fast",
+        "Long first step",
+        "High off glass"
+      ]
+    },
+    {
+      "id": "daily-2026-12-04-4",
+      "name": "Slide-Sprint-Shoot Rounds",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Get tired, then make a shot that counts.",
+      "steps": [
+        "Start at the elbow with the ball on the floor.",
+        "Defensive slide to the sideline and back.",
+        "Sprint to half court and back.",
+        "Pick up the ball and shoot an elbow jumper.",
+        "Rest 10 seconds, switch elbows, go again."
+      ],
+      "cues": [
+        "Stay low",
+        "Sprint through",
+        "Legs in shot"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-04",
-    "name": "Change of Pace Scoring",
-    "summary": "Change speeds with the ball, then score from the corner, at the rim and on tired legs.",
+    "date": "2026-12-05",
+    "name": "Handles, Finishing & Defense",
+    "summary": "Tighten your dribble, finish soft off the glass, hit jumpers from three spots, then finish with defensive slides on tired legs.",
     "drills": [
       {
-        "id": "daily-2026-12-04-1",
-        "name": "Speed Dribble Brake Taps",
+        "id": "daily-2026-12-05-1",
+        "name": "Pocket Dribble Crossovers",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Go fast, hit the brakes, stay in control.",
+        "summary": "Pull the ball into your hip pocket, then cross it fast and low.",
         "steps": [
-          "Start on the baseline in a low stance.",
-          "Speed dribble out in front of you for four hard dribbles.",
-          "Hit the brakes with two quick, low tap dribbles at your side.",
-          "Explode again and repeat to half court, then come back.",
-          "Switch hands each trip."
+          "Get in a low stance with the ball in your right hand.",
+          "Pull the ball back to your right hip and hold it for one beat.",
+          "Cross it low to your left hand and pull it to your left hip.",
+          "Keep going for 60 seconds, then add a hard step forward after each cross."
         ],
         "cues": [
-          "Push it out",
-          "Sit and tap",
-          "Eyes up"
+          "Hide the ball",
+          "Eyes up",
+          "Low and quick"
         ]
       },
       {
-        "id": "daily-2026-12-04-2",
-        "name": "Spin-Out Corner Catches",
-        "category": "SH",
-        "seconds": 240,
+        "id": "daily-2026-12-05-2",
+        "name": "Low-Glass Kiss Finishes",
+        "category": "FN",
+        "seconds": 180,
         "equipment": "1 ball, 1 hoop",
-        "summary": "Toss to yourself, catch on balance and shoot the corner three.",
+        "summary": "Use the low part of the glass to finish soft from short angles.",
         "steps": [
-          "Stand in the lane facing the corner.",
-          "Toss the ball with backspin so it bounces once in the corner.",
-          "Run to it, catch with feet already lined up to the rim.",
-          "Rise and shoot. Count your makes.",
-          "Switch corners every five shots."
+          "Start a few feet from the block on the right side.",
+          "Take one dribble in and lay it off the glass just above the rim.",
+          "Finish with your right hand, then switch to the left side and left hand.",
+          "Make 5 in a row each side, then back up one step and repeat."
         ],
         "cues": [
-          "Feet before ball",
-          "Hold your finish",
+          "Soft touch",
+          "Low on glass",
+          "High hands"
+        ]
+      },
+      {
+        "id": "daily-2026-12-05-3",
+        "name": "Three-Spot Make-Two Jumpers",
+        "category": "SH",
+        "seconds": 240,
+        "equipment": "1 ball, 1 hoop, 3 cones",
+        "summary": "Hit two jumpers in a row at each spot before you move on.",
+        "steps": [
+          "Set cones at the right elbow, top of the key and left elbow.",
+          "Self-pass with backspin, step in and shoot from the first cone.",
+          "Stay at that spot until you make two in a row.",
+          "Sprint to rebound every shot, then move to the next cone.",
+          "Go around the three spots as many times as you can."
+        ],
+        "cues": [
+          "Feet ready",
+          "Hold the finish",
           "Same shot"
         ]
       },
       {
-        "id": "daily-2026-12-04-3",
-        "name": "Brake-and-Go Rim Finishes",
-        "category": "FN",
+        "id": "daily-2026-12-05-4",
+        "name": "Slide-and-Run Sideline Sets",
+        "category": "DF",
         "seconds": 240,
-        "equipment": "1 ball, 1 hoop, 1 cone",
-        "summary": "Slow down at the cone, then burst to a strong layup.",
+        "equipment": "2 cones",
+        "summary": "Slide hard, then turn and sprint like you got beat, then slide again.",
         "steps": [
-          "Set a cone at the top of the key.",
-          "Jog the ball to the cone and hang one slow dribble.",
-          "Burst past it with a long first step toward the rim.",
-          "Finish with the outside hand off the glass.",
-          "Go five from the right, five from the left, then repeat."
-        ],
-        "cues": [
-          "Slow then fast",
-          "Long first step",
-          "High off glass"
-        ]
-      },
-      {
-        "id": "daily-2026-12-04-4",
-        "name": "Slide-Sprint-Shoot Rounds",
-        "category": "CN",
-        "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Get tired, then make a shot that counts.",
-        "steps": [
-          "Start at the elbow with the ball on the floor.",
-          "Defensive slide to the sideline and back.",
-          "Sprint to half court and back.",
-          "Pick up the ball and shoot an elbow jumper.",
-          "Rest 10 seconds, switch elbows, go again."
+          "Set one cone on the sideline and one at the lane line.",
+          "Defensive slide from the sideline cone to the lane cone.",
+          "Turn, sprint back to the sideline, and get straight back in stance.",
+          "Do 30 seconds of work and 15 seconds of rest.",
+          "Switch your lead foot every round."
         ],
         "cues": [
           "Stay low",
-          "Sprint through",
-          "Legs in shot"
+          "Push, don't cross",
+          "Hands active"
         ]
       }
     ]

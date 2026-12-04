@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-05",
+  "name": "Handles, Finishing & Defense",
+  "summary": "Tighten your dribble, finish soft off the glass, hit jumpers from three spots, then finish with defensive slides on tired legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-05-1",
+      "name": "Pocket Dribble Crossovers",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Pull the ball into your hip pocket, then cross it fast and low.",
+      "steps": [
+        "Get in a low stance with the ball in your right hand.",
+        "Pull the ball back to your right hip and hold it for one beat.",
+        "Cross it low to your left hand and pull it to your left hip.",
+        "Keep going for 60 seconds, then add a hard step forward after each cross."
+      ],
+      "cues": [
+        "Hide the ball",
+        "Eyes up",
+        "Low and quick"
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-2",
+      "name": "Low-Glass Kiss Finishes",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Use the low part of the glass to finish soft from short angles.",
+      "steps": [
+        "Start a few feet from the block on the right side.",
+        "Take one dribble in and lay it off the glass just above the rim.",
+        "Finish with your right hand, then switch to the left side and left hand.",
+        "Make 5 in a row each side, then back up one step and repeat."
+      ],
+      "cues": [
+        "Soft touch",
+        "Low on glass",
+        "High hands"
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-3",
+      "name": "Three-Spot Make-Two Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop, 3 cones",
+      "summary": "Hit two jumpers in a row at each spot before you move on.",
+      "steps": [
+        "Set cones at the right elbow, top of the key and left elbow.",
+        "Self-pass with backspin, step in and shoot from the first cone.",
+        "Stay at that spot until you make two in a row.",
+        "Sprint to rebound every shot, then move to the next cone.",
+        "Go around the three spots as many times as you can."
+      ],
+      "cues": [
+        "Feet ready",
+        "Hold the finish",
+        "Same shot"
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-4",
+      "name": "Slide-and-Run Sideline Sets",
+      "category": "DF",
+      "seconds": 240,
+      "equipment": "2 cones",
+      "summary": "Slide hard, then turn and sprint like you got beat, then slide again.",
+      "steps": [
+        "Set one cone on the sideline and one at the lane line.",
+        "Defensive slide from the sideline cone to the lane cone.",
+        "Turn, sprint back to the sideline, and get straight back in stance.",
+        "Do 30 seconds of work and 15 seconds of rest.",
+        "Switch your lead foot every round."
+      ],
+      "cues": [
+        "Stay low",
+        "Push, don't cross",
+        "Hands active"
+      ]
+    }
+  ]
+}
