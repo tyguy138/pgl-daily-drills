@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-06",
+  "name": "Rocker Steps & Reads",
+  "summary": "Use rocker and jab steps to get your defender moving, read a help signal from a partner, then finish with game-speed dribble shuttles.",
+  "drills": [
+    {
+      "id": "daily-2026-12-06-1",
+      "name": "Rocker Step Dribble Rounds",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Rock your weight forward and back to freeze a defender before you attack.",
+      "steps": [
+        "Start at the top of the key in a low stance, dribbling with your right hand.",
+        "Step your right foot forward hard, then rock back without moving your dribble hand.",
+        "On the third rock, push off and go for two hard dribbles toward the rim.",
+        "Jog back and repeat 5 times, then switch to your left hand.",
+        "Finish with 5 reps where you cross over right after the rock back."
+      ],
+      "cues": [
+        "Rock, don't walk",
+        "Stay low",
+        "Burst on three"
+      ]
+    },
+    {
+      "id": "daily-2026-12-06-2",
+      "name": "Jab-and-Shoot Wing Reps",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Sell the drive with a jab step, then rise into a jumper if the defender backs off.",
+      "steps": [
+        "Start on the right wing in triple threat, feet set to shoot.",
+        "Jab your lead foot hard toward the rim and sell it with your eyes and shoulders.",
+        "Bring the jab foot back to your stance and rise straight into a jumper.",
+        "Get your own rebound, take 5 shots, then move to the left wing.",
+        "Last round: jab, then take one hard dribble left or right into the jumper."
+      ],
+      "cues": [
+        "Sell the jab",
+        "Snap back set",
+        "Same shot"
+      ]
+    },
+    {
+      "id": "daily-2026-12-06-3",
+      "name": "Signal Read Drives",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Drive the lane and read your partner's hand to decide between finish and kick-out.",
+      "steps": [
+        "Your partner stands in the paint as the help defender.",
+        "Drive from the top of the key at 75% speed with your eyes up.",
+        "Hand up means help came: jump stop and pass to the open spot your partner points to.",
+        "No hand means no help: finish at the rim.",
+        "Do 10 drives, then switch roles and do 10 more."
+      ],
+      "cues": [
+        "Eyes on help",
+        "Decide early",
+        "Strong jump stop"
+      ]
+    },
+    {
+      "id": "daily-2026-12-06-4",
+      "name": "Rim-to-Corner Shuttle Dribbles",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Push your pace on tired legs and still finish clean.",
+      "steps": [
+        "Start under the rim with the ball.",
+        "Speed dribble to the right corner, touch the line, and speed dribble back.",
+        "Do the same to the right elbow, left elbow and left corner.",
+        "After the last spot, finish with a layup.",
+        "Rest 20 seconds, then repeat with your off hand doing all the dribbling."
+      ],
+      "cues": [
+        "Push the pace",
+        "Low touches",
+        "Finish strong"
+      ]
+    }
+  ]
+}
