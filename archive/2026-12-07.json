@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "name": "Midrange & Rim Attacks",
+  "summary": "Warm up the handle, hit hop-gather midrange jumpers, attack the rim off the wing, then finish tired with dribble repeats.",
+  "drills": [
+    {
+      "id": "daily-2026-12-07-1",
+      "name": "Wide-Base Crossover Taps",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Wake up your hands with low, wide crossovers in a strong stance.",
+      "steps": [
+        "Get in a wide stance, knees bent, chest up.",
+        "Cross the ball low from hand to hand, outside your knees.",
+        "Do 30 seconds slow and controlled, then 30 seconds fast.",
+        "Add a hard pound dribble between each crossover.",
+        "Finish with 30 seconds eyes up, calling out a spot on the wall each rep."
+      ],
+      "cues": [
+        "Stay low",
+        "Outside the knees",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-2",
+      "name": "Hop Gather Midrange Makes",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Catch on a two-foot hop and rise into a balanced midrange jumper.",
+      "steps": [
+        "Start at the top of the key with the ball.",
+        "Toss the ball out to the right elbow with backspin.",
+        "Chase it, catch on a two-foot hop and square to the rim.",
+        "Shoot the jumper and hold your follow-through.",
+        "Rotate right elbow, free throw line, left elbow. Count your makes."
+      ],
+      "cues": [
+        "Hop and square",
+        "Hold the finish",
+        "Same shot"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-3",
+      "name": "Self-Toss Wing Drive Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Catch on the wing and get to the rim in one or two dribbles.",
+      "steps": [
+        "Stand under the rim and toss the ball out to the right wing.",
+        "Sprint out, catch with your feet ready and face the rim.",
+        "Jab, then drive baseline or middle in two dribbles or less.",
+        "Finish with the right hand on the right side, left hand on the left.",
+        "Do 5 reps a side, then switch wings."
+      ],
+      "cues": [
+        "Feet ready",
+        "Two dribbles max",
+        "Outside hand finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-4",
+      "name": "Paint-to-Half Dribble Repeats",
+      "category": "CN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Push your conditioning with full-speed dribble runs that end in a layup.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Speed dribble to the free throw line and back.",
+        "Speed dribble to half court and back.",
+        "Finish with a layup, then rest 15 seconds.",
+        "Repeat for the full time. Switch your dribble hand every round."
+      ],
+      "cues": [
+        "Push the pace",
+        "Ball out front",
+        "Make the layup"
+      ]
+    }
+  ]
+}

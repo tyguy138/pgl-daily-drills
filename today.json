@@ -1,170 +1,172 @@
 {
-  "date": "2026-12-05",
-  "name": "Handles, Finishing & Defense",
-  "summary": "Tighten your dribble, finish soft off the glass, hit jumpers from three spots, then finish with defensive slides on tired legs.",
+  "date": "2026-12-06",
+  "name": "Rocker Steps & Reads",
+  "summary": "Use rocker and jab steps to get your defender moving, read a help signal from a partner, then finish with game-speed dribble shuttles.",
   "drills": [
     {
-      "id": "daily-2026-12-05-1",
-      "name": "Pocket Dribble Crossovers",
+      "id": "daily-2026-12-06-1",
+      "name": "Rocker Step Dribble Rounds",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Pull the ball into your hip pocket, then cross it fast and low.",
+      "summary": "Rock your weight forward and back to freeze a defender before you attack.",
       "steps": [
-        "Get in a low stance with the ball in your right hand.",
-        "Pull the ball back to your right hip and hold it for one beat.",
-        "Cross it low to your left hand and pull it to your left hip.",
-        "Keep going for 60 seconds, then add a hard step forward after each cross."
+        "Start at the top of the key in a low stance, dribbling with your right hand.",
+        "Step your right foot forward hard, then rock back without moving your dribble hand.",
+        "On the third rock, push off and go for two hard dribbles toward the rim.",
+        "Jog back and repeat 5 times, then switch to your left hand.",
+        "Finish with 5 reps where you cross over right after the rock back."
       ],
       "cues": [
-        "Hide the ball",
-        "Eyes up",
-        "Low and quick"
+        "Rock, don't walk",
+        "Stay low",
+        "Burst on three"
       ]
     },
     {
-      "id": "daily-2026-12-05-2",
-      "name": "Low-Glass Kiss Finishes",
-      "category": "FN",
-      "seconds": 180,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Use the low part of the glass to finish soft from short angles.",
-      "steps": [
-        "Start a few feet from the block on the right side.",
-        "Take one dribble in and lay it off the glass just above the rim.",
-        "Finish with your right hand, then switch to the left side and left hand.",
-        "Make 5 in a row each side, then back up one step and repeat."
-      ],
-      "cues": [
-        "Soft touch",
-        "Low on glass",
-        "High hands"
-      ]
-    },
-    {
-      "id": "daily-2026-12-05-3",
-      "name": "Three-Spot Make-Two Jumpers",
+      "id": "daily-2026-12-06-2",
+      "name": "Jab-and-Shoot Wing Reps",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop, 3 cones",
-      "summary": "Hit two jumpers in a row at each spot before you move on.",
+      "equipment": "1 ball",
+      "summary": "Sell the drive with a jab step, then rise into a jumper if the defender backs off.",
       "steps": [
-        "Set cones at the right elbow, top of the key and left elbow.",
-        "Self-pass with backspin, step in and shoot from the first cone.",
-        "Stay at that spot until you make two in a row.",
-        "Sprint to rebound every shot, then move to the next cone.",
-        "Go around the three spots as many times as you can."
+        "Start on the right wing in triple threat, feet set to shoot.",
+        "Jab your lead foot hard toward the rim and sell it with your eyes and shoulders.",
+        "Bring the jab foot back to your stance and rise straight into a jumper.",
+        "Get your own rebound, take 5 shots, then move to the left wing.",
+        "Last round: jab, then take one hard dribble left or right into the jumper."
       ],
       "cues": [
-        "Feet ready",
-        "Hold the finish",
+        "Sell the jab",
+        "Snap back set",
         "Same shot"
       ]
     },
     {
-      "id": "daily-2026-12-05-4",
-      "name": "Slide-and-Run Sideline Sets",
-      "category": "DF",
+      "id": "daily-2026-12-06-3",
+      "name": "Signal Read Drives",
+      "category": "IQ",
       "seconds": 240,
-      "equipment": "2 cones",
-      "summary": "Slide hard, then turn and sprint like you got beat, then slide again.",
+      "equipment": "1 ball, partner",
+      "summary": "Drive the lane and read your partner's hand to decide between finish and kick-out.",
       "steps": [
-        "Set one cone on the sideline and one at the lane line.",
-        "Defensive slide from the sideline cone to the lane cone.",
-        "Turn, sprint back to the sideline, and get straight back in stance.",
-        "Do 30 seconds of work and 15 seconds of rest.",
-        "Switch your lead foot every round."
+        "Your partner stands in the paint as the help defender.",
+        "Drive from the top of the key at 75% speed with your eyes up.",
+        "Hand up means help came: jump stop and pass to the open spot your partner points to.",
+        "No hand means no help: finish at the rim.",
+        "Do 10 drives, then switch roles and do 10 more."
       ],
       "cues": [
-        "Stay low",
-        "Push, don't cross",
-        "Hands active"
+        "Eyes on help",
+        "Decide early",
+        "Strong jump stop"
+      ]
+    },
+    {
+      "id": "daily-2026-12-06-4",
+      "name": "Rim-to-Corner Shuttle Dribbles",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Push your pace on tired legs and still finish clean.",
+      "steps": [
+        "Start under the rim with the ball.",
+        "Speed dribble to the right corner, touch the line, and speed dribble back.",
+        "Do the same to the right elbow, left elbow and left corner.",
+        "After the last spot, finish with a layup.",
+        "Rest 20 seconds, then repeat with your off hand doing all the dribbling."
+      ],
+      "cues": [
+        "Push the pace",
+        "Low touches",
+        "Finish strong"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-06",
-    "name": "Rocker Steps & Reads",
-    "summary": "Use rocker and jab steps to get your defender moving, read a help signal from a partner, then finish with game-speed dribble shuttles.",
+    "date": "2026-12-07",
+    "name": "Midrange & Rim Attacks",
+    "summary": "Warm up the handle, hit hop-gather midrange jumpers, attack the rim off the wing, then finish tired with dribble repeats.",
     "drills": [
       {
-        "id": "daily-2026-12-06-1",
-        "name": "Rocker Step Dribble Rounds",
+        "id": "daily-2026-12-07-1",
+        "name": "Wide-Base Crossover Taps",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Rock your weight forward and back to freeze a defender before you attack.",
+        "summary": "Wake up your hands with low, wide crossovers in a strong stance.",
         "steps": [
-          "Start at the top of the key in a low stance, dribbling with your right hand.",
-          "Step your right foot forward hard, then rock back without moving your dribble hand.",
-          "On the third rock, push off and go for two hard dribbles toward the rim.",
-          "Jog back and repeat 5 times, then switch to your left hand.",
-          "Finish with 5 reps where you cross over right after the rock back."
+          "Get in a wide stance, knees bent, chest up.",
+          "Cross the ball low from hand to hand, outside your knees.",
+          "Do 30 seconds slow and controlled, then 30 seconds fast.",
+          "Add a hard pound dribble between each crossover.",
+          "Finish with 30 seconds eyes up, calling out a spot on the wall each rep."
         ],
         "cues": [
-          "Rock, don't walk",
           "Stay low",
-          "Burst on three"
+          "Outside the knees",
+          "Eyes up"
         ]
       },
       {
-        "id": "daily-2026-12-06-2",
-        "name": "Jab-and-Shoot Wing Reps",
+        "id": "daily-2026-12-07-2",
+        "name": "Hop Gather Midrange Makes",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Sell the drive with a jab step, then rise into a jumper if the defender backs off.",
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Catch on a two-foot hop and rise into a balanced midrange jumper.",
         "steps": [
-          "Start on the right wing in triple threat, feet set to shoot.",
-          "Jab your lead foot hard toward the rim and sell it with your eyes and shoulders.",
-          "Bring the jab foot back to your stance and rise straight into a jumper.",
-          "Get your own rebound, take 5 shots, then move to the left wing.",
-          "Last round: jab, then take one hard dribble left or right into the jumper."
+          "Start at the top of the key with the ball.",
+          "Toss the ball out to the right elbow with backspin.",
+          "Chase it, catch on a two-foot hop and square to the rim.",
+          "Shoot the jumper and hold your follow-through.",
+          "Rotate right elbow, free throw line, left elbow. Count your makes."
         ],
         "cues": [
-          "Sell the jab",
-          "Snap back set",
+          "Hop and square",
+          "Hold the finish",
           "Same shot"
         ]
       },
       {
-        "id": "daily-2026-12-06-3",
-        "name": "Signal Read Drives",
-        "category": "IQ",
+        "id": "daily-2026-12-07-3",
+        "name": "Self-Toss Wing Drive Finishes",
+        "category": "FN",
         "seconds": 240,
-        "equipment": "1 ball, partner",
-        "summary": "Drive the lane and read your partner's hand to decide between finish and kick-out.",
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Catch on the wing and get to the rim in one or two dribbles.",
         "steps": [
-          "Your partner stands in the paint as the help defender.",
-          "Drive from the top of the key at 75% speed with your eyes up.",
-          "Hand up means help came: jump stop and pass to the open spot your partner points to.",
-          "No hand means no help: finish at the rim.",
-          "Do 10 drives, then switch roles and do 10 more."
+          "Stand under the rim and toss the ball out to the right wing.",
+          "Sprint out, catch with your feet ready and face the rim.",
+          "Jab, then drive baseline or middle in two dribbles or less.",
+          "Finish with the right hand on the right side, left hand on the left.",
+          "Do 5 reps a side, then switch wings."
         ],
         "cues": [
-          "Eyes on help",
-          "Decide early",
-          "Strong jump stop"
+          "Feet ready",
+          "Two dribbles max",
+          "Outside hand finish"
         ]
       },
       {
-        "id": "daily-2026-12-06-4",
-        "name": "Rim-to-Corner Shuttle Dribbles",
+        "id": "daily-2026-12-07-4",
+        "name": "Paint-to-Half Dribble Repeats",
         "category": "CN",
-        "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Push your pace on tired legs and still finish clean.",
+        "seconds": 180,
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Push your conditioning with full-speed dribble runs that end in a layup.",
         "steps": [
-          "Start under the rim with the ball.",
-          "Speed dribble to the right corner, touch the line, and speed dribble back.",
-          "Do the same to the right elbow, left elbow and left corner.",
-          "After the last spot, finish with a layup.",
-          "Rest 20 seconds, then repeat with your off hand doing all the dribbling."
+          "Start on the baseline with the ball.",
+          "Speed dribble to the free throw line and back.",
+          "Speed dribble to half court and back.",
+          "Finish with a layup, then rest 15 seconds.",
+          "Repeat for the full time. Switch your dribble hand every round."
         ],
         "cues": [
           "Push the pace",
-          "Low touches",
-          "Finish strong"
+          "Ball out front",
+          "Make the layup"
         ]
       }
     ]
