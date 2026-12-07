@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "name": "Drive-and-Kick Reads",
+  "summary": "Warm up your handle, read the help defender on drives, knock down kick-out shots, then finish with funnel slides on defense.",
+  "drills": [
+    {
+      "id": "daily-2026-12-08-1",
+      "name": "Wrap-Around Dribble Ladder",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Wake up both hands with dribbles that wrap around your legs and body.",
+      "steps": [
+        "Get in a low stance with feet wide.",
+        "Dribble around your right leg 10 times, then your left leg 10 times.",
+        "Figure-8 dribble through both legs for 30 seconds.",
+        "Finish with crossover into a wrap around the back leg, both directions."
+      ],
+      "cues": [
+        "Stay low",
+        "Fingertips only",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-2",
+      "name": "Partner Hand-Up Kick Reads",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, 1 partner",
+      "summary": "Drive the lane and read the help defender to finish or kick.",
+      "steps": [
+        "Start at the top of the key. Partner stands at the opposite block.",
+        "Drive hard toward the rim from either side.",
+        "Partner either steps up to help or stays home.",
+        "If they step up, kick to the corner they left. If they stay, finish the layup.",
+        "Switch roles after 6 drives each."
+      ],
+      "cues": [
+        "Read the helper",
+        "Eyes on two",
+        "Decide early"
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-3",
+      "name": "Spin-Pass Kick-Out Threes",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Catch it like a kick-out pass and shoot in rhythm.",
+      "steps": [
+        "Stand in the right corner behind the arc.",
+        "Toss the ball out with backspin so it bounces back to you.",
+        "Step into the catch with your feet ready and shoot.",
+        "Make 5, then move to the wing, top, other wing and left corner.",
+        "Shoot from inside the arc if you miss three in a row."
+      ],
+      "cues": [
+        "Hands ready",
+        "Feet set early",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-4",
+      "name": "Baseline Funnel Slides",
+      "category": "DF",
+      "seconds": 240,
+      "equipment": "Nothing",
+      "summary": "Cut off the baseline and push your imaginary ball handler to the middle.",
+      "steps": [
+        "Start in stance on the wing with your top foot high.",
+        "Slide hard to the corner like a driver is going baseline.",
+        "Plant at the short corner and slide back up to the elbow.",
+        "Sprint back to the wing and repeat.",
+        "Work 30 seconds on, 15 seconds rest. Switch sides each round."
+      ],
+      "cues": [
+        "No baseline",
+        "Low and wide",
+        "Beat them there"
+      ]
+    }
+  ]
+}

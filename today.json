@@ -1,172 +1,171 @@
 {
-  "date": "2026-12-06",
-  "name": "Rocker Steps & Reads",
-  "summary": "Use rocker and jab steps to get your defender moving, read a help signal from a partner, then finish with game-speed dribble shuttles.",
+  "date": "2026-12-07",
+  "name": "Midrange & Rim Attacks",
+  "summary": "Warm up the handle, hit hop-gather midrange jumpers, attack the rim off the wing, then finish tired with dribble repeats.",
   "drills": [
     {
-      "id": "daily-2026-12-06-1",
-      "name": "Rocker Step Dribble Rounds",
+      "id": "daily-2026-12-07-1",
+      "name": "Wide-Base Crossover Taps",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Rock your weight forward and back to freeze a defender before you attack.",
+      "summary": "Wake up your hands with low, wide crossovers in a strong stance.",
       "steps": [
-        "Start at the top of the key in a low stance, dribbling with your right hand.",
-        "Step your right foot forward hard, then rock back without moving your dribble hand.",
-        "On the third rock, push off and go for two hard dribbles toward the rim.",
-        "Jog back and repeat 5 times, then switch to your left hand.",
-        "Finish with 5 reps where you cross over right after the rock back."
+        "Get in a wide stance, knees bent, chest up.",
+        "Cross the ball low from hand to hand, outside your knees.",
+        "Do 30 seconds slow and controlled, then 30 seconds fast.",
+        "Add a hard pound dribble between each crossover.",
+        "Finish with 30 seconds eyes up, calling out a spot on the wall each rep."
       ],
       "cues": [
-        "Rock, don't walk",
         "Stay low",
-        "Burst on three"
+        "Outside the knees",
+        "Eyes up"
       ]
     },
     {
-      "id": "daily-2026-12-06-2",
-      "name": "Jab-and-Shoot Wing Reps",
+      "id": "daily-2026-12-07-2",
+      "name": "Hop Gather Midrange Makes",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Sell the drive with a jab step, then rise into a jumper if the defender backs off.",
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Catch on a two-foot hop and rise into a balanced midrange jumper.",
       "steps": [
-        "Start on the right wing in triple threat, feet set to shoot.",
-        "Jab your lead foot hard toward the rim and sell it with your eyes and shoulders.",
-        "Bring the jab foot back to your stance and rise straight into a jumper.",
-        "Get your own rebound, take 5 shots, then move to the left wing.",
-        "Last round: jab, then take one hard dribble left or right into the jumper."
+        "Start at the top of the key with the ball.",
+        "Toss the ball out to the right elbow with backspin.",
+        "Chase it, catch on a two-foot hop and square to the rim.",
+        "Shoot the jumper and hold your follow-through.",
+        "Rotate right elbow, free throw line, left elbow. Count your makes."
       ],
       "cues": [
-        "Sell the jab",
-        "Snap back set",
+        "Hop and square",
+        "Hold the finish",
         "Same shot"
       ]
     },
     {
-      "id": "daily-2026-12-06-3",
-      "name": "Signal Read Drives",
-      "category": "IQ",
+      "id": "daily-2026-12-07-3",
+      "name": "Self-Toss Wing Drive Finishes",
+      "category": "FN",
       "seconds": 240,
-      "equipment": "1 ball, partner",
-      "summary": "Drive the lane and read your partner's hand to decide between finish and kick-out.",
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Catch on the wing and get to the rim in one or two dribbles.",
       "steps": [
-        "Your partner stands in the paint as the help defender.",
-        "Drive from the top of the key at 75% speed with your eyes up.",
-        "Hand up means help came: jump stop and pass to the open spot your partner points to.",
-        "No hand means no help: finish at the rim.",
-        "Do 10 drives, then switch roles and do 10 more."
+        "Stand under the rim and toss the ball out to the right wing.",
+        "Sprint out, catch with your feet ready and face the rim.",
+        "Jab, then drive baseline or middle in two dribbles or less.",
+        "Finish with the right hand on the right side, left hand on the left.",
+        "Do 5 reps a side, then switch wings."
       ],
       "cues": [
-        "Eyes on help",
-        "Decide early",
-        "Strong jump stop"
+        "Feet ready",
+        "Two dribbles max",
+        "Outside hand finish"
       ]
     },
     {
-      "id": "daily-2026-12-06-4",
-      "name": "Rim-to-Corner Shuttle Dribbles",
+      "id": "daily-2026-12-07-4",
+      "name": "Paint-to-Half Dribble Repeats",
       "category": "CN",
-      "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Push your pace on tired legs and still finish clean.",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Push your conditioning with full-speed dribble runs that end in a layup.",
       "steps": [
-        "Start under the rim with the ball.",
-        "Speed dribble to the right corner, touch the line, and speed dribble back.",
-        "Do the same to the right elbow, left elbow and left corner.",
-        "After the last spot, finish with a layup.",
-        "Rest 20 seconds, then repeat with your off hand doing all the dribbling."
+        "Start on the baseline with the ball.",
+        "Speed dribble to the free throw line and back.",
+        "Speed dribble to half court and back.",
+        "Finish with a layup, then rest 15 seconds.",
+        "Repeat for the full time. Switch your dribble hand every round."
       ],
       "cues": [
         "Push the pace",
-        "Low touches",
-        "Finish strong"
+        "Ball out front",
+        "Make the layup"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-07",
-    "name": "Midrange & Rim Attacks",
-    "summary": "Warm up the handle, hit hop-gather midrange jumpers, attack the rim off the wing, then finish tired with dribble repeats.",
+    "date": "2026-12-08",
+    "name": "Drive-and-Kick Reads",
+    "summary": "Warm up your handle, read the help defender on drives, knock down kick-out shots, then finish with funnel slides on defense.",
     "drills": [
       {
-        "id": "daily-2026-12-07-1",
-        "name": "Wide-Base Crossover Taps",
+        "id": "daily-2026-12-08-1",
+        "name": "Wrap-Around Dribble Ladder",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Wake up your hands with low, wide crossovers in a strong stance.",
+        "summary": "Wake up both hands with dribbles that wrap around your legs and body.",
         "steps": [
-          "Get in a wide stance, knees bent, chest up.",
-          "Cross the ball low from hand to hand, outside your knees.",
-          "Do 30 seconds slow and controlled, then 30 seconds fast.",
-          "Add a hard pound dribble between each crossover.",
-          "Finish with 30 seconds eyes up, calling out a spot on the wall each rep."
+          "Get in a low stance with feet wide.",
+          "Dribble around your right leg 10 times, then your left leg 10 times.",
+          "Figure-8 dribble through both legs for 30 seconds.",
+          "Finish with crossover into a wrap around the back leg, both directions."
         ],
         "cues": [
           "Stay low",
-          "Outside the knees",
+          "Fingertips only",
           "Eyes up"
         ]
       },
       {
-        "id": "daily-2026-12-07-2",
-        "name": "Hop Gather Midrange Makes",
+        "id": "daily-2026-12-08-2",
+        "name": "Partner Hand-Up Kick Reads",
+        "category": "IQ",
+        "seconds": 240,
+        "equipment": "1 ball, 1 partner",
+        "summary": "Drive the lane and read the help defender to finish or kick.",
+        "steps": [
+          "Start at the top of the key. Partner stands at the opposite block.",
+          "Drive hard toward the rim from either side.",
+          "Partner either steps up to help or stays home.",
+          "If they step up, kick to the corner they left. If they stay, finish the layup.",
+          "Switch roles after 6 drives each."
+        ],
+        "cues": [
+          "Read the helper",
+          "Eyes on two",
+          "Decide early"
+        ]
+      },
+      {
+        "id": "daily-2026-12-08-3",
+        "name": "Spin-Pass Kick-Out Threes",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Catch on a two-foot hop and rise into a balanced midrange jumper.",
+        "equipment": "1 ball",
+        "summary": "Catch it like a kick-out pass and shoot in rhythm.",
         "steps": [
-          "Start at the top of the key with the ball.",
-          "Toss the ball out to the right elbow with backspin.",
-          "Chase it, catch on a two-foot hop and square to the rim.",
-          "Shoot the jumper and hold your follow-through.",
-          "Rotate right elbow, free throw line, left elbow. Count your makes."
+          "Stand in the right corner behind the arc.",
+          "Toss the ball out with backspin so it bounces back to you.",
+          "Step into the catch with your feet ready and shoot.",
+          "Make 5, then move to the wing, top, other wing and left corner.",
+          "Shoot from inside the arc if you miss three in a row."
         ],
         "cues": [
-          "Hop and square",
-          "Hold the finish",
-          "Same shot"
+          "Hands ready",
+          "Feet set early",
+          "Hold the finish"
         ]
       },
       {
-        "id": "daily-2026-12-07-3",
-        "name": "Self-Toss Wing Drive Finishes",
-        "category": "FN",
+        "id": "daily-2026-12-08-4",
+        "name": "Baseline Funnel Slides",
+        "category": "DF",
         "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Catch on the wing and get to the rim in one or two dribbles.",
+        "equipment": "Nothing",
+        "summary": "Cut off the baseline and push your imaginary ball handler to the middle.",
         "steps": [
-          "Stand under the rim and toss the ball out to the right wing.",
-          "Sprint out, catch with your feet ready and face the rim.",
-          "Jab, then drive baseline or middle in two dribbles or less.",
-          "Finish with the right hand on the right side, left hand on the left.",
-          "Do 5 reps a side, then switch wings."
+          "Start in stance on the wing with your top foot high.",
+          "Slide hard to the corner like a driver is going baseline.",
+          "Plant at the short corner and slide back up to the elbow.",
+          "Sprint back to the wing and repeat.",
+          "Work 30 seconds on, 15 seconds rest. Switch sides each round."
         ],
         "cues": [
-          "Feet ready",
-          "Two dribbles max",
-          "Outside hand finish"
-        ]
-      },
-      {
-        "id": "daily-2026-12-07-4",
-        "name": "Paint-to-Half Dribble Repeats",
-        "category": "CN",
-        "seconds": 180,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Push your conditioning with full-speed dribble runs that end in a layup.",
-        "steps": [
-          "Start on the baseline with the ball.",
-          "Speed dribble to the free throw line and back.",
-          "Speed dribble to half court and back.",
-          "Finish with a layup, then rest 15 seconds.",
-          "Repeat for the full time. Switch your dribble hand every round."
-        ],
-        "cues": [
-          "Push the pace",
-          "Ball out front",
-          "Make the layup"
+          "No baseline",
+          "Low and wide",
+          "Beat them there"
         ]
       }
     ]
