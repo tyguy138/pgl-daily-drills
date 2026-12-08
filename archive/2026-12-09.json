@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-09",
+  "name": "In-and-Out Attack Work",
+  "summary": "Build a sharp in-and-out dribble, use it to get to the rim and into pull-ups, then finish with hard defensive hip-turn slides.",
+  "drills": [
+    {
+      "id": "daily-2026-12-09-1",
+      "name": "In-and-Out Stride Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Learn to sell the crossover without crossing, then stride out of it.",
+      "steps": [
+        "Start in a low stance, ball in your right hand.",
+        "Push the ball in toward your left foot, then snap it back out with the same hand.",
+        "After 5 reps in place, take a long stride forward out of the in-and-out.",
+        "Walk it down the floor, then switch to your left hand coming back.",
+        "Finish with 30 seconds at game speed each hand."
+      ],
+      "cues": [
+        "Sell with shoulders",
+        "Snap it back",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-2",
+      "name": "Top-Key In-and-Out Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Beat the defender with the in-and-out and get to the rim fast.",
+      "steps": [
+        "Set a cone at the top of the key as your defender.",
+        "Attack the cone, hit an in-and-out right in front of it.",
+        "Explode past the cone's hip and finish with a right-hand layup.",
+        "Do 5 reps, then switch to your left hand and left side.",
+        "Last minute, alternate sides every rep."
+      ],
+      "cues": [
+        "Rip past the hip",
+        "Two-foot gather",
+        "High off glass"
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-3",
+      "name": "Wing In-and-Out Pull-Ups",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Use the in-and-out to create space for a balanced pull-up jumper.",
+      "steps": [
+        "Start at half court on the right side, cone at the wing.",
+        "Dribble at the cone and hit an in-and-out.",
+        "Take one hard dribble to the elbow, stop on two feet and shoot.",
+        "Rebound, go back, repeat 5 times, then switch to the left side.",
+        "Count your makes and try to beat it next round."
+      ],
+      "cues": [
+        "Stop on balance",
+        "Square up",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-4",
+      "name": "Hip-Turn Run-Back Slides",
+      "category": "DF",
+      "seconds": 240,
+      "equipment": "2 cones",
+      "summary": "Slide hard, open your hips when you get beat, sprint to recover and get back in stance.",
+      "steps": [
+        "Set one cone on the baseline corner and one at the free-throw line extended.",
+        "Slide from the corner toward the second cone for 3 big slides.",
+        "Turn your hips, sprint 3 steps to the cone and drop back into stance.",
+        "Slide back toward the baseline and repeat the turn going the other way.",
+        "Work 40 seconds, rest 20 seconds, for 4 rounds."
+      ],
+      "cues": [
+        "Stay low",
+        "Open and sprint",
+        "Stance again"
+      ]
+    }
+  ]
+}

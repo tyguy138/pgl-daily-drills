@@ -1,171 +1,171 @@
 {
-  "date": "2026-12-07",
-  "name": "Midrange & Rim Attacks",
-  "summary": "Warm up the handle, hit hop-gather midrange jumpers, attack the rim off the wing, then finish tired with dribble repeats.",
+  "date": "2026-12-08",
+  "name": "Drive-and-Kick Reads",
+  "summary": "Warm up your handle, read the help defender on drives, knock down kick-out shots, then finish with funnel slides on defense.",
   "drills": [
     {
-      "id": "daily-2026-12-07-1",
-      "name": "Wide-Base Crossover Taps",
+      "id": "daily-2026-12-08-1",
+      "name": "Wrap-Around Dribble Ladder",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Wake up your hands with low, wide crossovers in a strong stance.",
+      "summary": "Wake up both hands with dribbles that wrap around your legs and body.",
       "steps": [
-        "Get in a wide stance, knees bent, chest up.",
-        "Cross the ball low from hand to hand, outside your knees.",
-        "Do 30 seconds slow and controlled, then 30 seconds fast.",
-        "Add a hard pound dribble between each crossover.",
-        "Finish with 30 seconds eyes up, calling out a spot on the wall each rep."
+        "Get in a low stance with feet wide.",
+        "Dribble around your right leg 10 times, then your left leg 10 times.",
+        "Figure-8 dribble through both legs for 30 seconds.",
+        "Finish with crossover into a wrap around the back leg, both directions."
       ],
       "cues": [
         "Stay low",
-        "Outside the knees",
+        "Fingertips only",
         "Eyes up"
       ]
     },
     {
-      "id": "daily-2026-12-07-2",
-      "name": "Hop Gather Midrange Makes",
+      "id": "daily-2026-12-08-2",
+      "name": "Partner Hand-Up Kick Reads",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, 1 partner",
+      "summary": "Drive the lane and read the help defender to finish or kick.",
+      "steps": [
+        "Start at the top of the key. Partner stands at the opposite block.",
+        "Drive hard toward the rim from either side.",
+        "Partner either steps up to help or stays home.",
+        "If they step up, kick to the corner they left. If they stay, finish the layup.",
+        "Switch roles after 6 drives each."
+      ],
+      "cues": [
+        "Read the helper",
+        "Eyes on two",
+        "Decide early"
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-3",
+      "name": "Spin-Pass Kick-Out Threes",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Catch on a two-foot hop and rise into a balanced midrange jumper.",
+      "equipment": "1 ball",
+      "summary": "Catch it like a kick-out pass and shoot in rhythm.",
       "steps": [
-        "Start at the top of the key with the ball.",
-        "Toss the ball out to the right elbow with backspin.",
-        "Chase it, catch on a two-foot hop and square to the rim.",
-        "Shoot the jumper and hold your follow-through.",
-        "Rotate right elbow, free throw line, left elbow. Count your makes."
+        "Stand in the right corner behind the arc.",
+        "Toss the ball out with backspin so it bounces back to you.",
+        "Step into the catch with your feet ready and shoot.",
+        "Make 5, then move to the wing, top, other wing and left corner.",
+        "Shoot from inside the arc if you miss three in a row."
       ],
       "cues": [
-        "Hop and square",
-        "Hold the finish",
-        "Same shot"
+        "Hands ready",
+        "Feet set early",
+        "Hold the finish"
       ]
     },
     {
-      "id": "daily-2026-12-07-3",
-      "name": "Self-Toss Wing Drive Finishes",
-      "category": "FN",
+      "id": "daily-2026-12-08-4",
+      "name": "Baseline Funnel Slides",
+      "category": "DF",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Catch on the wing and get to the rim in one or two dribbles.",
+      "equipment": "Nothing",
+      "summary": "Cut off the baseline and push your imaginary ball handler to the middle.",
       "steps": [
-        "Stand under the rim and toss the ball out to the right wing.",
-        "Sprint out, catch with your feet ready and face the rim.",
-        "Jab, then drive baseline or middle in two dribbles or less.",
-        "Finish with the right hand on the right side, left hand on the left.",
-        "Do 5 reps a side, then switch wings."
+        "Start in stance on the wing with your top foot high.",
+        "Slide hard to the corner like a driver is going baseline.",
+        "Plant at the short corner and slide back up to the elbow.",
+        "Sprint back to the wing and repeat.",
+        "Work 30 seconds on, 15 seconds rest. Switch sides each round."
       ],
       "cues": [
-        "Feet ready",
-        "Two dribbles max",
-        "Outside hand finish"
-      ]
-    },
-    {
-      "id": "daily-2026-12-07-4",
-      "name": "Paint-to-Half Dribble Repeats",
-      "category": "CN",
-      "seconds": 180,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Push your conditioning with full-speed dribble runs that end in a layup.",
-      "steps": [
-        "Start on the baseline with the ball.",
-        "Speed dribble to the free throw line and back.",
-        "Speed dribble to half court and back.",
-        "Finish with a layup, then rest 15 seconds.",
-        "Repeat for the full time. Switch your dribble hand every round."
-      ],
-      "cues": [
-        "Push the pace",
-        "Ball out front",
-        "Make the layup"
+        "No baseline",
+        "Low and wide",
+        "Beat them there"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-08",
-    "name": "Drive-and-Kick Reads",
-    "summary": "Warm up your handle, read the help defender on drives, knock down kick-out shots, then finish with funnel slides on defense.",
+    "date": "2026-12-09",
+    "name": "In-and-Out Attack Work",
+    "summary": "Build a sharp in-and-out dribble, use it to get to the rim and into pull-ups, then finish with hard defensive hip-turn slides.",
     "drills": [
       {
-        "id": "daily-2026-12-08-1",
-        "name": "Wrap-Around Dribble Ladder",
+        "id": "daily-2026-12-09-1",
+        "name": "In-and-Out Stride Dribbles",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Wake up both hands with dribbles that wrap around your legs and body.",
+        "summary": "Learn to sell the crossover without crossing, then stride out of it.",
         "steps": [
-          "Get in a low stance with feet wide.",
-          "Dribble around your right leg 10 times, then your left leg 10 times.",
-          "Figure-8 dribble through both legs for 30 seconds.",
-          "Finish with crossover into a wrap around the back leg, both directions."
+          "Start in a low stance, ball in your right hand.",
+          "Push the ball in toward your left foot, then snap it back out with the same hand.",
+          "After 5 reps in place, take a long stride forward out of the in-and-out.",
+          "Walk it down the floor, then switch to your left hand coming back.",
+          "Finish with 30 seconds at game speed each hand."
         ],
         "cues": [
-          "Stay low",
-          "Fingertips only",
+          "Sell with shoulders",
+          "Snap it back",
           "Eyes up"
         ]
       },
       {
-        "id": "daily-2026-12-08-2",
-        "name": "Partner Hand-Up Kick Reads",
-        "category": "IQ",
+        "id": "daily-2026-12-09-2",
+        "name": "Top-Key In-and-Out Finishes",
+        "category": "FN",
         "seconds": 240,
-        "equipment": "1 ball, 1 partner",
-        "summary": "Drive the lane and read the help defender to finish or kick.",
+        "equipment": "1 ball, 1 cone",
+        "summary": "Beat the defender with the in-and-out and get to the rim fast.",
         "steps": [
-          "Start at the top of the key. Partner stands at the opposite block.",
-          "Drive hard toward the rim from either side.",
-          "Partner either steps up to help or stays home.",
-          "If they step up, kick to the corner they left. If they stay, finish the layup.",
-          "Switch roles after 6 drives each."
+          "Set a cone at the top of the key as your defender.",
+          "Attack the cone, hit an in-and-out right in front of it.",
+          "Explode past the cone's hip and finish with a right-hand layup.",
+          "Do 5 reps, then switch to your left hand and left side.",
+          "Last minute, alternate sides every rep."
         ],
         "cues": [
-          "Read the helper",
-          "Eyes on two",
-          "Decide early"
+          "Rip past the hip",
+          "Two-foot gather",
+          "High off glass"
         ]
       },
       {
-        "id": "daily-2026-12-08-3",
-        "name": "Spin-Pass Kick-Out Threes",
+        "id": "daily-2026-12-09-3",
+        "name": "Wing In-and-Out Pull-Ups",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Catch it like a kick-out pass and shoot in rhythm.",
+        "equipment": "1 ball, 1 cone",
+        "summary": "Use the in-and-out to create space for a balanced pull-up jumper.",
         "steps": [
-          "Stand in the right corner behind the arc.",
-          "Toss the ball out with backspin so it bounces back to you.",
-          "Step into the catch with your feet ready and shoot.",
-          "Make 5, then move to the wing, top, other wing and left corner.",
-          "Shoot from inside the arc if you miss three in a row."
+          "Start at half court on the right side, cone at the wing.",
+          "Dribble at the cone and hit an in-and-out.",
+          "Take one hard dribble to the elbow, stop on two feet and shoot.",
+          "Rebound, go back, repeat 5 times, then switch to the left side.",
+          "Count your makes and try to beat it next round."
         ],
         "cues": [
-          "Hands ready",
-          "Feet set early",
+          "Stop on balance",
+          "Square up",
           "Hold the finish"
         ]
       },
       {
-        "id": "daily-2026-12-08-4",
-        "name": "Baseline Funnel Slides",
+        "id": "daily-2026-12-09-4",
+        "name": "Hip-Turn Run-Back Slides",
         "category": "DF",
         "seconds": 240,
-        "equipment": "Nothing",
-        "summary": "Cut off the baseline and push your imaginary ball handler to the middle.",
+        "equipment": "2 cones",
+        "summary": "Slide hard, open your hips when you get beat, sprint to recover and get back in stance.",
         "steps": [
-          "Start in stance on the wing with your top foot high.",
-          "Slide hard to the corner like a driver is going baseline.",
-          "Plant at the short corner and slide back up to the elbow.",
-          "Sprint back to the wing and repeat.",
-          "Work 30 seconds on, 15 seconds rest. Switch sides each round."
+          "Set one cone on the baseline corner and one at the free-throw line extended.",
+          "Slide from the corner toward the second cone for 3 big slides.",
+          "Turn your hips, sprint 3 steps to the cone and drop back into stance.",
+          "Slide back toward the baseline and repeat the turn going the other way.",
+          "Work 40 seconds, rest 20 seconds, for 4 rounds."
         ],
         "cues": [
-          "No baseline",
-          "Low and wide",
-          "Beat them there"
+          "Stay low",
+          "Open and sprint",
+          "Stance again"
         ]
       }
     ]
