@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "name": "Change of Pace Attacks",
+  "summary": "Use slow-to-fast speed changes to beat the defender, read the gap, finish at the rim and hold your pace when tired.",
+  "drills": [
+    {
+      "id": "daily-2026-12-10-1",
+      "name": "Stutter-Step Dribble Walks",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Warm up your handle with quick feet and a controlled dribble.",
+      "steps": [
+        "Start on the baseline with the ball in your right hand.",
+        "Walk forward three steps, then stutter your feet fast for two counts.",
+        "Keep a low, hard dribble through the stutter.",
+        "Burst forward five steps, then walk again.",
+        "Go down the floor right hand and come back left hand."
+      ],
+      "cues": [
+        "Quick feet",
+        "Ball stays low",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-10-2",
+      "name": "Two-Cone Gap Reads",
+      "category": "IQ",
+      "seconds": 180,
+      "equipment": "1 ball, 2 cones, a wall",
+      "summary": "Read the space between two defenders and choose to drive or pass.",
+      "steps": [
+        "Set two cones at the top of the key as defenders.",
+        "Before each rep, turn around and slide one cone wide or tight without looking at the gap.",
+        "Attack from half court and read the gap on your second dribble.",
+        "Wide gap: drive through and finish. Tight gap: stop and fire a chest pass at the wall.",
+        "Reset the cones a new way every rep."
+      ],
+      "cues": [
+        "Read it early",
+        "Wide means go",
+        "Tight means pass"
+      ]
+    },
+    {
+      "id": "daily-2026-12-10-3",
+      "name": "Slow-Fast Rim Attacks",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Lull the defender with a slow dribble, then explode to the rim.",
+      "steps": [
+        "Place a cone at the elbow as your defender.",
+        "Walk the ball toward the cone at half speed.",
+        "Two steps before the cone, push the ball out and explode past it.",
+        "Finish with a layup on the side you drove.",
+        "Alternate right and left sides every rep."
+      ],
+      "cues": [
+        "Slow then fast",
+        "Push it out",
+        "Finish high"
+      ]
+    },
+    {
+      "id": "daily-2026-12-10-4",
+      "name": "Half-Court Pace Change Runs",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Hold your speed changes and your handle while your legs get tired.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Jog-dribble to the free-throw line.",
+        "Sprint-dribble to half court.",
+        "Jog-dribble back to the free-throw line, then sprint to the baseline.",
+        "Rest 15 seconds after every two trips, then go again."
+      ],
+      "cues": [
+        "Change gears",
+        "Control the ball",
+        "Finish strong"
+      ]
+    }
+  ]
+}
