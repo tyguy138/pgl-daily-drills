@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-11",
+  "name": "Speed Changes & Scoring",
+  "summary": "Change speeds with the ball, finish and shoot off the crossover, then hold your form on tired legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-11-1",
+      "name": "Three-Speed Line Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Learn to shift gears without losing the ball.",
+      "steps": [
+        "Start on the baseline in a low stance.",
+        "Dribble to the free-throw line at walking speed.",
+        "Go half speed to half court.",
+        "Go full speed to the far baseline.",
+        "Come back the same way with your other hand."
+      ],
+      "cues": [
+        "Eyes up",
+        "Ball by hip",
+        "Shift gears"
+      ]
+    },
+    {
+      "id": "daily-2026-12-11-2",
+      "name": "Crossover Gather Layups",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Cross over at the elbow and gather strong for the layup.",
+      "steps": [
+        "Start at the top of the key.",
+        "Dribble at the elbow and cross over hard.",
+        "Take one big dribble toward the rim.",
+        "Gather into two hands and finish off the glass.",
+        "Alternate sides each rep."
+      ],
+      "cues": [
+        "Low cross",
+        "Two-hand gather",
+        "High off glass"
+      ]
+    },
+    {
+      "id": "daily-2026-12-11-3",
+      "name": "Five-Spot Crossover Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Shoot midrange jumpers straight out of a crossover.",
+      "steps": [
+        "Pick five spots around the elbows and wings, 12-15 feet out.",
+        "At each spot, start two steps behind it.",
+        "Cross over into the spot and pull up.",
+        "Land balanced where you took off.",
+        "Make two at each spot before moving on."
+      ],
+      "cues": [
+        "Stop on balance",
+        "Rise straight up",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-11-4",
+      "name": "Sideline Touch Layup Intervals",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Sprint, touch, and finish clean while your legs burn.",
+      "steps": [
+        "Set the ball on the block and start under the rim.",
+        "Sprint to the sideline and touch it.",
+        "Sprint back, grab the ball and make a layup.",
+        "Work 30 seconds, rest 30 seconds.",
+        "Switch finishing hands each round."
+      ],
+      "cues": [
+        "Touch the line",
+        "Slow down to score",
+        "Breathe and go"
+      ]
+    }
+  ]
+}
