@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-12",
+  "name": "Pivots & Finishing",
+  "summary": "Warm up your fingertips, then work jump stops, pivot jumpers, outside-foot finishes and a hard run to close.",
+  "drills": [
+    {
+      "id": "daily-2026-12-12-1",
+      "name": "Fingertip Wall Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball, a wall",
+      "summary": "Wake up your fingertips and wrists with fast dribbles against a wall.",
+      "steps": [
+        "Stand an arm's length from a wall with the ball at forehead height.",
+        "Tap the ball against the wall with your right fingertips for 30 seconds.",
+        "Switch to your left hand for 30 seconds.",
+        "Lower the ball to chest height, then waist height, and repeat both hands.",
+        "Finish with 30 seconds of alternating hands, right then left."
+      ],
+      "cues": [
+        "Fingertips only",
+        "Stay quick",
+        "Keep it controlled"
+      ]
+    },
+    {
+      "id": "daily-2026-12-12-2",
+      "name": "Jump-Stop Pivot Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Stop on balance, pivot to find space, then shoot.",
+      "steps": [
+        "Start at the top of the key and take two hard dribbles toward the elbow.",
+        "Jump stop on both feet, low and balanced.",
+        "Front pivot once, then back pivot once, with the ball at your chin.",
+        "Square to the rim and shoot.",
+        "Get your rebound and go to the other elbow. Keep going for the full time."
+      ],
+      "cues": [
+        "Land on two",
+        "Chin the ball",
+        "Square then shoot"
+      ]
+    },
+    {
+      "id": "daily-2026-12-12-3",
+      "name": "Outside-Foot Gather Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Gather off your outside foot to protect the ball and score at the rim.",
+      "steps": [
+        "Start on the right wing and drive to the right side of the rim.",
+        "Gather the ball as your outside foot lands, with your body between the ball and the defender.",
+        "Finish with your right hand high off the glass.",
+        "Rebound and go back to the wing. Do 2 minutes on the right side.",
+        "Switch to the left wing and finish with your left hand for 2 minutes."
+      ],
+      "cues": [
+        "Outside foot gather",
+        "Body protects ball",
+        "Finish high"
+      ]
+    },
+    {
+      "id": "daily-2026-12-12-4",
+      "name": "Backpedal-Turn-Sprint Runs",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "Nothing",
+      "summary": "Build game legs by backpedaling, turning your hips and sprinting like you are getting back on defense.",
+      "steps": [
+        "Start on the baseline facing the court.",
+        "Backpedal to the free-throw line.",
+        "Turn your hips and sprint to half court.",
+        "Jog back to the baseline to recover.",
+        "Run for 40 seconds, rest 20 seconds. Do 4 rounds."
+      ],
+      "cues": [
+        "Quick hip turn",
+        "Sprint through half",
+        "Breathe on jog"
+      ]
+    }
+  ]
+}

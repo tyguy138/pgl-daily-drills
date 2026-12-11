@@ -1,172 +1,172 @@
 {
-  "date": "2026-12-10",
-  "name": "Change of Pace Attacks",
-  "summary": "Use slow-to-fast speed changes to beat the defender, read the gap, finish at the rim and hold your pace when tired.",
+  "date": "2026-12-11",
+  "name": "Speed Changes & Scoring",
+  "summary": "Change speeds with the ball, finish and shoot off the crossover, then hold your form on tired legs.",
   "drills": [
     {
-      "id": "daily-2026-12-10-1",
-      "name": "Stutter-Step Dribble Walks",
+      "id": "daily-2026-12-11-1",
+      "name": "Three-Speed Line Dribbles",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Warm up your handle with quick feet and a controlled dribble.",
+      "summary": "Learn to shift gears without losing the ball.",
       "steps": [
-        "Start on the baseline with the ball in your right hand.",
-        "Walk forward three steps, then stutter your feet fast for two counts.",
-        "Keep a low, hard dribble through the stutter.",
-        "Burst forward five steps, then walk again.",
-        "Go down the floor right hand and come back left hand."
+        "Start on the baseline in a low stance.",
+        "Dribble to the free-throw line at walking speed.",
+        "Go half speed to half court.",
+        "Go full speed to the far baseline.",
+        "Come back the same way with your other hand."
       ],
       "cues": [
-        "Quick feet",
-        "Ball stays low",
-        "Eyes up"
+        "Eyes up",
+        "Ball by hip",
+        "Shift gears"
       ]
     },
     {
-      "id": "daily-2026-12-10-2",
-      "name": "Two-Cone Gap Reads",
-      "category": "IQ",
-      "seconds": 180,
-      "equipment": "1 ball, 2 cones, a wall",
-      "summary": "Read the space between two defenders and choose to drive or pass.",
-      "steps": [
-        "Set two cones at the top of the key as defenders.",
-        "Before each rep, turn around and slide one cone wide or tight without looking at the gap.",
-        "Attack from half court and read the gap on your second dribble.",
-        "Wide gap: drive through and finish. Tight gap: stop and fire a chest pass at the wall.",
-        "Reset the cones a new way every rep."
-      ],
-      "cues": [
-        "Read it early",
-        "Wide means go",
-        "Tight means pass"
-      ]
-    },
-    {
-      "id": "daily-2026-12-10-3",
-      "name": "Slow-Fast Rim Attacks",
+      "id": "daily-2026-12-11-2",
+      "name": "Crossover Gather Layups",
       "category": "FN",
-      "seconds": 240,
-      "equipment": "1 ball, 1 cone",
-      "summary": "Lull the defender with a slow dribble, then explode to the rim.",
+      "seconds": 180,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Cross over at the elbow and gather strong for the layup.",
       "steps": [
-        "Place a cone at the elbow as your defender.",
-        "Walk the ball toward the cone at half speed.",
-        "Two steps before the cone, push the ball out and explode past it.",
-        "Finish with a layup on the side you drove.",
-        "Alternate right and left sides every rep."
+        "Start at the top of the key.",
+        "Dribble at the elbow and cross over hard.",
+        "Take one big dribble toward the rim.",
+        "Gather into two hands and finish off the glass.",
+        "Alternate sides each rep."
       ],
       "cues": [
-        "Slow then fast",
-        "Push it out",
-        "Finish high"
+        "Low cross",
+        "Two-hand gather",
+        "High off glass"
       ]
     },
     {
-      "id": "daily-2026-12-10-4",
-      "name": "Half-Court Pace Change Runs",
+      "id": "daily-2026-12-11-3",
+      "name": "Five-Spot Crossover Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Shoot midrange jumpers straight out of a crossover.",
+      "steps": [
+        "Pick five spots around the elbows and wings, 12-15 feet out.",
+        "At each spot, start two steps behind it.",
+        "Cross over into the spot and pull up.",
+        "Land balanced where you took off.",
+        "Make two at each spot before moving on."
+      ],
+      "cues": [
+        "Stop on balance",
+        "Rise straight up",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-11-4",
+      "name": "Sideline Touch Layup Intervals",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Hold your speed changes and your handle while your legs get tired.",
+      "equipment": "1 ball, 1 basket",
+      "summary": "Sprint, touch, and finish clean while your legs burn.",
       "steps": [
-        "Start on the baseline with the ball.",
-        "Jog-dribble to the free-throw line.",
-        "Sprint-dribble to half court.",
-        "Jog-dribble back to the free-throw line, then sprint to the baseline.",
-        "Rest 15 seconds after every two trips, then go again."
+        "Set the ball on the block and start under the rim.",
+        "Sprint to the sideline and touch it.",
+        "Sprint back, grab the ball and make a layup.",
+        "Work 30 seconds, rest 30 seconds.",
+        "Switch finishing hands each round."
       ],
       "cues": [
-        "Change gears",
-        "Control the ball",
-        "Finish strong"
+        "Touch the line",
+        "Slow down to score",
+        "Breathe and go"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-11",
-    "name": "Speed Changes & Scoring",
-    "summary": "Change speeds with the ball, finish and shoot off the crossover, then hold your form on tired legs.",
+    "date": "2026-12-12",
+    "name": "Pivots & Finishing",
+    "summary": "Warm up your fingertips, then work jump stops, pivot jumpers, outside-foot finishes and a hard run to close.",
     "drills": [
       {
-        "id": "daily-2026-12-11-1",
-        "name": "Three-Speed Line Dribbles",
+        "id": "daily-2026-12-12-1",
+        "name": "Fingertip Wall Dribbles",
         "category": "BH",
         "seconds": 180,
-        "equipment": "1 ball",
-        "summary": "Learn to shift gears without losing the ball.",
+        "equipment": "1 ball, a wall",
+        "summary": "Wake up your fingertips and wrists with fast dribbles against a wall.",
         "steps": [
-          "Start on the baseline in a low stance.",
-          "Dribble to the free-throw line at walking speed.",
-          "Go half speed to half court.",
-          "Go full speed to the far baseline.",
-          "Come back the same way with your other hand."
+          "Stand an arm's length from a wall with the ball at forehead height.",
+          "Tap the ball against the wall with your right fingertips for 30 seconds.",
+          "Switch to your left hand for 30 seconds.",
+          "Lower the ball to chest height, then waist height, and repeat both hands.",
+          "Finish with 30 seconds of alternating hands, right then left."
         ],
         "cues": [
-          "Eyes up",
-          "Ball by hip",
-          "Shift gears"
+          "Fingertips only",
+          "Stay quick",
+          "Keep it controlled"
         ]
       },
       {
-        "id": "daily-2026-12-11-2",
-        "name": "Crossover Gather Layups",
-        "category": "FN",
-        "seconds": 180,
-        "equipment": "1 ball, 1 basket",
-        "summary": "Cross over at the elbow and gather strong for the layup.",
-        "steps": [
-          "Start at the top of the key.",
-          "Dribble at the elbow and cross over hard.",
-          "Take one big dribble toward the rim.",
-          "Gather into two hands and finish off the glass.",
-          "Alternate sides each rep."
-        ],
-        "cues": [
-          "Low cross",
-          "Two-hand gather",
-          "High off glass"
-        ]
-      },
-      {
-        "id": "daily-2026-12-11-3",
-        "name": "Five-Spot Crossover Jumpers",
+        "id": "daily-2026-12-12-2",
+        "name": "Jump-Stop Pivot Jumpers",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball, 1 basket",
-        "summary": "Shoot midrange jumpers straight out of a crossover.",
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Stop on balance, pivot to find space, then shoot.",
         "steps": [
-          "Pick five spots around the elbows and wings, 12-15 feet out.",
-          "At each spot, start two steps behind it.",
-          "Cross over into the spot and pull up.",
-          "Land balanced where you took off.",
-          "Make two at each spot before moving on."
+          "Start at the top of the key and take two hard dribbles toward the elbow.",
+          "Jump stop on both feet, low and balanced.",
+          "Front pivot once, then back pivot once, with the ball at your chin.",
+          "Square to the rim and shoot.",
+          "Get your rebound and go to the other elbow. Keep going for the full time."
         ],
         "cues": [
-          "Stop on balance",
-          "Rise straight up",
-          "Hold the finish"
+          "Land on two",
+          "Chin the ball",
+          "Square then shoot"
         ]
       },
       {
-        "id": "daily-2026-12-11-4",
-        "name": "Sideline Touch Layup Intervals",
-        "category": "CN",
+        "id": "daily-2026-12-12-3",
+        "name": "Outside-Foot Gather Finishes",
+        "category": "FN",
         "seconds": 240,
-        "equipment": "1 ball, 1 basket",
-        "summary": "Sprint, touch, and finish clean while your legs burn.",
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Gather off your outside foot to protect the ball and score at the rim.",
         "steps": [
-          "Set the ball on the block and start under the rim.",
-          "Sprint to the sideline and touch it.",
-          "Sprint back, grab the ball and make a layup.",
-          "Work 30 seconds, rest 30 seconds.",
-          "Switch finishing hands each round."
+          "Start on the right wing and drive to the right side of the rim.",
+          "Gather the ball as your outside foot lands, with your body between the ball and the defender.",
+          "Finish with your right hand high off the glass.",
+          "Rebound and go back to the wing. Do 2 minutes on the right side.",
+          "Switch to the left wing and finish with your left hand for 2 minutes."
         ],
         "cues": [
-          "Touch the line",
-          "Slow down to score",
-          "Breathe and go"
+          "Outside foot gather",
+          "Body protects ball",
+          "Finish high"
+        ]
+      },
+      {
+        "id": "daily-2026-12-12-4",
+        "name": "Backpedal-Turn-Sprint Runs",
+        "category": "CN",
+        "seconds": 240,
+        "equipment": "Nothing",
+        "summary": "Build game legs by backpedaling, turning your hips and sprinting like you are getting back on defense.",
+        "steps": [
+          "Start on the baseline facing the court.",
+          "Backpedal to the free-throw line.",
+          "Turn your hips and sprint to half court.",
+          "Jog back to the baseline to recover.",
+          "Run for 40 seconds, rest 20 seconds. Do 4 rounds."
+        ],
+        "cues": [
+          "Quick hip turn",
+          "Sprint through half",
+          "Breathe on jog"
         ]
       }
     ]
