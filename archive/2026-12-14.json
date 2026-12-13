@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "name": "Paint Stops & Jumpers",
+  "summary": "Tight handles, two-foot stops in the paint, rhythm jumpers and a make-or-run finisher to test your legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-14-1",
+      "name": "Tight-Turn Cone Circles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Stay low and keep the ball tight while you circle a cone.",
+      "steps": [
+        "Set a cone at the free-throw line.",
+        "Dribble in a tight circle around the cone with your outside hand.",
+        "Do three circles, then cross over and switch directions.",
+        "Keep your shoulders low and your inside hand up like a defender is there.",
+        "Speed up each round while keeping the circle small."
+      ],
+      "cues": [
+        "Stay low",
+        "Ball tight",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-2",
+      "name": "Two-Foot Paint Stop Finishes",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Attack, land balanced on two feet in the paint, then finish under control.",
+      "steps": [
+        "Start at the top of the key.",
+        "Drive hard toward the rim with two or three dribbles.",
+        "Land on two feet in the paint with the ball chinned.",
+        "Finish with whichever hand is away from your imaginary defender.",
+        "Alternate drives from the right and left side."
+      ],
+      "cues": [
+        "Two-foot stop",
+        "Chin the ball",
+        "Finish soft"
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-3",
+      "name": "Rhythm Dribble Elbow Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Use one hard dribble to get into a balanced jumper at each elbow.",
+      "steps": [
+        "Start a step outside the right elbow.",
+        "Take one hard dribble into the elbow.",
+        "Step into your shot and rise straight up.",
+        "Hold your follow-through until the ball lands.",
+        "Get your own rebound and switch elbows every two makes."
+      ],
+      "cues": [
+        "Feet set",
+        "Straight up",
+        "Hold it"
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-4",
+      "name": "Make-or-Run Wing Series",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Shoot from the wings under fatigue and pay for every miss with a sprint.",
+      "steps": [
+        "Start on the right wing, a step inside the three-point line.",
+        "Shoot a catch-and-shoot jumper off a self-pass.",
+        "Make it and switch to the other wing.",
+        "Miss it and sprint to half court and back before your next shot.",
+        "Keep going until the timer ends and count your makes."
+      ],
+      "cues": [
+        "Same form tired",
+        "Sprint the miss",
+        "Beat your count"
+      ]
+    }
+  ]
+}
