@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "name": "Handles & Game-Speed Shooting",
+  "summary": "Warm up the handle, shoot off two hard dribbles, build an active defensive stance, then make free throws on tired legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-17-1",
+      "name": "Low-High Rhythm Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Switch dribble heights on a beat to own the ball at any level.",
+      "steps": [
+        "Get in a wide stance with your chest up.",
+        "Pound three dribbles at ankle height, then three at waist height.",
+        "Keep the rhythm going for 30 seconds with your right hand.",
+        "Switch to your left hand for 30 seconds.",
+        "Finish with a crossover after every low set, both hands."
+      ],
+      "cues": [
+        "Eyes up",
+        "Low is hard",
+        "Same rhythm"
+      ]
+    },
+    {
+      "id": "daily-2026-12-17-2",
+      "name": "Two-Dribble Short Corner Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Attack from the wing with two hard dribbles and rise into a short corner jumper.",
+      "steps": [
+        "Start on the right wing with the ball in triple threat.",
+        "Take two hard dribbles toward the baseline.",
+        "Plant your feet on the second dribble and square to the rim.",
+        "Shoot and get your own rebound.",
+        "Do 2 minutes on the right side, then 2 minutes on the left."
+      ],
+      "cues": [
+        "Two hard dribbles",
+        "Feet set first",
+        "Hold the follow-through"
+      ]
+    },
+    {
+      "id": "daily-2026-12-17-3",
+      "name": "Active Hands Stance Holds",
+      "category": "DF",
+      "seconds": 150,
+      "equipment": "No equipment",
+      "summary": "Hold a low defensive stance while your hands stay busy on the ball.",
+      "steps": [
+        "Get in a low stance with your feet wider than your shoulders.",
+        "Trace an imaginary ball with your lead hand for 20 seconds.",
+        "Take two quick slides right, then hold and trace again.",
+        "Take two quick slides left, then hold and trace again.",
+        "Rest 10 seconds between rounds and stay low the whole time."
+      ],
+      "cues": [
+        "Sit lower",
+        "Hands busy",
+        "Don't cross feet"
+      ]
+    },
+    {
+      "id": "daily-2026-12-17-4",
+      "name": "Sprint-Back Free Throws",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Sprint to half court and back, then make free throws while your heart is pounding.",
+      "steps": [
+        "Start at the free throw line with the ball.",
+        "Set the ball down and sprint to half court and back.",
+        "Pick up the ball and shoot two free throws.",
+        "Use your full routine on every shot, no rushing.",
+        "Keep count of your makes and try to beat it next time."
+      ],
+      "cues": [
+        "Breathe, then shoot",
+        "Same routine",
+        "Sprint hard"
+      ]
+    }
+  ]
+}

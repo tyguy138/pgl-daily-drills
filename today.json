@@ -1,172 +1,172 @@
 {
-  "date": "2026-12-15",
-  "name": "Handles, Reads & Jumpers",
-  "summary": "Warm up your handle, make smart choices in game situations, score off a pump fake, then finish strong on tired legs.",
+  "date": "2026-12-16",
+  "name": "Retreat Dribble Scoring",
+  "summary": "Escape pressure with the retreat dribble, then turn it into rim finishes and pull-up jumpers while tired.",
   "drills": [
     {
-      "id": "daily-2026-12-15-1",
-      "name": "Between-Legs Pause Series",
+      "id": "daily-2026-12-16-1",
+      "name": "Retreat Dribble Escapes",
       "category": "BH",
       "seconds": 180,
-      "equipment": "1 ball",
-      "summary": "Control the ball through your legs, then freeze it and hold your balance.",
+      "equipment": "1 ball, 2 cones",
+      "summary": "Back out of pressure without losing your eyes or the ball.",
       "steps": [
-        "Get in a low stance with your feet wide and your eyes up.",
-        "Dribble between your legs front to back five times.",
-        "On the fifth one, pause the ball low on your hip for one count.",
-        "Switch to back-to-front between-legs for five reps, then pause again.",
-        "Last minute: two quick between-legs into a hard crossover."
+        "Set two cones 3 big steps apart in a straight line.",
+        "Attack the front cone with 3 hard dribbles.",
+        "At the cone, take 2 quick retreat dribbles back, hips low, ball on your side.",
+        "Cross over and attack again.",
+        "Go 90 seconds right hand, 90 seconds left hand."
       ],
       "cues": [
         "Eyes up",
-        "Low and wide",
-        "Freeze it"
+        "Chest to the defender",
+        "Ball stays back"
       ]
     },
     {
-      "id": "daily-2026-12-15-2",
-      "name": "Clock-and-Score Possessions",
-      "category": "IQ",
+      "id": "daily-2026-12-16-2",
+      "name": "Shoulder-Dip Rim Turns",
+      "category": "FN",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Play out a game situation in your head and pick the right shot for it.",
+      "equipment": "1 ball, hoop",
+      "summary": "Turn the corner tight and finish with your shoulder low.",
       "steps": [
-        "Before each rep, say a score and time out loud, like 'Down 2, 10 seconds.'",
-        "Decide your plan first: the right shot, a drive to the rim, or run the clock.",
-        "Start at half court and play it out at game speed.",
-        "After the rep, say out loud if your choice was smart.",
-        "Mix it up: up 3, down 3, tied, and end of the shot clock."
+        "Start on the right wing behind the three-point line.",
+        "Drive baseline side and dip your inside shoulder as you pass the block.",
+        "Take a long last step and finish high off the glass.",
+        "Make 5, then switch to the left wing and use your left hand.",
+        "Finish with 5 more makes from each side."
       ],
       "cues": [
-        "Know the clock",
-        "Choose first",
-        "Then commit"
+        "Dip the shoulder",
+        "Hug the corner",
+        "Finish high"
       ]
     },
     {
-      "id": "daily-2026-12-15-3",
-      "name": "Pump-Fake Baseline Jumpers",
+      "id": "daily-2026-12-16-3",
+      "name": "Retreat-and-Rise Jumpers",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Sell the shot, take one dribble along the baseline, and rise into a balanced jumper.",
+      "equipment": "1 ball, hoop",
+      "summary": "Create space with a retreat dribble, then rise into a balanced jumper.",
       "steps": [
-        "Start on the short corner with the ball in triple threat.",
-        "Show a real pump fake with your eyes on the rim.",
-        "Take one hard dribble along the baseline toward the corner or toward the lane.",
-        "Stop on balance and shoot a mid-range jumper.",
-        "Go five reps from each side of the floor, then repeat."
+        "Start at the top of the key and drive at the right elbow.",
+        "Hit 2 retreat dribbles to make space.",
+        "Plant, square your feet and shoot.",
+        "Get your rebound and go to the left elbow.",
+        "Count your makes and try to beat it next round."
       ],
       "cues": [
-        "Sell the shot",
-        "One hard bounce",
-        "Square and rise"
+        "Space then rise",
+        "Feet set",
+        "Hold the finish"
       ]
     },
     {
-      "id": "daily-2026-12-15-4",
-      "name": "Four-Corner Dribble Finishes",
+      "id": "daily-2026-12-16-4",
+      "name": "Escape-and-Score Minute Rounds",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop, 4 cones",
-      "summary": "Push the pace from every corner of the half court and finish hard each time.",
+      "equipment": "1 ball, hoop",
+      "summary": "Put the whole workout together at game speed while your legs burn.",
       "steps": [
-        "Set a cone in each corner and at each half-court sideline spot.",
-        "Start at one cone and speed dribble to the rim for a layup.",
-        "Grab your rebound and sprint dribble to the next cone.",
-        "Touch the cone and attack the rim again with your other hand if you can.",
-        "Keep moving around all four cones until the timer ends. Count your makes."
+        "Start at half court with the ball.",
+        "Attack the three-point line, retreat 2 dribbles, then attack again.",
+        "Finish at the rim or pull up, your choice.",
+        "Grab the ball and sprint dribble back to half court.",
+        "Go nonstop for 1 minute, rest 20 seconds, repeat 4 rounds."
       ],
       "cues": [
-        "Push the pace",
-        "Finish strong",
-        "No walking"
+        "Game speed",
+        "Stay low tired",
+        "Make it count"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-16",
-    "name": "Retreat Dribble Scoring",
-    "summary": "Escape pressure with the retreat dribble, then turn it into rim finishes and pull-up jumpers while tired.",
+    "date": "2026-12-17",
+    "name": "Handles & Game-Speed Shooting",
+    "summary": "Warm up the handle, shoot off two hard dribbles, build an active defensive stance, then make free throws on tired legs.",
     "drills": [
       {
-        "id": "daily-2026-12-16-1",
-        "name": "Retreat Dribble Escapes",
+        "id": "daily-2026-12-17-1",
+        "name": "Low-High Rhythm Dribbles",
         "category": "BH",
         "seconds": 180,
-        "equipment": "1 ball, 2 cones",
-        "summary": "Back out of pressure without losing your eyes or the ball.",
+        "equipment": "1 ball",
+        "summary": "Switch dribble heights on a beat to own the ball at any level.",
         "steps": [
-          "Set two cones 3 big steps apart in a straight line.",
-          "Attack the front cone with 3 hard dribbles.",
-          "At the cone, take 2 quick retreat dribbles back, hips low, ball on your side.",
-          "Cross over and attack again.",
-          "Go 90 seconds right hand, 90 seconds left hand."
+          "Get in a wide stance with your chest up.",
+          "Pound three dribbles at ankle height, then three at waist height.",
+          "Keep the rhythm going for 30 seconds with your right hand.",
+          "Switch to your left hand for 30 seconds.",
+          "Finish with a crossover after every low set, both hands."
         ],
         "cues": [
           "Eyes up",
-          "Chest to the defender",
-          "Ball stays back"
+          "Low is hard",
+          "Same rhythm"
         ]
       },
       {
-        "id": "daily-2026-12-16-2",
-        "name": "Shoulder-Dip Rim Turns",
-        "category": "FN",
-        "seconds": 240,
-        "equipment": "1 ball, hoop",
-        "summary": "Turn the corner tight and finish with your shoulder low.",
-        "steps": [
-          "Start on the right wing behind the three-point line.",
-          "Drive baseline side and dip your inside shoulder as you pass the block.",
-          "Take a long last step and finish high off the glass.",
-          "Make 5, then switch to the left wing and use your left hand.",
-          "Finish with 5 more makes from each side."
-        ],
-        "cues": [
-          "Dip the shoulder",
-          "Hug the corner",
-          "Finish high"
-        ]
-      },
-      {
-        "id": "daily-2026-12-16-3",
-        "name": "Retreat-and-Rise Jumpers",
+        "id": "daily-2026-12-17-2",
+        "name": "Two-Dribble Short Corner Jumpers",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball, hoop",
-        "summary": "Create space with a retreat dribble, then rise into a balanced jumper.",
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Attack from the wing with two hard dribbles and rise into a short corner jumper.",
         "steps": [
-          "Start at the top of the key and drive at the right elbow.",
-          "Hit 2 retreat dribbles to make space.",
-          "Plant, square your feet and shoot.",
-          "Get your rebound and go to the left elbow.",
-          "Count your makes and try to beat it next round."
+          "Start on the right wing with the ball in triple threat.",
+          "Take two hard dribbles toward the baseline.",
+          "Plant your feet on the second dribble and square to the rim.",
+          "Shoot and get your own rebound.",
+          "Do 2 minutes on the right side, then 2 minutes on the left."
         ],
         "cues": [
-          "Space then rise",
-          "Feet set",
-          "Hold the finish"
+          "Two hard dribbles",
+          "Feet set first",
+          "Hold the follow-through"
         ]
       },
       {
-        "id": "daily-2026-12-16-4",
-        "name": "Escape-and-Score Minute Rounds",
-        "category": "CN",
-        "seconds": 240,
-        "equipment": "1 ball, hoop",
-        "summary": "Put the whole workout together at game speed while your legs burn.",
+        "id": "daily-2026-12-17-3",
+        "name": "Active Hands Stance Holds",
+        "category": "DF",
+        "seconds": 150,
+        "equipment": "No equipment",
+        "summary": "Hold a low defensive stance while your hands stay busy on the ball.",
         "steps": [
-          "Start at half court with the ball.",
-          "Attack the three-point line, retreat 2 dribbles, then attack again.",
-          "Finish at the rim or pull up, your choice.",
-          "Grab the ball and sprint dribble back to half court.",
-          "Go nonstop for 1 minute, rest 20 seconds, repeat 4 rounds."
+          "Get in a low stance with your feet wider than your shoulders.",
+          "Trace an imaginary ball with your lead hand for 20 seconds.",
+          "Take two quick slides right, then hold and trace again.",
+          "Take two quick slides left, then hold and trace again.",
+          "Rest 10 seconds between rounds and stay low the whole time."
         ],
         "cues": [
-          "Game speed",
-          "Stay low tired",
-          "Make it count"
+          "Sit lower",
+          "Hands busy",
+          "Don't cross feet"
+        ]
+      },
+      {
+        "id": "daily-2026-12-17-4",
+        "name": "Sprint-Back Free Throws",
+        "category": "CN",
+        "seconds": 240,
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Sprint to half court and back, then make free throws while your heart is pounding.",
+        "steps": [
+          "Start at the free throw line with the ball.",
+          "Set the ball down and sprint to half court and back.",
+          "Pick up the ball and shoot two free throws.",
+          "Use your full routine on every shot, no rushing.",
+          "Keep count of your makes and try to beat it next time."
+        ],
+        "cues": [
+          "Breathe, then shoot",
+          "Same routine",
+          "Sprint hard"
         ]
       }
     ]
