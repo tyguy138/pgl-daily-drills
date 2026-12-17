@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-18",
+  "name": "Handles, Jumpers & Finishes",
+  "summary": "Warm up your handle, build range from close in, finish off the baseline, and close with a dribble conditioning set.",
+  "drills": [
+    {
+      "id": "daily-2026-12-18-1",
+      "name": "Push-Pull Dribble Series",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Move the ball forward and back without losing control or your eyes.",
+      "steps": [
+        "Start in a low stance with the ball in your right hand.",
+        "Push the ball out in front for two dribbles, then pull it back to your hip.",
+        "Keep your eyes up on the rim the whole time.",
+        "Do 45 seconds per hand.",
+        "Finish with a crossover every time you pull back, both hands."
+      ],
+      "cues": [
+        "Eyes up",
+        "Stay low",
+        "Pull to hip"
+      ]
+    },
+    {
+      "id": "daily-2026-12-18-2",
+      "name": "Step-Back Ladder Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Start close and earn every step back with a make.",
+      "steps": [
+        "Start 5 feet straight out from the rim.",
+        "Make a shot, then take one big step back.",
+        "Miss, and you stay at that spot until you make.",
+        "Go until the free throw line, then start over on the left side.",
+        "Keep the same form from every spot."
+      ],
+      "cues": [
+        "Same shot",
+        "Hold the finish",
+        "Legs for range"
+      ]
+    },
+    {
+      "id": "daily-2026-12-18-3",
+      "name": "Hip-Shield Baseline Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Drive the baseline and use your body to protect the ball at the rim.",
+      "steps": [
+        "Start on the right wing in triple threat.",
+        "Rip low and drive hard to the baseline.",
+        "Turn your hip and shoulder toward an imaginary defender.",
+        "Finish on the far side of the rim with your outside hand.",
+        "Do 2 minutes each side."
+      ],
+      "cues": [
+        "Rip low",
+        "Shield the ball",
+        "Finish high"
+      ]
+    },
+    {
+      "id": "daily-2026-12-18-4",
+      "name": "Baseline-to-Elbow Dribble Bursts",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Sprint with the ball, stop on balance, and score tired.",
+      "steps": [
+        "Start on the baseline under the hoop.",
+        "Speed dribble to the right elbow and jump stop.",
+        "Shoot one jumper, grab your ball, and sprint back to the baseline.",
+        "Repeat to the left elbow.",
+        "Work 40 seconds, rest 20 seconds, four rounds."
+      ],
+      "cues": [
+        "Sprint, then stop",
+        "Balanced feet",
+        "Score tired"
+      ]
+    }
+  ]
+}
