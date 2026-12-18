@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-19",
+  "name": "Baseline Scoring & Handles",
+  "summary": "Warm up your handle, score from the short corner and baseline, then finish with a dribble sprint ladder.",
+  "drills": [
+    {
+      "id": "daily-2026-12-19-1",
+      "name": "Spider Dribble Rhythm",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Quick, soft touches between your feet to wake up your hands.",
+      "steps": [
+        "Get in a wide stance with your knees bent and the ball between your feet.",
+        "Tap the ball right hand front, left hand front, right hand back, left hand back.",
+        "Keep the dribbles low and quick for 30 seconds, then rest 10.",
+        "Each round, try to go a little faster without losing the ball.",
+        "Finish with 30 seconds eyes up on a spot on the wall."
+      ],
+      "cues": [
+        "Fingertips only",
+        "Stay low",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-2",
+      "name": "Short Corner Fade Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Score from the short corner with balance on a small fade.",
+      "steps": [
+        "Start in the short corner, halfway between the block and the corner.",
+        "Toss the ball out, catch it on two feet and square to the rim.",
+        "Rise up and drift back a little, landing balanced.",
+        "Make 5 from the right side, then 5 from the left.",
+        "Repeat until time runs out and count your makes."
+      ],
+      "cues": [
+        "Square your feet",
+        "Small fade",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-3",
+      "name": "Sweep-Through Baseline Drives",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Sweep the ball low across your body and beat the defender baseline.",
+      "steps": [
+        "Start on the wing in triple threat.",
+        "Jab toward the middle, then sweep the ball low across your knees.",
+        "Take one long dribble baseline with the outside hand.",
+        "Finish on the near side of the rim or go reverse if you run under.",
+        "Do 5 reps from the right wing, then 5 from the left. Repeat."
+      ],
+      "cues": [
+        "Sweep it low",
+        "Long first step",
+        "Rim, not net"
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-4",
+      "name": "Half-Court Dribble Sprint Ladder",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Speed dribble in a ladder to build game legs with the ball.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Speed dribble to the free throw line and back.",
+        "Speed dribble to half court and back.",
+        "Speed dribble to the far free throw line and back.",
+        "Rest 30 seconds and repeat until time runs out. Switch hands each ladder."
+      ],
+      "cues": [
+        "Push it ahead",
+        "Low on turns",
+        "Finish strong"
+      ]
+    }
+  ]
+}
