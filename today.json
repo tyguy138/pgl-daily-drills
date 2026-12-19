@@ -1,171 +1,171 @@
 {
-  "date": "2026-12-18",
-  "name": "Handles, Jumpers & Finishes",
-  "summary": "Warm up your handle, build range from close in, finish off the baseline, and close with a dribble conditioning set.",
+  "date": "2026-12-19",
+  "name": "Baseline Scoring & Handles",
+  "summary": "Warm up your handle, score from the short corner and baseline, then finish with a dribble sprint ladder.",
   "drills": [
     {
-      "id": "daily-2026-12-18-1",
-      "name": "Push-Pull Dribble Series",
+      "id": "daily-2026-12-19-1",
+      "name": "Spider Dribble Rhythm",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Move the ball forward and back without losing control or your eyes.",
+      "summary": "Quick, soft touches between your feet to wake up your hands.",
       "steps": [
-        "Start in a low stance with the ball in your right hand.",
-        "Push the ball out in front for two dribbles, then pull it back to your hip.",
-        "Keep your eyes up on the rim the whole time.",
-        "Do 45 seconds per hand.",
-        "Finish with a crossover every time you pull back, both hands."
+        "Get in a wide stance with your knees bent and the ball between your feet.",
+        "Tap the ball right hand front, left hand front, right hand back, left hand back.",
+        "Keep the dribbles low and quick for 30 seconds, then rest 10.",
+        "Each round, try to go a little faster without losing the ball.",
+        "Finish with 30 seconds eyes up on a spot on the wall."
       ],
       "cues": [
-        "Eyes up",
+        "Fingertips only",
         "Stay low",
-        "Pull to hip"
+        "Eyes up"
       ]
     },
     {
-      "id": "daily-2026-12-18-2",
-      "name": "Step-Back Ladder Jumpers",
+      "id": "daily-2026-12-19-2",
+      "name": "Short Corner Fade Jumpers",
       "category": "SH",
       "seconds": 240,
       "equipment": "1 ball, 1 hoop",
-      "summary": "Start close and earn every step back with a make.",
+      "summary": "Score from the short corner with balance on a small fade.",
       "steps": [
-        "Start 5 feet straight out from the rim.",
-        "Make a shot, then take one big step back.",
-        "Miss, and you stay at that spot until you make.",
-        "Go until the free throw line, then start over on the left side.",
-        "Keep the same form from every spot."
+        "Start in the short corner, halfway between the block and the corner.",
+        "Toss the ball out, catch it on two feet and square to the rim.",
+        "Rise up and drift back a little, landing balanced.",
+        "Make 5 from the right side, then 5 from the left.",
+        "Repeat until time runs out and count your makes."
       ],
       "cues": [
-        "Same shot",
-        "Hold the finish",
-        "Legs for range"
+        "Square your feet",
+        "Small fade",
+        "Hold the finish"
       ]
     },
     {
-      "id": "daily-2026-12-18-3",
-      "name": "Hip-Shield Baseline Finishes",
+      "id": "daily-2026-12-19-3",
+      "name": "Sweep-Through Baseline Drives",
       "category": "FN",
       "seconds": 240,
       "equipment": "1 ball, 1 hoop",
-      "summary": "Drive the baseline and use your body to protect the ball at the rim.",
+      "summary": "Sweep the ball low across your body and beat the defender baseline.",
       "steps": [
-        "Start on the right wing in triple threat.",
-        "Rip low and drive hard to the baseline.",
-        "Turn your hip and shoulder toward an imaginary defender.",
-        "Finish on the far side of the rim with your outside hand.",
-        "Do 2 minutes each side."
+        "Start on the wing in triple threat.",
+        "Jab toward the middle, then sweep the ball low across your knees.",
+        "Take one long dribble baseline with the outside hand.",
+        "Finish on the near side of the rim or go reverse if you run under.",
+        "Do 5 reps from the right wing, then 5 from the left. Repeat."
       ],
       "cues": [
-        "Rip low",
-        "Shield the ball",
-        "Finish high"
+        "Sweep it low",
+        "Long first step",
+        "Rim, not net"
       ]
     },
     {
-      "id": "daily-2026-12-18-4",
-      "name": "Baseline-to-Elbow Dribble Bursts",
+      "id": "daily-2026-12-19-4",
+      "name": "Half-Court Dribble Sprint Ladder",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Sprint with the ball, stop on balance, and score tired.",
+      "equipment": "1 ball",
+      "summary": "Speed dribble in a ladder to build game legs with the ball.",
       "steps": [
-        "Start on the baseline under the hoop.",
-        "Speed dribble to the right elbow and jump stop.",
-        "Shoot one jumper, grab your ball, and sprint back to the baseline.",
-        "Repeat to the left elbow.",
-        "Work 40 seconds, rest 20 seconds, four rounds."
+        "Start on the baseline with the ball.",
+        "Speed dribble to the free throw line and back.",
+        "Speed dribble to half court and back.",
+        "Speed dribble to the far free throw line and back.",
+        "Rest 30 seconds and repeat until time runs out. Switch hands each ladder."
       ],
       "cues": [
-        "Sprint, then stop",
-        "Balanced feet",
-        "Score tired"
+        "Push it ahead",
+        "Low on turns",
+        "Finish strong"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-19",
-    "name": "Baseline Scoring & Handles",
-    "summary": "Warm up your handle, score from the short corner and baseline, then finish with a dribble sprint ladder.",
+    "date": "2026-12-20",
+    "name": "Reads Into Pull-Ups",
+    "summary": "Warm up your handle, read a live closeout, build a one-dribble pull-up, then score it tired.",
     "drills": [
       {
-        "id": "daily-2026-12-19-1",
-        "name": "Spider Dribble Rhythm",
+        "id": "daily-2026-12-20-1",
+        "name": "Freeze-Count Dribble Holds",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Quick, soft touches between your feet to wake up your hands.",
+        "summary": "Pound hard, then freeze the ball in your hand without losing your stance.",
         "steps": [
-          "Get in a wide stance with your knees bent and the ball between your feet.",
-          "Tap the ball right hand front, left hand front, right hand back, left hand back.",
-          "Keep the dribbles low and quick for 30 seconds, then rest 10.",
-          "Each round, try to go a little faster without losing the ball.",
-          "Finish with 30 seconds eyes up on a spot on the wall."
+          "Get in a low stance and pound the ball hard with your right hand.",
+          "Every 5 dribbles, catch the ball on your hip and hold for 2 seconds.",
+          "Keep your eyes up and count your holds out loud.",
+          "Switch to your left hand after 60 seconds.",
+          "Finish the last minute with crossovers, freezing after every 4th cross."
         ],
         "cues": [
-          "Fingertips only",
+          "Eyes up",
           "Stay low",
-          "Eyes up"
+          "Catch it hard"
         ]
       },
       {
-        "id": "daily-2026-12-19-2",
-        "name": "Short Corner Fade Jumpers",
-        "category": "SH",
+        "id": "daily-2026-12-20-2",
+        "name": "Closeout Read Catch Choices",
+        "category": "IQ",
         "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Score from the short corner with balance on a small fade.",
+        "equipment": "1 ball, partner",
+        "summary": "Read how your partner closes out and make the right play on the catch.",
         "steps": [
-          "Start in the short corner, halfway between the block and the corner.",
-          "Toss the ball out, catch it on two feet and square to the rim.",
-          "Rise up and drift back a little, landing balanced.",
-          "Make 5 from the right side, then 5 from the left.",
-          "Repeat until time runs out and count your makes."
+          "Stand on the wing. Your partner passes from the top and closes out.",
+          "Short closeout with hands low? Shoot it.",
+          "Hard closeout with a high hand? Rip through and drive past the front foot.",
+          "Closeout that stops at the elbow? Take one dribble into a pull-up.",
+          "Switch roles after 2 minutes. The closer mixes it up every rep."
         ],
         "cues": [
-          "Square your feet",
-          "Small fade",
+          "Read the feet",
+          "Decide on catch",
+          "No hesitation"
+        ]
+      },
+      {
+        "id": "daily-2026-12-20-3",
+        "name": "Slot One-Dribble Pull-Ups",
+        "category": "SH",
+        "seconds": 240,
+        "equipment": "1 ball",
+        "summary": "Build a clean one-dribble pull-up from the slot going both ways.",
+        "steps": [
+          "Start in the right slot, just inside the three-point line.",
+          "Jab, take one hard dribble right, and rise into a jumper.",
+          "Get your own rebound and go to the left slot.",
+          "Repeat going left. Alternate sides every shot.",
+          "Count makes. Try to beat your score next time."
+        ],
+        "cues": [
+          "Hop into it",
+          "Same shot",
           "Hold the finish"
         ]
       },
       {
-        "id": "daily-2026-12-19-3",
-        "name": "Sweep-Through Baseline Drives",
-        "category": "FN",
-        "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Sweep the ball low across your body and beat the defender baseline.",
-        "steps": [
-          "Start on the wing in triple threat.",
-          "Jab toward the middle, then sweep the ball low across your knees.",
-          "Take one long dribble baseline with the outside hand.",
-          "Finish on the near side of the rim or go reverse if you run under.",
-          "Do 5 reps from the right wing, then 5 from the left. Repeat."
-        ],
-        "cues": [
-          "Sweep it low",
-          "Long first step",
-          "Rim, not net"
-        ]
-      },
-      {
-        "id": "daily-2026-12-19-4",
-        "name": "Half-Court Dribble Sprint Ladder",
+        "id": "daily-2026-12-20-4",
+        "name": "Score-and-Sprint Minute Rounds",
         "category": "CN",
         "seconds": 240,
         "equipment": "1 ball",
-        "summary": "Speed dribble in a ladder to build game legs with the ball.",
+        "summary": "Score, sprint, and shoot under fatigue in short timed rounds.",
         "steps": [
-          "Start on the baseline with the ball.",
-          "Speed dribble to the free throw line and back.",
-          "Speed dribble to half court and back.",
-          "Speed dribble to the far free throw line and back.",
-          "Rest 30 seconds and repeat until time runs out. Switch hands each ladder."
+          "Start at half court. Dribble hard to the rim and finish a layup.",
+          "Rebound and speed dribble back to half court.",
+          "Turn and attack again, stopping for a pull-up at the elbow.",
+          "Keep going layup, pull-up, layup for 45 seconds, then rest 15 seconds.",
+          "Do 4 rounds. Count total makes."
         ],
         "cues": [
-          "Push it ahead",
-          "Low on turns",
+          "Sprint both ways",
+          "Balanced stop",
           "Finish strong"
         ]
       }

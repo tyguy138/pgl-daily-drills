@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-20",
+  "name": "Reads Into Pull-Ups",
+  "summary": "Warm up your handle, read a live closeout, build a one-dribble pull-up, then score it tired.",
+  "drills": [
+    {
+      "id": "daily-2026-12-20-1",
+      "name": "Freeze-Count Dribble Holds",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Pound hard, then freeze the ball in your hand without losing your stance.",
+      "steps": [
+        "Get in a low stance and pound the ball hard with your right hand.",
+        "Every 5 dribbles, catch the ball on your hip and hold for 2 seconds.",
+        "Keep your eyes up and count your holds out loud.",
+        "Switch to your left hand after 60 seconds.",
+        "Finish the last minute with crossovers, freezing after every 4th cross."
+      ],
+      "cues": [
+        "Eyes up",
+        "Stay low",
+        "Catch it hard"
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-2",
+      "name": "Closeout Read Catch Choices",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Read how your partner closes out and make the right play on the catch.",
+      "steps": [
+        "Stand on the wing. Your partner passes from the top and closes out.",
+        "Short closeout with hands low? Shoot it.",
+        "Hard closeout with a high hand? Rip through and drive past the front foot.",
+        "Closeout that stops at the elbow? Take one dribble into a pull-up.",
+        "Switch roles after 2 minutes. The closer mixes it up every rep."
+      ],
+      "cues": [
+        "Read the feet",
+        "Decide on catch",
+        "No hesitation"
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-3",
+      "name": "Slot One-Dribble Pull-Ups",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Build a clean one-dribble pull-up from the slot going both ways.",
+      "steps": [
+        "Start in the right slot, just inside the three-point line.",
+        "Jab, take one hard dribble right, and rise into a jumper.",
+        "Get your own rebound and go to the left slot.",
+        "Repeat going left. Alternate sides every shot.",
+        "Count makes. Try to beat your score next time."
+      ],
+      "cues": [
+        "Hop into it",
+        "Same shot",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-4",
+      "name": "Score-and-Sprint Minute Rounds",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Score, sprint, and shoot under fatigue in short timed rounds.",
+      "steps": [
+        "Start at half court. Dribble hard to the rim and finish a layup.",
+        "Rebound and speed dribble back to half court.",
+        "Turn and attack again, stopping for a pull-up at the elbow.",
+        "Keep going layup, pull-up, layup for 45 seconds, then rest 15 seconds.",
+        "Do 4 rounds. Count total makes."
+      ],
+      "cues": [
+        "Sprint both ways",
+        "Balanced stop",
+        "Finish strong"
+      ]
+    }
+  ]
+}
