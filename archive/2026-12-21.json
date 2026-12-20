@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-21",
+  "name": "Handles Into Jumpers",
+  "summary": "Warm up your hands, score off the inside-out and the glass, then hit shots with tired legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-21-1",
+      "name": "Seated-to-Standing Dribble Climb",
+      "category": "BH",
+      "seconds": 150,
+      "equipment": "1 ball",
+      "summary": "Wake up your hands with low, quick dribbles as you climb from sitting to stance.",
+      "steps": [
+        "Sit on the floor and pound the ball hard at your side with your right hand for 20 dribbles.",
+        "Come up to your knees and do 20 more with the right hand.",
+        "Stand in a low stance and do 20 more, keeping it below your knee.",
+        "Switch to your left hand and repeat all three levels.",
+        "Finish with 20 crossovers in your stance."
+      ],
+      "cues": [
+        "Pound it hard",
+        "Eyes up",
+        "Stay low"
+      ]
+    },
+    {
+      "id": "daily-2026-12-21-2",
+      "name": "Inside-Out Elbow Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Sell the crossover with an inside-out dribble, then rise into an elbow jumper.",
+      "steps": [
+        "Start at the top of the key with the ball in your right hand.",
+        "Dribble toward the right elbow and fake a crossover by rolling the ball inside, then pull it back out.",
+        "Take one hard dribble to the elbow and rise into your jumper.",
+        "Do 5 shots going right, then 5 going left with your left hand.",
+        "Keep going until time runs out. Count your makes."
+      ],
+      "cues": [
+        "Sell the cross",
+        "Hop into it",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-21-3",
+      "name": "Low-Glass Kiss Finishes",
+      "category": "FN",
+      "seconds": 210,
+      "equipment": "1 ball",
+      "summary": "Finish off the low part of the backboard from tough angles near the block.",
+      "steps": [
+        "Start on the right wing and drive baseline with your right hand.",
+        "Pick up the ball outside the block and lay it soft off the low corner of the square.",
+        "Rebound, go to the left wing and drive baseline with your left hand.",
+        "Finish with your left hand off the low glass.",
+        "Alternate sides. Go game speed once you hit 4 in a row."
+      ],
+      "cues": [
+        "Soft touch",
+        "Low on glass",
+        "Outside hand"
+      ]
+    },
+    {
+      "id": "daily-2026-12-21-4",
+      "name": "Halfcourt Dribble-Burn Makes",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Sprint with the ball, then knock down shots when your legs are tired.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Speed dribble to half court and back with your right hand.",
+        "Pull up for an elbow jumper as soon as you get back.",
+        "Repeat with your left hand going to half court.",
+        "Keep going until time runs out. Try to beat your makes from last time."
+      ],
+      "cues": [
+        "Push the pace",
+        "Legs under you",
+        "Same shot tired"
+      ]
+    }
+  ]
+}
