@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-22",
+  "name": "Drive Reads & Jumpers",
+  "summary": "Loosen your handle, read the help defender on drives, score from triple threat, then finish tired with game-speed layups.",
+  "drills": [
+    {
+      "id": "daily-2026-12-22-1",
+      "name": "Under-Leg Rocker Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Rock the defender with a between-the-legs dribble and a shoulder fake.",
+      "steps": [
+        "Start in a low stance with the ball in your right hand.",
+        "Rock your shoulders forward, then pull back and dribble between your legs.",
+        "Rock again on the other side and go back through.",
+        "Keep a steady rhythm for 45 seconds, then rest 15.",
+        "Finish the last round with an explosive step out of the last rock."
+      ],
+      "cues": [
+        "Eyes up",
+        "Sell the rock",
+        "Stay low"
+      ]
+    },
+    {
+      "id": "daily-2026-12-22-2",
+      "name": "Help-Step Floater-or-Rim Reads",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Drive the lane and read whether help steps up or stays home.",
+      "steps": [
+        "Start on the wing. Your partner stands in the paint as the help defender.",
+        "Drive hard to the middle of the lane.",
+        "If your partner steps up to you, stop and shoot a floater.",
+        "If your partner stays at the rim, keep going for a layup or jump stop.",
+        "Your partner picks one choice at the last second. Do 10 reps each side."
+      ],
+      "cues": [
+        "Read the feet",
+        "Decide early",
+        "Finish strong"
+      ]
+    },
+    {
+      "id": "daily-2026-12-22-3",
+      "name": "Triple-Threat Jab Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Use a jab step to create space, then shoot or drive into a pull-up.",
+      "steps": [
+        "Start at the right elbow in triple threat with the ball on your hip.",
+        "Jab hard with your lead foot, then step back and shoot.",
+        "Next rep, jab and go with one dribble into a pull-up.",
+        "Grab your rebound and do 5 reps, then move to the left elbow.",
+        "Keep rotating sides until time is up."
+      ],
+      "cues": [
+        "Sharp jab",
+        "Shot ready",
+        "Balance first"
+      ]
+    },
+    {
+      "id": "daily-2026-12-22-4",
+      "name": "Elbow-to-Elbow Finish Repeats",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Stay sharp at the rim while your legs get tired.",
+      "steps": [
+        "Start at the left elbow with the ball.",
+        "Defensive slide to the right elbow and touch the floor.",
+        "Sprint back, pick up the ball, and drive for a right-hand layup.",
+        "Rebound, dribble back to the elbow, and repeat to the left side.",
+        "Work 50 seconds, rest 10. Do 4 rounds."
+      ],
+      "cues": [
+        "Touch the line",
+        "Eyes on rim",
+        "Stay quick"
+      ]
+    }
+  ]
+}
