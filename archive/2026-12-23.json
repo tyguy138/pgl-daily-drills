@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-23",
+  "name": "Handles, Shooting & Defense",
+  "summary": "Tighten your crossover, hop into elbow jumpers, slide to recover on defense, then finish tired at the rim.",
+  "drills": [
+    {
+      "id": "daily-2026-12-23-1",
+      "name": "Pocket-Pull Crossovers",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Pull the ball into your hip pocket, then snap a low crossover.",
+      "steps": [
+        "Stand in a low stance with the ball in your right hand.",
+        "Pull the ball back to your right hip and hold it for one count.",
+        "Snap a low crossover to your left hand below your knees.",
+        "Pull it to your left hip, hold, and cross back.",
+        "After 90 seconds, walk forward while you do it."
+      ],
+      "cues": [
+        "Hide the ball",
+        "Snap it low",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-2",
+      "name": "Elbow Hop-Gather Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Take one hard dribble, hop into a balanced stop, and rise straight up.",
+      "steps": [
+        "Start at the top of the key, facing the right elbow.",
+        "Take one hard dribble toward the elbow.",
+        "Pick up the ball and land on both feet at the same time.",
+        "Rise straight up and shoot. Hold your follow-through.",
+        "Get your rebound and go to the left elbow. Keep alternating."
+      ],
+      "cues": [
+        "Land on two",
+        "Straight up",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-3",
+      "name": "Lane-Line Shuffle Recoveries",
+      "category": "DF",
+      "seconds": 180,
+      "equipment": "Nothing",
+      "summary": "Slide hard, get beat, turn and run to recover, then sit back in your stance.",
+      "steps": [
+        "Start on one lane line in a low defensive stance.",
+        "Slide across the lane to the other line. Don't cross your feet.",
+        "Pretend you got beat. Turn your hips and sprint three steps up the floor.",
+        "Plant, drop into your stance, and slide back to the lane.",
+        "Rest 15 seconds after every 3 reps."
+      ],
+      "cues": [
+        "Stay low",
+        "Turn and run",
+        "Sit back down"
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-4",
+      "name": "Four-Line Finish Sprints",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Sprint the lines, then finish a layup while your legs are tired.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Sprint to the free-throw line and back, dribbling.",
+        "Sprint to half court and back, dribbling.",
+        "Attack the rim right away and make a layup.",
+        "Rest 30 seconds. Switch your finishing hand every round."
+      ],
+      "cues": [
+        "Push the pace",
+        "Touch every line",
+        "Finish strong"
+      ]
+    }
+  ]
+}

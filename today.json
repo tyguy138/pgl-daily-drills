@@ -1,172 +1,172 @@
 {
-  "date": "2026-12-21",
-  "name": "Handles Into Jumpers",
-  "summary": "Warm up your hands, score off the inside-out and the glass, then hit shots with tired legs.",
+  "date": "2026-12-22",
+  "name": "Drive Reads & Jumpers",
+  "summary": "Loosen your handle, read the help defender on drives, score from triple threat, then finish tired with game-speed layups.",
   "drills": [
     {
-      "id": "daily-2026-12-21-1",
-      "name": "Seated-to-Standing Dribble Climb",
+      "id": "daily-2026-12-22-1",
+      "name": "Under-Leg Rocker Dribbles",
       "category": "BH",
-      "seconds": 150,
+      "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Wake up your hands with low, quick dribbles as you climb from sitting to stance.",
+      "summary": "Rock the defender with a between-the-legs dribble and a shoulder fake.",
       "steps": [
-        "Sit on the floor and pound the ball hard at your side with your right hand for 20 dribbles.",
-        "Come up to your knees and do 20 more with the right hand.",
-        "Stand in a low stance and do 20 more, keeping it below your knee.",
-        "Switch to your left hand and repeat all three levels.",
-        "Finish with 20 crossovers in your stance."
+        "Start in a low stance with the ball in your right hand.",
+        "Rock your shoulders forward, then pull back and dribble between your legs.",
+        "Rock again on the other side and go back through.",
+        "Keep a steady rhythm for 45 seconds, then rest 15.",
+        "Finish the last round with an explosive step out of the last rock."
       ],
       "cues": [
-        "Pound it hard",
         "Eyes up",
+        "Sell the rock",
         "Stay low"
       ]
     },
     {
-      "id": "daily-2026-12-21-2",
-      "name": "Inside-Out Elbow Jumpers",
+      "id": "daily-2026-12-22-2",
+      "name": "Help-Step Floater-or-Rim Reads",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Drive the lane and read whether help steps up or stays home.",
+      "steps": [
+        "Start on the wing. Your partner stands in the paint as the help defender.",
+        "Drive hard to the middle of the lane.",
+        "If your partner steps up to you, stop and shoot a floater.",
+        "If your partner stays at the rim, keep going for a layup or jump stop.",
+        "Your partner picks one choice at the last second. Do 10 reps each side."
+      ],
+      "cues": [
+        "Read the feet",
+        "Decide early",
+        "Finish strong"
+      ]
+    },
+    {
+      "id": "daily-2026-12-22-3",
+      "name": "Triple-Threat Jab Jumpers",
       "category": "SH",
       "seconds": 240,
       "equipment": "1 ball",
-      "summary": "Sell the crossover with an inside-out dribble, then rise into an elbow jumper.",
+      "summary": "Use a jab step to create space, then shoot or drive into a pull-up.",
       "steps": [
-        "Start at the top of the key with the ball in your right hand.",
-        "Dribble toward the right elbow and fake a crossover by rolling the ball inside, then pull it back out.",
-        "Take one hard dribble to the elbow and rise into your jumper.",
-        "Do 5 shots going right, then 5 going left with your left hand.",
-        "Keep going until time runs out. Count your makes."
+        "Start at the right elbow in triple threat with the ball on your hip.",
+        "Jab hard with your lead foot, then step back and shoot.",
+        "Next rep, jab and go with one dribble into a pull-up.",
+        "Grab your rebound and do 5 reps, then move to the left elbow.",
+        "Keep rotating sides until time is up."
       ],
       "cues": [
-        "Sell the cross",
-        "Hop into it",
-        "Hold the finish"
+        "Sharp jab",
+        "Shot ready",
+        "Balance first"
       ]
     },
     {
-      "id": "daily-2026-12-21-3",
-      "name": "Low-Glass Kiss Finishes",
-      "category": "FN",
-      "seconds": 210,
-      "equipment": "1 ball",
-      "summary": "Finish off the low part of the backboard from tough angles near the block.",
-      "steps": [
-        "Start on the right wing and drive baseline with your right hand.",
-        "Pick up the ball outside the block and lay it soft off the low corner of the square.",
-        "Rebound, go to the left wing and drive baseline with your left hand.",
-        "Finish with your left hand off the low glass.",
-        "Alternate sides. Go game speed once you hit 4 in a row."
-      ],
-      "cues": [
-        "Soft touch",
-        "Low on glass",
-        "Outside hand"
-      ]
-    },
-    {
-      "id": "daily-2026-12-21-4",
-      "name": "Halfcourt Dribble-Burn Makes",
+      "id": "daily-2026-12-22-4",
+      "name": "Elbow-to-Elbow Finish Repeats",
       "category": "CN",
       "seconds": 240,
       "equipment": "1 ball",
-      "summary": "Sprint with the ball, then knock down shots when your legs are tired.",
+      "summary": "Stay sharp at the rim while your legs get tired.",
       "steps": [
-        "Start on the baseline with the ball.",
-        "Speed dribble to half court and back with your right hand.",
-        "Pull up for an elbow jumper as soon as you get back.",
-        "Repeat with your left hand going to half court.",
-        "Keep going until time runs out. Try to beat your makes from last time."
+        "Start at the left elbow with the ball.",
+        "Defensive slide to the right elbow and touch the floor.",
+        "Sprint back, pick up the ball, and drive for a right-hand layup.",
+        "Rebound, dribble back to the elbow, and repeat to the left side.",
+        "Work 50 seconds, rest 10. Do 4 rounds."
       ],
       "cues": [
-        "Push the pace",
-        "Legs under you",
-        "Same shot tired"
+        "Touch the line",
+        "Eyes on rim",
+        "Stay quick"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-22",
-    "name": "Drive Reads & Jumpers",
-    "summary": "Loosen your handle, read the help defender on drives, score from triple threat, then finish tired with game-speed layups.",
+    "date": "2026-12-23",
+    "name": "Handles, Shooting & Defense",
+    "summary": "Tighten your crossover, hop into elbow jumpers, slide to recover on defense, then finish tired at the rim.",
     "drills": [
       {
-        "id": "daily-2026-12-22-1",
-        "name": "Under-Leg Rocker Dribbles",
+        "id": "daily-2026-12-23-1",
+        "name": "Pocket-Pull Crossovers",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Rock the defender with a between-the-legs dribble and a shoulder fake.",
+        "summary": "Pull the ball into your hip pocket, then snap a low crossover.",
         "steps": [
-          "Start in a low stance with the ball in your right hand.",
-          "Rock your shoulders forward, then pull back and dribble between your legs.",
-          "Rock again on the other side and go back through.",
-          "Keep a steady rhythm for 45 seconds, then rest 15.",
-          "Finish the last round with an explosive step out of the last rock."
+          "Stand in a low stance with the ball in your right hand.",
+          "Pull the ball back to your right hip and hold it for one count.",
+          "Snap a low crossover to your left hand below your knees.",
+          "Pull it to your left hip, hold, and cross back.",
+          "After 90 seconds, walk forward while you do it."
         ],
         "cues": [
-          "Eyes up",
-          "Sell the rock",
-          "Stay low"
+          "Hide the ball",
+          "Snap it low",
+          "Eyes up"
         ]
       },
       {
-        "id": "daily-2026-12-22-2",
-        "name": "Help-Step Floater-or-Rim Reads",
-        "category": "IQ",
-        "seconds": 240,
-        "equipment": "1 ball, partner",
-        "summary": "Drive the lane and read whether help steps up or stays home.",
-        "steps": [
-          "Start on the wing. Your partner stands in the paint as the help defender.",
-          "Drive hard to the middle of the lane.",
-          "If your partner steps up to you, stop and shoot a floater.",
-          "If your partner stays at the rim, keep going for a layup or jump stop.",
-          "Your partner picks one choice at the last second. Do 10 reps each side."
-        ],
-        "cues": [
-          "Read the feet",
-          "Decide early",
-          "Finish strong"
-        ]
-      },
-      {
-        "id": "daily-2026-12-22-3",
-        "name": "Triple-Threat Jab Jumpers",
+        "id": "daily-2026-12-23-2",
+        "name": "Elbow Hop-Gather Jumpers",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Use a jab step to create space, then shoot or drive into a pull-up.",
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Take one hard dribble, hop into a balanced stop, and rise straight up.",
         "steps": [
-          "Start at the right elbow in triple threat with the ball on your hip.",
-          "Jab hard with your lead foot, then step back and shoot.",
-          "Next rep, jab and go with one dribble into a pull-up.",
-          "Grab your rebound and do 5 reps, then move to the left elbow.",
-          "Keep rotating sides until time is up."
+          "Start at the top of the key, facing the right elbow.",
+          "Take one hard dribble toward the elbow.",
+          "Pick up the ball and land on both feet at the same time.",
+          "Rise straight up and shoot. Hold your follow-through.",
+          "Get your rebound and go to the left elbow. Keep alternating."
         ],
         "cues": [
-          "Sharp jab",
-          "Shot ready",
-          "Balance first"
+          "Land on two",
+          "Straight up",
+          "Hold the finish"
         ]
       },
       {
-        "id": "daily-2026-12-22-4",
-        "name": "Elbow-to-Elbow Finish Repeats",
-        "category": "CN",
-        "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Stay sharp at the rim while your legs get tired.",
+        "id": "daily-2026-12-23-3",
+        "name": "Lane-Line Shuffle Recoveries",
+        "category": "DF",
+        "seconds": 180,
+        "equipment": "Nothing",
+        "summary": "Slide hard, get beat, turn and run to recover, then sit back in your stance.",
         "steps": [
-          "Start at the left elbow with the ball.",
-          "Defensive slide to the right elbow and touch the floor.",
-          "Sprint back, pick up the ball, and drive for a right-hand layup.",
-          "Rebound, dribble back to the elbow, and repeat to the left side.",
-          "Work 50 seconds, rest 10. Do 4 rounds."
+          "Start on one lane line in a low defensive stance.",
+          "Slide across the lane to the other line. Don't cross your feet.",
+          "Pretend you got beat. Turn your hips and sprint three steps up the floor.",
+          "Plant, drop into your stance, and slide back to the lane.",
+          "Rest 15 seconds after every 3 reps."
         ],
         "cues": [
-          "Touch the line",
-          "Eyes on rim",
-          "Stay quick"
+          "Stay low",
+          "Turn and run",
+          "Sit back down"
+        ]
+      },
+      {
+        "id": "daily-2026-12-23-4",
+        "name": "Four-Line Finish Sprints",
+        "category": "CN",
+        "seconds": 240,
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Sprint the lines, then finish a layup while your legs are tired.",
+        "steps": [
+          "Start on the baseline with the ball.",
+          "Sprint to the free-throw line and back, dribbling.",
+          "Sprint to half court and back, dribbling.",
+          "Attack the rim right away and make a layup.",
+          "Rest 30 seconds. Switch your finishing hand every round."
+        ],
+        "cues": [
+          "Push the pace",
+          "Touch every line",
+          "Finish strong"
         ]
       }
     ]
