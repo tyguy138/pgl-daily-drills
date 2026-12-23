@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "name": "Rhythm Shooting & Finishing",
+  "summary": "Warm up your handle, hit spin-toss corner jumpers, stretch out long finishes, then push your legs with wing-to-wing drive intervals.",
+  "drills": [
+    {
+      "id": "daily-2026-12-24-1",
+      "name": "Hip-Wrap Dribble Starts",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Wake up your hands with wraps, then burst out on the dribble.",
+      "steps": [
+        "Stand in a low stance and wrap the ball around your waist 5 times each way.",
+        "On the last wrap, push out into a hard dribble for 3 steps.",
+        "Stop, wrap the ball 5 times the other way, then go out with your other hand.",
+        "Keep it moving for the full time. Get faster each round."
+      ],
+      "cues": [
+        "Stay low",
+        "Eyes up",
+        "Push it out"
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-2",
+      "name": "Spin-Toss Corner Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Toss yourself a pass, hop into your shot and hold your follow-through.",
+      "steps": [
+        "Start in the corner a step inside the three-point line.",
+        "Spin the ball out in front of you with backspin so it bounces back.",
+        "Catch it on a quick hop with both feet landing together, square to the rim.",
+        "Rise and shoot. Hold your follow-through until the ball lands.",
+        "Make 5, then switch to the other corner. Repeat."
+      ],
+      "cues": [
+        "Hop and square",
+        "Hold it",
+        "Feet ready"
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-3",
+      "name": "Long-Arm Reach Finishes",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Finish around a shot blocker by reaching the ball out early and away.",
+      "steps": [
+        "Start on the wing and take one hard dribble toward the block.",
+        "Take a long last step and reach the ball out away from your body.",
+        "Lay it high off the glass with the hand farthest from the middle.",
+        "Do 5 from the right side, then 5 from the left.",
+        "Keep going until time runs out."
+      ],
+      "cues": [
+        "Reach it out",
+        "High off glass",
+        "Long last step"
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-4",
+      "name": "Wing-to-Wing Drive Intervals",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Score, sprint to the other wing and attack again while you are tired.",
+      "steps": [
+        "Start on the right wing and drive hard for a layup.",
+        "Grab the ball and speed dribble out to the left wing.",
+        "Turn and drive again for a layup the other way.",
+        "Go for 30 seconds, then rest 30 seconds. Count your makes.",
+        "Do 4 rounds and try to beat your first round's makes."
+      ],
+      "cues": [
+        "Sprint out",
+        "Finish strong",
+        "Beat your count"
+      ]
+    }
+  ]
+}
