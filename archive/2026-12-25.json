@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-25",
+  "name": "Shooting & Defensive Footwork",
+  "summary": "Warm up your handle, shoot off a lift cut, sharpen your defensive turns, then finish with slide-and-shoot conditioning rounds.",
+  "drills": [
+    {
+      "id": "daily-2026-12-25-1",
+      "name": "Crossover Tempo Taps",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Control the crossover at three speeds without looking down.",
+      "steps": [
+        "Stand in an athletic stance with the ball in your right hand.",
+        "Do 10 slow crossovers, low and wide, below the knee.",
+        "Do 10 at medium speed, then 10 as fast as you can control.",
+        "Rest 10 seconds and repeat the set starting with your left hand.",
+        "Keep your eyes on the rim the whole time."
+      ],
+      "cues": [
+        "Eyes on rim",
+        "Low and wide",
+        "Snap it across"
+      ]
+    },
+    {
+      "id": "daily-2026-12-25-2",
+      "name": "Corner-to-Wing Lift Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Lift from the corner to the wing and shoot on balance.",
+      "steps": [
+        "Start in the right corner with the ball.",
+        "Spin the ball out to the wing area in front of you.",
+        "Lift up to the wing, catch with your feet ready, and shoot.",
+        "Get your rebound and jog back to the corner.",
+        "Do 2 minutes on the right side, then 2 minutes on the left side."
+      ],
+      "cues": [
+        "Feet ready early",
+        "Hop into it",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-25-3",
+      "name": "Two-Cone Swing-Gate Slides",
+      "category": "DF",
+      "seconds": 180,
+      "equipment": "2 cones",
+      "summary": "Turn your hips fast when the driver changes direction.",
+      "steps": [
+        "Set one cone at the elbow and one at the block on the same side.",
+        "Start at the elbow cone in a low defensive stance.",
+        "Slide toward the block, then open your hips and drop-step back to the elbow.",
+        "Slide back to the block from the other direction.",
+        "Go hard for 40 seconds, rest 20 seconds, repeat 3 times."
+      ],
+      "cues": [
+        "Stay low",
+        "Open the gate",
+        "Quick feet"
+      ]
+    },
+    {
+      "id": "daily-2026-12-25-4",
+      "name": "Slide-and-Shoot Lane Rounds",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Shoot well when your legs are tired.",
+      "steps": [
+        "Set the ball at the top of the key.",
+        "Slide lane line to lane line 4 times.",
+        "Sprint to the ball, pick it up, and shoot a jumper from the elbow.",
+        "Rebound, put the ball back at the top, and go again right away.",
+        "Work 1 minute, rest 20 seconds, and do 3 rounds. Count your makes."
+      ],
+      "cues": [
+        "Tired legs, same form",
+        "Sprint to it",
+        "Square up"
+      ]
+    }
+  ]
+}

@@ -1,171 +1,171 @@
 {
-  "date": "2026-12-23",
-  "name": "Handles, Shooting & Defense",
-  "summary": "Tighten your crossover, hop into elbow jumpers, slide to recover on defense, then finish tired at the rim.",
+  "date": "2026-12-24",
+  "name": "Rhythm Shooting & Finishing",
+  "summary": "Warm up your handle, hit spin-toss corner jumpers, stretch out long finishes, then push your legs with wing-to-wing drive intervals.",
   "drills": [
     {
-      "id": "daily-2026-12-23-1",
-      "name": "Pocket-Pull Crossovers",
+      "id": "daily-2026-12-24-1",
+      "name": "Hip-Wrap Dribble Starts",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Pull the ball into your hip pocket, then snap a low crossover.",
+      "summary": "Wake up your hands with wraps, then burst out on the dribble.",
       "steps": [
-        "Stand in a low stance with the ball in your right hand.",
-        "Pull the ball back to your right hip and hold it for one count.",
-        "Snap a low crossover to your left hand below your knees.",
-        "Pull it to your left hip, hold, and cross back.",
-        "After 90 seconds, walk forward while you do it."
-      ],
-      "cues": [
-        "Hide the ball",
-        "Snap it low",
-        "Eyes up"
-      ]
-    },
-    {
-      "id": "daily-2026-12-23-2",
-      "name": "Elbow Hop-Gather Jumpers",
-      "category": "SH",
-      "seconds": 240,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Take one hard dribble, hop into a balanced stop, and rise straight up.",
-      "steps": [
-        "Start at the top of the key, facing the right elbow.",
-        "Take one hard dribble toward the elbow.",
-        "Pick up the ball and land on both feet at the same time.",
-        "Rise straight up and shoot. Hold your follow-through.",
-        "Get your rebound and go to the left elbow. Keep alternating."
-      ],
-      "cues": [
-        "Land on two",
-        "Straight up",
-        "Hold the finish"
-      ]
-    },
-    {
-      "id": "daily-2026-12-23-3",
-      "name": "Lane-Line Shuffle Recoveries",
-      "category": "DF",
-      "seconds": 180,
-      "equipment": "Nothing",
-      "summary": "Slide hard, get beat, turn and run to recover, then sit back in your stance.",
-      "steps": [
-        "Start on one lane line in a low defensive stance.",
-        "Slide across the lane to the other line. Don't cross your feet.",
-        "Pretend you got beat. Turn your hips and sprint three steps up the floor.",
-        "Plant, drop into your stance, and slide back to the lane.",
-        "Rest 15 seconds after every 3 reps."
+        "Stand in a low stance and wrap the ball around your waist 5 times each way.",
+        "On the last wrap, push out into a hard dribble for 3 steps.",
+        "Stop, wrap the ball 5 times the other way, then go out with your other hand.",
+        "Keep it moving for the full time. Get faster each round."
       ],
       "cues": [
         "Stay low",
-        "Turn and run",
-        "Sit back down"
+        "Eyes up",
+        "Push it out"
       ]
     },
     {
-      "id": "daily-2026-12-23-4",
-      "name": "Four-Line Finish Sprints",
+      "id": "daily-2026-12-24-2",
+      "name": "Spin-Toss Corner Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Toss yourself a pass, hop into your shot and hold your follow-through.",
+      "steps": [
+        "Start in the corner a step inside the three-point line.",
+        "Spin the ball out in front of you with backspin so it bounces back.",
+        "Catch it on a quick hop with both feet landing together, square to the rim.",
+        "Rise and shoot. Hold your follow-through until the ball lands.",
+        "Make 5, then switch to the other corner. Repeat."
+      ],
+      "cues": [
+        "Hop and square",
+        "Hold it",
+        "Feet ready"
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-3",
+      "name": "Long-Arm Reach Finishes",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Finish around a shot blocker by reaching the ball out early and away.",
+      "steps": [
+        "Start on the wing and take one hard dribble toward the block.",
+        "Take a long last step and reach the ball out away from your body.",
+        "Lay it high off the glass with the hand farthest from the middle.",
+        "Do 5 from the right side, then 5 from the left.",
+        "Keep going until time runs out."
+      ],
+      "cues": [
+        "Reach it out",
+        "High off glass",
+        "Long last step"
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-4",
+      "name": "Wing-to-Wing Drive Intervals",
       "category": "CN",
       "seconds": 240,
       "equipment": "1 ball, 1 hoop",
-      "summary": "Sprint the lines, then finish a layup while your legs are tired.",
+      "summary": "Score, sprint to the other wing and attack again while you are tired.",
       "steps": [
-        "Start on the baseline with the ball.",
-        "Sprint to the free-throw line and back, dribbling.",
-        "Sprint to half court and back, dribbling.",
-        "Attack the rim right away and make a layup.",
-        "Rest 30 seconds. Switch your finishing hand every round."
+        "Start on the right wing and drive hard for a layup.",
+        "Grab the ball and speed dribble out to the left wing.",
+        "Turn and drive again for a layup the other way.",
+        "Go for 30 seconds, then rest 30 seconds. Count your makes.",
+        "Do 4 rounds and try to beat your first round's makes."
       ],
       "cues": [
-        "Push the pace",
-        "Touch every line",
-        "Finish strong"
+        "Sprint out",
+        "Finish strong",
+        "Beat your count"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-24",
-    "name": "Rhythm Shooting & Finishing",
-    "summary": "Warm up your handle, hit spin-toss corner jumpers, stretch out long finishes, then push your legs with wing-to-wing drive intervals.",
+    "date": "2026-12-25",
+    "name": "Shooting & Defensive Footwork",
+    "summary": "Warm up your handle, shoot off a lift cut, sharpen your defensive turns, then finish with slide-and-shoot conditioning rounds.",
     "drills": [
       {
-        "id": "daily-2026-12-24-1",
-        "name": "Hip-Wrap Dribble Starts",
+        "id": "daily-2026-12-25-1",
+        "name": "Crossover Tempo Taps",
         "category": "BH",
         "seconds": 180,
         "equipment": "1 ball",
-        "summary": "Wake up your hands with wraps, then burst out on the dribble.",
+        "summary": "Control the crossover at three speeds without looking down.",
         "steps": [
-          "Stand in a low stance and wrap the ball around your waist 5 times each way.",
-          "On the last wrap, push out into a hard dribble for 3 steps.",
-          "Stop, wrap the ball 5 times the other way, then go out with your other hand.",
-          "Keep it moving for the full time. Get faster each round."
+          "Stand in an athletic stance with the ball in your right hand.",
+          "Do 10 slow crossovers, low and wide, below the knee.",
+          "Do 10 at medium speed, then 10 as fast as you can control.",
+          "Rest 10 seconds and repeat the set starting with your left hand.",
+          "Keep your eyes on the rim the whole time."
+        ],
+        "cues": [
+          "Eyes on rim",
+          "Low and wide",
+          "Snap it across"
+        ]
+      },
+      {
+        "id": "daily-2026-12-25-2",
+        "name": "Corner-to-Wing Lift Jumpers",
+        "category": "SH",
+        "seconds": 240,
+        "equipment": "1 ball",
+        "summary": "Lift from the corner to the wing and shoot on balance.",
+        "steps": [
+          "Start in the right corner with the ball.",
+          "Spin the ball out to the wing area in front of you.",
+          "Lift up to the wing, catch with your feet ready, and shoot.",
+          "Get your rebound and jog back to the corner.",
+          "Do 2 minutes on the right side, then 2 minutes on the left side."
+        ],
+        "cues": [
+          "Feet ready early",
+          "Hop into it",
+          "Hold the finish"
+        ]
+      },
+      {
+        "id": "daily-2026-12-25-3",
+        "name": "Two-Cone Swing-Gate Slides",
+        "category": "DF",
+        "seconds": 180,
+        "equipment": "2 cones",
+        "summary": "Turn your hips fast when the driver changes direction.",
+        "steps": [
+          "Set one cone at the elbow and one at the block on the same side.",
+          "Start at the elbow cone in a low defensive stance.",
+          "Slide toward the block, then open your hips and drop-step back to the elbow.",
+          "Slide back to the block from the other direction.",
+          "Go hard for 40 seconds, rest 20 seconds, repeat 3 times."
         ],
         "cues": [
           "Stay low",
-          "Eyes up",
-          "Push it out"
+          "Open the gate",
+          "Quick feet"
         ]
       },
       {
-        "id": "daily-2026-12-24-2",
-        "name": "Spin-Toss Corner Jumpers",
-        "category": "SH",
-        "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Toss yourself a pass, hop into your shot and hold your follow-through.",
-        "steps": [
-          "Start in the corner a step inside the three-point line.",
-          "Spin the ball out in front of you with backspin so it bounces back.",
-          "Catch it on a quick hop with both feet landing together, square to the rim.",
-          "Rise and shoot. Hold your follow-through until the ball lands.",
-          "Make 5, then switch to the other corner. Repeat."
-        ],
-        "cues": [
-          "Hop and square",
-          "Hold it",
-          "Feet ready"
-        ]
-      },
-      {
-        "id": "daily-2026-12-24-3",
-        "name": "Long-Arm Reach Finishes",
-        "category": "FN",
-        "seconds": 180,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Finish around a shot blocker by reaching the ball out early and away.",
-        "steps": [
-          "Start on the wing and take one hard dribble toward the block.",
-          "Take a long last step and reach the ball out away from your body.",
-          "Lay it high off the glass with the hand farthest from the middle.",
-          "Do 5 from the right side, then 5 from the left.",
-          "Keep going until time runs out."
-        ],
-        "cues": [
-          "Reach it out",
-          "High off glass",
-          "Long last step"
-        ]
-      },
-      {
-        "id": "daily-2026-12-24-4",
-        "name": "Wing-to-Wing Drive Intervals",
+        "id": "daily-2026-12-25-4",
+        "name": "Slide-and-Shoot Lane Rounds",
         "category": "CN",
         "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Score, sprint to the other wing and attack again while you are tired.",
+        "equipment": "1 ball",
+        "summary": "Shoot well when your legs are tired.",
         "steps": [
-          "Start on the right wing and drive hard for a layup.",
-          "Grab the ball and speed dribble out to the left wing.",
-          "Turn and drive again for a layup the other way.",
-          "Go for 30 seconds, then rest 30 seconds. Count your makes.",
-          "Do 4 rounds and try to beat your first round's makes."
+          "Set the ball at the top of the key.",
+          "Slide lane line to lane line 4 times.",
+          "Sprint to the ball, pick it up, and shoot a jumper from the elbow.",
+          "Rebound, put the ball back at the top, and go again right away.",
+          "Work 1 minute, rest 20 seconds, and do 3 rounds. Count your makes."
         ],
         "cues": [
-          "Sprint out",
-          "Finish strong",
-          "Beat your count"
+          "Tired legs, same form",
+          "Sprint to it",
+          "Square up"
         ]
       }
     ]
