@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "name": "Drive Reads & Jumpers",
+  "summary": "Warm up your feet and handle, read a help cone on every drive, hit snatch-back jumpers, then finish with dribble shuttles to test your legs.",
+  "drills": [
+    {
+      "id": "daily-2026-12-26-1",
+      "name": "Box-Step Dribble Footwork",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball, 4 cones",
+      "summary": "Move your feet around a small box while the ball stays low and tight.",
+      "steps": [
+        "Set 4 cones in a small square, about two big steps apart.",
+        "Stand in the middle in a low stance with the ball in your right hand.",
+        "Step to each cone and back to the middle while you pound the ball.",
+        "Go clockwise for 45 seconds, then counterclockwise.",
+        "Switch to your left hand and repeat both directions."
+      ],
+      "cues": [
+        "Stay low",
+        "Eyes up",
+        "Ball by hip"
+      ]
+    },
+    {
+      "id": "daily-2026-12-26-2",
+      "name": "Tossed-Cone Drive Reads",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, 1 cone, hoop",
+      "summary": "Read where the help is on every drive and make the right play.",
+      "steps": [
+        "Start at the top of the key with the ball.",
+        "Toss the cone toward the paint without looking where it lands.",
+        "Drive at the rim and find the cone with your eyes.",
+        "If the cone is in your lane, jump stop and pass hard to the wall or a spot outside.",
+        "If the lane is clear, finish at the rim.",
+        "Grab the ball and cone, reset, and go again."
+      ],
+      "cues": [
+        "Find the help",
+        "Decide early",
+        "Stop on balance"
+      ]
+    },
+    {
+      "id": "daily-2026-12-26-3",
+      "name": "Snatch-Back Corner Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, hoop",
+      "summary": "Attack, pull the ball back hard to create space, then rise and shoot.",
+      "steps": [
+        "Start on the wing and take one hard dribble toward the baseline.",
+        "Snatch the ball back with one dribble as you hop back toward the corner.",
+        "Land square to the rim and shoot from just inside the arc.",
+        "Make 5 from the right side, then 5 from the left.",
+        "Keep going until time runs out."
+      ],
+      "cues": [
+        "Sell the drive",
+        "Land square",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-26-4",
+      "name": "Baseline Touch Dribble Shuttles",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 3 cones",
+      "summary": "Push your pace with the ball on short sprints and quick changes of direction.",
+      "steps": [
+        "Set cones at 5, 10 and 15 big steps from the baseline.",
+        "Speed dribble to the first cone, touch it, and dribble back to the baseline.",
+        "Go to the second cone and back, then the third cone and back.",
+        "That is one round. Rest 30 seconds and go again.",
+        "Switch dribble hands each round."
+      ],
+      "cues": [
+        "Low on turns",
+        "Push the ball",
+        "Finish strong"
+      ]
+    }
+  ]
+}
