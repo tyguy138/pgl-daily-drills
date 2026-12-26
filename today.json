@@ -1,173 +1,174 @@
 {
-  "date": "2026-12-25",
-  "name": "Shooting & Defensive Footwork",
-  "summary": "Warm up your handle, shoot off a lift cut, sharpen your defensive turns, then finish with slide-and-shoot conditioning rounds.",
+  "date": "2026-12-26",
+  "name": "Drive Reads & Jumpers",
+  "summary": "Warm up your feet and handle, read a help cone on every drive, hit snatch-back jumpers, then finish with dribble shuttles to test your legs.",
   "drills": [
     {
-      "id": "daily-2026-12-25-1",
-      "name": "Crossover Tempo Taps",
+      "id": "daily-2026-12-26-1",
+      "name": "Box-Step Dribble Footwork",
       "category": "BH",
       "seconds": 180,
-      "equipment": "1 ball",
-      "summary": "Control the crossover at three speeds without looking down.",
+      "equipment": "1 ball, 4 cones",
+      "summary": "Move your feet around a small box while the ball stays low and tight.",
       "steps": [
-        "Stand in an athletic stance with the ball in your right hand.",
-        "Do 10 slow crossovers, low and wide, below the knee.",
-        "Do 10 at medium speed, then 10 as fast as you can control.",
-        "Rest 10 seconds and repeat the set starting with your left hand.",
-        "Keep your eyes on the rim the whole time."
+        "Set 4 cones in a small square, about two big steps apart.",
+        "Stand in the middle in a low stance with the ball in your right hand.",
+        "Step to each cone and back to the middle while you pound the ball.",
+        "Go clockwise for 45 seconds, then counterclockwise.",
+        "Switch to your left hand and repeat both directions."
       ],
       "cues": [
-        "Eyes on rim",
-        "Low and wide",
-        "Snap it across"
+        "Stay low",
+        "Eyes up",
+        "Ball by hip"
       ]
     },
     {
-      "id": "daily-2026-12-25-2",
-      "name": "Corner-to-Wing Lift Jumpers",
-      "category": "SH",
+      "id": "daily-2026-12-26-2",
+      "name": "Tossed-Cone Drive Reads",
+      "category": "IQ",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Lift from the corner to the wing and shoot on balance.",
+      "equipment": "1 ball, 1 cone, hoop",
+      "summary": "Read where the help is on every drive and make the right play.",
       "steps": [
-        "Start in the right corner with the ball.",
-        "Spin the ball out to the wing area in front of you.",
-        "Lift up to the wing, catch with your feet ready, and shoot.",
-        "Get your rebound and jog back to the corner.",
-        "Do 2 minutes on the right side, then 2 minutes on the left side."
+        "Start at the top of the key with the ball.",
+        "Toss the cone toward the paint without looking where it lands.",
+        "Drive at the rim and find the cone with your eyes.",
+        "If the cone is in your lane, jump stop and pass hard to the wall or a spot outside.",
+        "If the lane is clear, finish at the rim.",
+        "Grab the ball and cone, reset, and go again."
       ],
       "cues": [
-        "Feet ready early",
-        "Hop into it",
+        "Find the help",
+        "Decide early",
+        "Stop on balance"
+      ]
+    },
+    {
+      "id": "daily-2026-12-26-3",
+      "name": "Snatch-Back Corner Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, hoop",
+      "summary": "Attack, pull the ball back hard to create space, then rise and shoot.",
+      "steps": [
+        "Start on the wing and take one hard dribble toward the baseline.",
+        "Snatch the ball back with one dribble as you hop back toward the corner.",
+        "Land square to the rim and shoot from just inside the arc.",
+        "Make 5 from the right side, then 5 from the left.",
+        "Keep going until time runs out."
+      ],
+      "cues": [
+        "Sell the drive",
+        "Land square",
         "Hold the finish"
       ]
     },
     {
-      "id": "daily-2026-12-25-3",
-      "name": "Two-Cone Swing-Gate Slides",
-      "category": "DF",
-      "seconds": 180,
-      "equipment": "2 cones",
-      "summary": "Turn your hips fast when the driver changes direction.",
-      "steps": [
-        "Set one cone at the elbow and one at the block on the same side.",
-        "Start at the elbow cone in a low defensive stance.",
-        "Slide toward the block, then open your hips and drop-step back to the elbow.",
-        "Slide back to the block from the other direction.",
-        "Go hard for 40 seconds, rest 20 seconds, repeat 3 times."
-      ],
-      "cues": [
-        "Stay low",
-        "Open the gate",
-        "Quick feet"
-      ]
-    },
-    {
-      "id": "daily-2026-12-25-4",
-      "name": "Slide-and-Shoot Lane Rounds",
+      "id": "daily-2026-12-26-4",
+      "name": "Baseline Touch Dribble Shuttles",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Shoot well when your legs are tired.",
+      "equipment": "1 ball, 3 cones",
+      "summary": "Push your pace with the ball on short sprints and quick changes of direction.",
       "steps": [
-        "Set the ball at the top of the key.",
-        "Slide lane line to lane line 4 times.",
-        "Sprint to the ball, pick it up, and shoot a jumper from the elbow.",
-        "Rebound, put the ball back at the top, and go again right away.",
-        "Work 1 minute, rest 20 seconds, and do 3 rounds. Count your makes."
+        "Set cones at 5, 10 and 15 big steps from the baseline.",
+        "Speed dribble to the first cone, touch it, and dribble back to the baseline.",
+        "Go to the second cone and back, then the third cone and back.",
+        "That is one round. Rest 30 seconds and go again.",
+        "Switch dribble hands each round."
       ],
       "cues": [
-        "Tired legs, same form",
-        "Sprint to it",
-        "Square up"
+        "Low on turns",
+        "Push the ball",
+        "Finish strong"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-26",
-    "name": "Drive Reads & Jumpers",
-    "summary": "Warm up your feet and handle, read a help cone on every drive, hit snatch-back jumpers, then finish with dribble shuttles to test your legs.",
+    "date": "2026-12-27",
+    "name": "Handles, Reads & Shooting",
+    "summary": "Control the dribble, hit jumpers around the arc, read a live signal on the drive, then finish tired.",
     "drills": [
       {
-        "id": "daily-2026-12-26-1",
-        "name": "Box-Step Dribble Footwork",
+        "id": "daily-2026-12-27-1",
+        "name": "Stride-Stop Dribble Walks",
         "category": "BH",
         "seconds": 180,
-        "equipment": "1 ball, 4 cones",
-        "summary": "Move your feet around a small box while the ball stays low and tight.",
+        "equipment": "1 ball",
+        "summary": "Own the ball on the move and stop on balance without losing your dribble.",
         "steps": [
-          "Set 4 cones in a small square, about two big steps apart.",
-          "Stand in the middle in a low stance with the ball in your right hand.",
-          "Step to each cone and back to the middle while you pound the ball.",
-          "Go clockwise for 45 seconds, then counterclockwise.",
-          "Switch to your left hand and repeat both directions."
+          "Walk the length of the floor dribbling with your right hand.",
+          "Every 3 steps, stride stop and keep a low, hard dribble.",
+          "Switch hands with a crossover, then start walking again.",
+          "Go back with your left hand first.",
+          "Last minute, jog instead of walk."
         ],
         "cues": [
-          "Stay low",
           "Eyes up",
-          "Ball by hip"
+          "Stop low",
+          "Pound it"
         ]
       },
       {
-        "id": "daily-2026-12-26-2",
-        "name": "Tossed-Cone Drive Reads",
-        "category": "IQ",
-        "seconds": 240,
-        "equipment": "1 ball, 1 cone, hoop",
-        "summary": "Read where the help is on every drive and make the right play.",
-        "steps": [
-          "Start at the top of the key with the ball.",
-          "Toss the cone toward the paint without looking where it lands.",
-          "Drive at the rim and find the cone with your eyes.",
-          "If the cone is in your lane, jump stop and pass hard to the wall or a spot outside.",
-          "If the lane is clear, finish at the rim.",
-          "Grab the ball and cone, reset, and go again."
-        ],
-        "cues": [
-          "Find the help",
-          "Decide early",
-          "Stop on balance"
-        ]
-      },
-      {
-        "id": "daily-2026-12-26-3",
-        "name": "Snatch-Back Corner Jumpers",
+        "id": "daily-2026-12-27-2",
+        "name": "Around-the-Arc Ten-Spot Makes",
         "category": "SH",
         "seconds": 240,
-        "equipment": "1 ball, hoop",
-        "summary": "Attack, pull the ball back hard to create space, then rise and shoot.",
+        "equipment": "1 ball",
+        "summary": "Get your shot in rhythm from five spots just inside the three-point line.",
         "steps": [
-          "Start on the wing and take one hard dribble toward the baseline.",
-          "Snatch the ball back with one dribble as you hop back toward the corner.",
-          "Land square to the rim and shoot from just inside the arc.",
-          "Make 5 from the right side, then 5 from the left.",
-          "Keep going until time runs out."
+          "Pick five spots: both corners, both wings and the top.",
+          "Start in the corner. Toss the ball out, catch, square up and shoot.",
+          "Make 2 at each spot before you move.",
+          "Work around the arc and back until time is up.",
+          "Count your total makes and write it down."
         ],
         "cues": [
-          "Sell the drive",
-          "Land square",
-          "Hold the finish"
+          "Feet ready",
+          "Hold the finish",
+          "Same shot"
         ]
       },
       {
-        "id": "daily-2026-12-26-4",
-        "name": "Baseline Touch Dribble Shuttles",
-        "category": "CN",
+        "id": "daily-2026-12-27-3",
+        "name": "Hand-Signal Drive Reads",
+        "category": "IQ",
         "seconds": 240,
-        "equipment": "1 ball, 3 cones",
-        "summary": "Push your pace with the ball on short sprints and quick changes of direction.",
+        "equipment": "1 ball, partner",
+        "summary": "Read your partner's signal at full speed and make the right play.",
         "steps": [
-          "Set cones at 5, 10 and 15 big steps from the baseline.",
-          "Speed dribble to the first cone, touch it, and dribble back to the baseline.",
-          "Go to the second cone and back, then the third cone and back.",
-          "That is one round. Rest 30 seconds and go again.",
-          "Switch dribble hands each round."
+          "Start at half court. Partner stands near the rim facing you.",
+          "Dribble hard toward the top of the key.",
+          "As you cross the three-point line, partner flashes a signal.",
+          "Fist means pull-up jumper. Open hand means attack the rim. Pointing means stop and pass to them.",
+          "Make the play, then switch sides of the floor.",
+          "Partner mixes the signals. Never the same one three times."
         ],
         "cues": [
-          "Low on turns",
-          "Push the ball",
-          "Finish strong"
+          "See it early",
+          "Eyes up",
+          "Decide fast"
+        ]
+      },
+      {
+        "id": "daily-2026-12-27-4",
+        "name": "Sideline Touch Layup Repeats",
+        "category": "CN",
+        "seconds": 180,
+        "equipment": "1 ball",
+        "summary": "Finish layups at game speed when your legs are tired.",
+        "steps": [
+          "Start under the basket with the ball.",
+          "Dribble to the right sideline and touch it with your foot.",
+          "Speed dribble back and finish a right-hand layup.",
+          "Grab the ball, go to the left sideline and finish left-handed.",
+          "Keep going nonstop until the timer ends. Rest, then repeat once if you have time."
+        ],
+        "cues": [
+          "Push the pace",
+          "Soft finish",
+          "No walking"
         ]
       }
     ]
