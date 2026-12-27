@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "name": "Downhill Handles & Finishing",
+  "summary": "Warm up your handle, finish with your inside hand, guard with active hands, then push through game-speed intervals.",
+  "drills": [
+    {
+      "id": "daily-2026-12-28-1",
+      "name": "Front-Back V Dribble Walks",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Control the ball in front of and beside you while your feet keep moving.",
+      "steps": [
+        "Start on the baseline in a low stance with the ball in your right hand.",
+        "Walk forward while dribbling a V in front of your body, side to side.",
+        "At half court, switch to a V on your right side, front to back.",
+        "Walk backward to the baseline with the side V.",
+        "Repeat with your left hand."
+      ],
+      "cues": [
+        "Eyes up",
+        "Stay low",
+        "Snap the wrist"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-2",
+      "name": "Inside-Hand Lane Finishes",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Drive past a cone and finish with the hand farther from the defender.",
+      "steps": [
+        "Set a cone at the elbow as your defender.",
+        "Start on the right wing and drive hard past the cone.",
+        "Finish with your right hand on the right side.",
+        "Go 5 reps, then switch to the left wing and finish left-handed.",
+        "Keep going side to side until time is up."
+      ],
+      "cues": [
+        "Shoulder past hip",
+        "High off glass",
+        "Protect the ball"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-3",
+      "name": "Slide-and-Swipe Lane Reps",
+      "category": "DF",
+      "seconds": 120,
+      "equipment": "No equipment",
+      "summary": "Slide the lane and trace an imaginary ball with your hands, without reaching.",
+      "steps": [
+        "Start on one lane line in a wide stance.",
+        "Slide 3 steps across the lane without clicking your heels.",
+        "Stop, then swipe your hand low to high, like tracing the ball.",
+        "Slide back the other way and swipe with the other hand.",
+        "Keep going without standing up."
+      ],
+      "cues": [
+        "Low to high",
+        "Don't reach",
+        "Wide feet"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-4",
+      "name": "Shuffle-Sprint-Finish Intervals",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Defend, run, and score in short rounds that feel like game speed.",
+      "steps": [
+        "Put the ball at half court and start on the lane line.",
+        "Slide across the lane and back, two times.",
+        "Sprint to half court and pick up the ball.",
+        "Speed dribble back and finish a layup.",
+        "Go hard for 30 seconds, rest 30 seconds, for 8 rounds."
+      ],
+      "cues": [
+        "Full speed",
+        "Make the layup",
+        "Breathe on rest"
+      ]
+    }
+  ]
+}
