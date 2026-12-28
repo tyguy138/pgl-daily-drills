@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "name": "Footwork Into Scoring",
+  "summary": "Warm up the handle, then use rip-throughs and jump-stop pivots to score from the wing, the lane and the elbow under fatigue.",
+  "drills": [
+    {
+      "id": "daily-2026-12-29-1",
+      "name": "Lateral Dribble Shuffles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball, 2 cones",
+      "summary": "Keep a low, steady dribble while your feet slide side to side.",
+      "steps": [
+        "Set two cones about 4 big steps apart on a line.",
+        "Get in a low stance and dribble with your right hand.",
+        "Slide to the far cone without crossing your feet.",
+        "Cross the ball over at the cone and slide back with your left hand.",
+        "Go 30 seconds, rest 15, and repeat."
+      ],
+      "cues": [
+        "Stay low",
+        "Eyes up",
+        "Quiet feet"
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-2",
+      "name": "Rip-Through Wing Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Catch on the wing, rip the ball low and across, then rise into your shot.",
+      "steps": [
+        "Start on the right wing, a step inside the arc.",
+        "Spin the ball out to yourself and catch on two feet.",
+        "Rip the ball low across your knees to the other side.",
+        "Bring it back up and shoot with the same rhythm every rep.",
+        "Do 2 minutes on each wing. Count your makes."
+      ],
+      "cues": [
+        "Rip it low",
+        "Same rhythm",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-3",
+      "name": "Jump-Stop Pivot Finishes",
+      "category": "FN",
+      "seconds": 210,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Drive, jump-stop in the lane, pivot away from the defense and finish soft.",
+      "steps": [
+        "Start at the top of the key.",
+        "Take two hard dribbles to the right block and jump-stop on two feet.",
+        "Front pivot toward the baseline, or reverse pivot toward the middle.",
+        "Finish off the glass with the hand away from the rim-side defender.",
+        "Alternate sides and switch your pivot every rep."
+      ],
+      "cues": [
+        "Two-foot stop",
+        "Chin the ball",
+        "Soft off glass"
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-4",
+      "name": "Elbow Make-or-Run Rounds",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Shoot from the elbows while tired. Every miss costs you a sprint.",
+      "steps": [
+        "Start at the right elbow with the ball.",
+        "Take one dribble left to the left elbow and shoot.",
+        "Make it and get your own rebound for the next shot.",
+        "Miss it and sprint to half court and back before your next shot.",
+        "Alternate elbows for the full 4 minutes. Try to beat 12 makes."
+      ],
+      "cues": [
+        "Legs in it",
+        "Sprint every miss",
+        "Reset your feet"
+      ]
+    }
+  ]
+}
