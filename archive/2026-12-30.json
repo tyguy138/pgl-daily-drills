@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-30",
+  "name": "Change of Pace Scoring",
+  "summary": "Win with speed changes: tempo dribbling, reading a defender's feet, gas-brake jumpers, and a tempo-change conditioning finish.",
+  "drills": [
+    {
+      "id": "daily-2026-12-30-1",
+      "name": "Slow-Fast Tempo Dribbles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Learn to shift gears with the ball without losing control.",
+      "steps": [
+        "Walk baseline to half court with a soft, slow dribble at hip height.",
+        "Every 3 steps, burst for 2 hard, low dribbles.",
+        "Go right back to the slow walk dribble.",
+        "Switch hands each trip. Finish with 2 trips using crossovers on the burst."
+      ],
+      "cues": [
+        "Eyes up",
+        "Low on the burst",
+        "Soft hands"
+      ]
+    },
+    {
+      "id": "daily-2026-12-30-2",
+      "name": "Top-Foot Drive Reads",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Read where the defender's feet are and attack the open side.",
+      "steps": [
+        "Start at the wing in triple threat. Partner guards you in a stance.",
+        "Partner steps one foot forward before each rep.",
+        "Drive past the forward foot. That is the weak side.",
+        "If partner is square and balanced, jab and shoot instead.",
+        "Do 10 reps, then switch roles."
+      ],
+      "cues": [
+        "Read the feet",
+        "Attack the top foot",
+        "Square means shoot"
+      ]
+    },
+    {
+      "id": "daily-2026-12-30-3",
+      "name": "Gas-Brake Wing Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Hit the brakes from a hard dribble and rise into a balanced jumper.",
+      "steps": [
+        "Start at half court on the right side.",
+        "Push hard toward the wing with 3 fast dribbles.",
+        "Hit the brakes with a hard stop, chest up, and rise into a jumper.",
+        "Get your rebound and repeat from the left side.",
+        "Track your makes. Try to beat your score next time."
+      ],
+      "cues": [
+        "Brake hard",
+        "Chest up",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-30-4",
+      "name": "Tempo-Change Court Runs",
+      "category": "CN",
+      "seconds": 210,
+      "equipment": "1 ball",
+      "summary": "Push your lungs while changing speeds, then finish at the rim tired.",
+      "steps": [
+        "Start on the baseline with the ball.",
+        "Speed dribble to the free throw line, then jog-dribble to half court.",
+        "Sprint-dribble to the far free throw line, then slow down.",
+        "Attack the rim for a layup. Jog back without the ball being dropped.",
+        "Rest 15 seconds and go again. Do as many rounds as the clock allows."
+      ],
+      "cues": [
+        "Gas, then brake",
+        "Finish strong tired",
+        "Breathe on the jog"
+      ]
+    }
+  ]
+}

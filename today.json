@@ -1,172 +1,171 @@
 {
-  "date": "2026-12-28",
-  "name": "Downhill Handles & Finishing",
-  "summary": "Warm up your handle, finish with your inside hand, guard with active hands, then push through game-speed intervals.",
+  "date": "2026-12-29",
+  "name": "Footwork Into Scoring",
+  "summary": "Warm up the handle, then use rip-throughs and jump-stop pivots to score from the wing, the lane and the elbow under fatigue.",
   "drills": [
     {
-      "id": "daily-2026-12-28-1",
-      "name": "Front-Back V Dribble Walks",
+      "id": "daily-2026-12-29-1",
+      "name": "Lateral Dribble Shuffles",
       "category": "BH",
       "seconds": 180,
-      "equipment": "1 ball",
-      "summary": "Control the ball in front of and beside you while your feet keep moving.",
+      "equipment": "1 ball, 2 cones",
+      "summary": "Keep a low, steady dribble while your feet slide side to side.",
       "steps": [
-        "Start on the baseline in a low stance with the ball in your right hand.",
-        "Walk forward while dribbling a V in front of your body, side to side.",
-        "At half court, switch to a V on your right side, front to back.",
-        "Walk backward to the baseline with the side V.",
-        "Repeat with your left hand."
+        "Set two cones about 4 big steps apart on a line.",
+        "Get in a low stance and dribble with your right hand.",
+        "Slide to the far cone without crossing your feet.",
+        "Cross the ball over at the cone and slide back with your left hand.",
+        "Go 30 seconds, rest 15, and repeat."
       ],
       "cues": [
-        "Eyes up",
         "Stay low",
-        "Snap the wrist"
+        "Eyes up",
+        "Quiet feet"
       ]
     },
     {
-      "id": "daily-2026-12-28-2",
-      "name": "Inside-Hand Lane Finishes",
+      "id": "daily-2026-12-29-2",
+      "name": "Rip-Through Wing Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Catch on the wing, rip the ball low and across, then rise into your shot.",
+      "steps": [
+        "Start on the right wing, a step inside the arc.",
+        "Spin the ball out to yourself and catch on two feet.",
+        "Rip the ball low across your knees to the other side.",
+        "Bring it back up and shoot with the same rhythm every rep.",
+        "Do 2 minutes on each wing. Count your makes."
+      ],
+      "cues": [
+        "Rip it low",
+        "Same rhythm",
+        "Hold the finish"
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-3",
+      "name": "Jump-Stop Pivot Finishes",
       "category": "FN",
-      "seconds": 180,
-      "equipment": "1 ball, 1 cone",
-      "summary": "Drive past a cone and finish with the hand farther from the defender.",
+      "seconds": 210,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Drive, jump-stop in the lane, pivot away from the defense and finish soft.",
       "steps": [
-        "Set a cone at the elbow as your defender.",
-        "Start on the right wing and drive hard past the cone.",
-        "Finish with your right hand on the right side.",
-        "Go 5 reps, then switch to the left wing and finish left-handed.",
-        "Keep going side to side until time is up."
+        "Start at the top of the key.",
+        "Take two hard dribbles to the right block and jump-stop on two feet.",
+        "Front pivot toward the baseline, or reverse pivot toward the middle.",
+        "Finish off the glass with the hand away from the rim-side defender.",
+        "Alternate sides and switch your pivot every rep."
       ],
       "cues": [
-        "Shoulder past hip",
-        "High off glass",
-        "Protect the ball"
+        "Two-foot stop",
+        "Chin the ball",
+        "Soft off glass"
       ]
     },
     {
-      "id": "daily-2026-12-28-3",
-      "name": "Slide-and-Swipe Lane Reps",
-      "category": "DF",
-      "seconds": 120,
-      "equipment": "No equipment",
-      "summary": "Slide the lane and trace an imaginary ball with your hands, without reaching.",
-      "steps": [
-        "Start on one lane line in a wide stance.",
-        "Slide 3 steps across the lane without clicking your heels.",
-        "Stop, then swipe your hand low to high, like tracing the ball.",
-        "Slide back the other way and swipe with the other hand.",
-        "Keep going without standing up."
-      ],
-      "cues": [
-        "Low to high",
-        "Don't reach",
-        "Wide feet"
-      ]
-    },
-    {
-      "id": "daily-2026-12-28-4",
-      "name": "Shuffle-Sprint-Finish Intervals",
+      "id": "daily-2026-12-29-4",
+      "name": "Elbow Make-or-Run Rounds",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Defend, run, and score in short rounds that feel like game speed.",
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Shoot from the elbows while tired. Every miss costs you a sprint.",
       "steps": [
-        "Put the ball at half court and start on the lane line.",
-        "Slide across the lane and back, two times.",
-        "Sprint to half court and pick up the ball.",
-        "Speed dribble back and finish a layup.",
-        "Go hard for 30 seconds, rest 30 seconds, for 8 rounds."
+        "Start at the right elbow with the ball.",
+        "Take one dribble left to the left elbow and shoot.",
+        "Make it and get your own rebound for the next shot.",
+        "Miss it and sprint to half court and back before your next shot.",
+        "Alternate elbows for the full 4 minutes. Try to beat 12 makes."
       ],
       "cues": [
-        "Full speed",
-        "Make the layup",
-        "Breathe on rest"
+        "Legs in it",
+        "Sprint every miss",
+        "Reset your feet"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-29",
-    "name": "Footwork Into Scoring",
-    "summary": "Warm up the handle, then use rip-throughs and jump-stop pivots to score from the wing, the lane and the elbow under fatigue.",
+    "date": "2026-12-30",
+    "name": "Change of Pace Scoring",
+    "summary": "Win with speed changes: tempo dribbling, reading a defender's feet, gas-brake jumpers, and a tempo-change conditioning finish.",
     "drills": [
       {
-        "id": "daily-2026-12-29-1",
-        "name": "Lateral Dribble Shuffles",
+        "id": "daily-2026-12-30-1",
+        "name": "Slow-Fast Tempo Dribbles",
         "category": "BH",
         "seconds": 180,
-        "equipment": "1 ball, 2 cones",
-        "summary": "Keep a low, steady dribble while your feet slide side to side.",
+        "equipment": "1 ball",
+        "summary": "Learn to shift gears with the ball without losing control.",
         "steps": [
-          "Set two cones about 4 big steps apart on a line.",
-          "Get in a low stance and dribble with your right hand.",
-          "Slide to the far cone without crossing your feet.",
-          "Cross the ball over at the cone and slide back with your left hand.",
-          "Go 30 seconds, rest 15, and repeat."
+          "Walk baseline to half court with a soft, slow dribble at hip height.",
+          "Every 3 steps, burst for 2 hard, low dribbles.",
+          "Go right back to the slow walk dribble.",
+          "Switch hands each trip. Finish with 2 trips using crossovers on the burst."
         ],
         "cues": [
-          "Stay low",
           "Eyes up",
-          "Quiet feet"
+          "Low on the burst",
+          "Soft hands"
         ]
       },
       {
-        "id": "daily-2026-12-29-2",
-        "name": "Rip-Through Wing Jumpers",
-        "category": "SH",
+        "id": "daily-2026-12-30-2",
+        "name": "Top-Foot Drive Reads",
+        "category": "IQ",
         "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Catch on the wing, rip the ball low and across, then rise into your shot.",
+        "equipment": "1 ball, partner",
+        "summary": "Read where the defender's feet are and attack the open side.",
         "steps": [
-          "Start on the right wing, a step inside the arc.",
-          "Spin the ball out to yourself and catch on two feet.",
-          "Rip the ball low across your knees to the other side.",
-          "Bring it back up and shoot with the same rhythm every rep.",
-          "Do 2 minutes on each wing. Count your makes."
+          "Start at the wing in triple threat. Partner guards you in a stance.",
+          "Partner steps one foot forward before each rep.",
+          "Drive past the forward foot. That is the weak side.",
+          "If partner is square and balanced, jab and shoot instead.",
+          "Do 10 reps, then switch roles."
         ],
         "cues": [
-          "Rip it low",
-          "Same rhythm",
+          "Read the feet",
+          "Attack the top foot",
+          "Square means shoot"
+        ]
+      },
+      {
+        "id": "daily-2026-12-30-3",
+        "name": "Gas-Brake Wing Jumpers",
+        "category": "SH",
+        "seconds": 240,
+        "equipment": "1 ball",
+        "summary": "Hit the brakes from a hard dribble and rise into a balanced jumper.",
+        "steps": [
+          "Start at half court on the right side.",
+          "Push hard toward the wing with 3 fast dribbles.",
+          "Hit the brakes with a hard stop, chest up, and rise into a jumper.",
+          "Get your rebound and repeat from the left side.",
+          "Track your makes. Try to beat your score next time."
+        ],
+        "cues": [
+          "Brake hard",
+          "Chest up",
           "Hold the finish"
         ]
       },
       {
-        "id": "daily-2026-12-29-3",
-        "name": "Jump-Stop Pivot Finishes",
-        "category": "FN",
-        "seconds": 210,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Drive, jump-stop in the lane, pivot away from the defense and finish soft.",
-        "steps": [
-          "Start at the top of the key.",
-          "Take two hard dribbles to the right block and jump-stop on two feet.",
-          "Front pivot toward the baseline, or reverse pivot toward the middle.",
-          "Finish off the glass with the hand away from the rim-side defender.",
-          "Alternate sides and switch your pivot every rep."
-        ],
-        "cues": [
-          "Two-foot stop",
-          "Chin the ball",
-          "Soft off glass"
-        ]
-      },
-      {
-        "id": "daily-2026-12-29-4",
-        "name": "Elbow Make-or-Run Rounds",
+        "id": "daily-2026-12-30-4",
+        "name": "Tempo-Change Court Runs",
         "category": "CN",
-        "seconds": 240,
-        "equipment": "1 ball, 1 hoop",
-        "summary": "Shoot from the elbows while tired. Every miss costs you a sprint.",
+        "seconds": 210,
+        "equipment": "1 ball",
+        "summary": "Push your lungs while changing speeds, then finish at the rim tired.",
         "steps": [
-          "Start at the right elbow with the ball.",
-          "Take one dribble left to the left elbow and shoot.",
-          "Make it and get your own rebound for the next shot.",
-          "Miss it and sprint to half court and back before your next shot.",
-          "Alternate elbows for the full 4 minutes. Try to beat 12 makes."
+          "Start on the baseline with the ball.",
+          "Speed dribble to the free throw line, then jog-dribble to half court.",
+          "Sprint-dribble to the far free throw line, then slow down.",
+          "Attack the rim for a layup. Jog back without the ball being dropped.",
+          "Rest 15 seconds and go again. Do as many rounds as the clock allows."
         ],
         "cues": [
-          "Legs in it",
-          "Sprint every miss",
-          "Reset your feet"
+          "Gas, then brake",
+          "Finish strong tired",
+          "Breathe on the jog"
         ]
       }
     ]
