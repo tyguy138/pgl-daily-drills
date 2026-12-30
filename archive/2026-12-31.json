@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-31",
+  "name": "Finishing Off the Glass",
+  "summary": "Warm up your handle, then bank in jumpers, wrong-foot layups and tired finishes using the backboard.",
+  "drills": [
+    {
+      "id": "daily-2026-12-31-1",
+      "name": "In-and-Out Lane Walks",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Sell a crossover with your shoulders but keep the ball in the same hand.",
+      "steps": [
+        "Start on the baseline with the ball in your right hand.",
+        "Walk forward and push the ball toward your left foot.",
+        "Turn your wrist over the top and pull it back out to the right.",
+        "Do it every two steps up the floor and back.",
+        "Switch to your left hand on the next trip."
+      ],
+      "cues": [
+        "Sell with shoulders",
+        "Hand on top",
+        "Eyes up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-2",
+      "name": "Square-Corner Bank Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Use the top corner of the box to bank in short jumpers from the 45.",
+      "steps": [
+        "Start on the right block, one step out from the lane.",
+        "Aim for the top near corner of the small square and shoot.",
+        "Make 3, then take one step back.",
+        "Keep going until you reach the free throw line extended.",
+        "Repeat on the left side."
+      ],
+      "cues": [
+        "Hit the corner",
+        "Soft touch",
+        "Hold the follow-through"
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-3",
+      "name": "Wrong-Foot Layup Series",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Finish off the wrong foot to throw off a shot blocker's timing.",
+      "steps": [
+        "Start at the right wing with the ball.",
+        "Take two dribbles toward the rim.",
+        "Jump off your right foot and finish with your right hand off the glass.",
+        "Do 5 makes, then switch to the left side and left hand.",
+        "Finish with 5 makes each side at game speed."
+      ],
+      "cues": [
+        "Change the timing",
+        "High off glass",
+        "Protect the ball"
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-4",
+      "name": "Corner-to-Corner Glass Sprints",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Push the ball hard, then finish clean off the glass while tired.",
+      "steps": [
+        "Start in one corner under the basket.",
+        "Speed dribble to the far corner and touch the line.",
+        "Sprint dribble back and finish a layup off the glass.",
+        "Rebound and go again from the other corner.",
+        "Rest 20 seconds after every 3 makes."
+      ],
+      "cues": [
+        "Push the pace",
+        "Slow at the rim",
+        "Use the glass"
+      ]
+    }
+  ]
+}
