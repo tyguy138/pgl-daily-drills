@@ -1,0 +1,86 @@
+{
+  "date": "2027-01-01",
+  "name": "Attacking From the Wing",
+  "summary": "Tight handles through cone gates, outside-hand wing finishes, drop-step defensive slides and a dribble-finish shuttle to finish tired.",
+  "drills": [
+    {
+      "id": "daily-2027-01-01-1",
+      "name": "Cone Gate Crossovers",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball, 4 cones",
+      "summary": "Snap the ball through tight gates and keep your eyes up.",
+      "steps": [
+        "Set 4 cones in a line, about 2 steps apart.",
+        "Walk the line and cross the ball over low between each pair of cones.",
+        "Second time through, jog it and keep the dribble below your knee.",
+        "Last time through, go at game speed and finish with a hard push dribble past the last cone."
+      ],
+      "cues": [
+        "Eyes up",
+        "Low and quick",
+        "Snap it across"
+      ]
+    },
+    {
+      "id": "daily-2027-01-01-2",
+      "name": "Outside-Hand Wing Layups",
+      "category": "FN",
+      "seconds": 180,
+      "equipment": "1 ball, 1 hoop",
+      "summary": "Drive from the wing and finish with the hand farthest from the defender.",
+      "steps": [
+        "Start on the right wing, ball in triple threat.",
+        "Take two hard dribbles to the rim with your right hand.",
+        "Finish with your right hand off the glass, ball high and away from your body.",
+        "Make 5, then switch to the left wing and finish lefty.",
+        "Keep going side to side until time runs out."
+      ],
+      "cues": [
+        "Outside hand",
+        "Ball high",
+        "Soft off glass"
+      ]
+    },
+    {
+      "id": "daily-2027-01-01-3",
+      "name": "Drop-Step Swing Slides",
+      "category": "DF",
+      "seconds": 180,
+      "equipment": "2 cones",
+      "summary": "Open your hips fast when the ball handler blows by, then slide back in front.",
+      "steps": [
+        "Set 2 cones about 4 big steps apart, one on each lane line.",
+        "Start in a low stance at the first cone.",
+        "Drop step and open your hips toward the second cone, then slide hard to it.",
+        "Stop in balance, drop step the other way and slide back.",
+        "Repeat for 30 seconds on, 15 seconds off."
+      ],
+      "cues": [
+        "Open the hips",
+        "Stay low",
+        "Don't cross feet"
+      ]
+    },
+    {
+      "id": "daily-2027-01-01-4",
+      "name": "Dribble-Finish Shuttle Rounds",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 hoop, 1 cone",
+      "summary": "Speed dribble out and back, then finish strong while your legs are tired.",
+      "steps": [
+        "Put a cone at half court or the end of the driveway.",
+        "Start under the hoop and speed dribble to the cone with your right hand.",
+        "Touch the cone, speed dribble back with your left hand.",
+        "Finish with a layup, grab the ball and go again right away.",
+        "Work 40 seconds, rest 20 seconds, for 4 rounds."
+      ],
+      "cues": [
+        "Push the pace",
+        "Make the layup",
+        "No walking"
+      ]
+    }
+  ]
+}

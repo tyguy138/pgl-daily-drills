@@ -1,171 +1,171 @@
 {
-  "date": "2026-12-30",
-  "name": "Change of Pace Scoring",
-  "summary": "Win with speed changes: tempo dribbling, reading a defender's feet, gas-brake jumpers, and a tempo-change conditioning finish.",
+  "date": "2026-12-31",
+  "name": "Finishing Off the Glass",
+  "summary": "Warm up your handle, then bank in jumpers, wrong-foot layups and tired finishes using the backboard.",
   "drills": [
     {
-      "id": "daily-2026-12-30-1",
-      "name": "Slow-Fast Tempo Dribbles",
+      "id": "daily-2026-12-31-1",
+      "name": "In-and-Out Lane Walks",
       "category": "BH",
       "seconds": 180,
       "equipment": "1 ball",
-      "summary": "Learn to shift gears with the ball without losing control.",
+      "summary": "Sell a crossover with your shoulders but keep the ball in the same hand.",
       "steps": [
-        "Walk baseline to half court with a soft, slow dribble at hip height.",
-        "Every 3 steps, burst for 2 hard, low dribbles.",
-        "Go right back to the slow walk dribble.",
-        "Switch hands each trip. Finish with 2 trips using crossovers on the burst."
+        "Start on the baseline with the ball in your right hand.",
+        "Walk forward and push the ball toward your left foot.",
+        "Turn your wrist over the top and pull it back out to the right.",
+        "Do it every two steps up the floor and back.",
+        "Switch to your left hand on the next trip."
       ],
       "cues": [
-        "Eyes up",
-        "Low on the burst",
-        "Soft hands"
+        "Sell with shoulders",
+        "Hand on top",
+        "Eyes up"
       ]
     },
     {
-      "id": "daily-2026-12-30-2",
-      "name": "Top-Foot Drive Reads",
-      "category": "IQ",
-      "seconds": 240,
-      "equipment": "1 ball, partner",
-      "summary": "Read where the defender's feet are and attack the open side.",
-      "steps": [
-        "Start at the wing in triple threat. Partner guards you in a stance.",
-        "Partner steps one foot forward before each rep.",
-        "Drive past the forward foot. That is the weak side.",
-        "If partner is square and balanced, jab and shoot instead.",
-        "Do 10 reps, then switch roles."
-      ],
-      "cues": [
-        "Read the feet",
-        "Attack the top foot",
-        "Square means shoot"
-      ]
-    },
-    {
-      "id": "daily-2026-12-30-3",
-      "name": "Gas-Brake Wing Jumpers",
+      "id": "daily-2026-12-31-2",
+      "name": "Square-Corner Bank Jumpers",
       "category": "SH",
       "seconds": 240,
-      "equipment": "1 ball",
-      "summary": "Hit the brakes from a hard dribble and rise into a balanced jumper.",
+      "equipment": "1 ball, 1 basket",
+      "summary": "Use the top corner of the box to bank in short jumpers from the 45.",
       "steps": [
-        "Start at half court on the right side.",
-        "Push hard toward the wing with 3 fast dribbles.",
-        "Hit the brakes with a hard stop, chest up, and rise into a jumper.",
-        "Get your rebound and repeat from the left side.",
-        "Track your makes. Try to beat your score next time."
+        "Start on the right block, one step out from the lane.",
+        "Aim for the top near corner of the small square and shoot.",
+        "Make 3, then take one step back.",
+        "Keep going until you reach the free throw line extended.",
+        "Repeat on the left side."
       ],
       "cues": [
-        "Brake hard",
-        "Chest up",
-        "Hold the finish"
+        "Hit the corner",
+        "Soft touch",
+        "Hold the follow-through"
       ]
     },
     {
-      "id": "daily-2026-12-30-4",
-      "name": "Tempo-Change Court Runs",
-      "category": "CN",
-      "seconds": 210,
-      "equipment": "1 ball",
-      "summary": "Push your lungs while changing speeds, then finish at the rim tired.",
+      "id": "daily-2026-12-31-3",
+      "name": "Wrong-Foot Layup Series",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Finish off the wrong foot to throw off a shot blocker's timing.",
       "steps": [
-        "Start on the baseline with the ball.",
-        "Speed dribble to the free throw line, then jog-dribble to half court.",
-        "Sprint-dribble to the far free throw line, then slow down.",
-        "Attack the rim for a layup. Jog back without the ball being dropped.",
-        "Rest 15 seconds and go again. Do as many rounds as the clock allows."
+        "Start at the right wing with the ball.",
+        "Take two dribbles toward the rim.",
+        "Jump off your right foot and finish with your right hand off the glass.",
+        "Do 5 makes, then switch to the left side and left hand.",
+        "Finish with 5 makes each side at game speed."
       ],
       "cues": [
-        "Gas, then brake",
-        "Finish strong tired",
-        "Breathe on the jog"
+        "Change the timing",
+        "High off glass",
+        "Protect the ball"
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-4",
+      "name": "Corner-to-Corner Glass Sprints",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 basket",
+      "summary": "Push the ball hard, then finish clean off the glass while tired.",
+      "steps": [
+        "Start in one corner under the basket.",
+        "Speed dribble to the far corner and touch the line.",
+        "Sprint dribble back and finish a layup off the glass.",
+        "Rebound and go again from the other corner.",
+        "Rest 20 seconds after every 3 makes."
+      ],
+      "cues": [
+        "Push the pace",
+        "Slow at the rim",
+        "Use the glass"
       ]
     }
   ],
   "next": {
-    "date": "2026-12-31",
-    "name": "Finishing Off the Glass",
-    "summary": "Warm up your handle, then bank in jumpers, wrong-foot layups and tired finishes using the backboard.",
+    "date": "2027-01-01",
+    "name": "Attacking From the Wing",
+    "summary": "Tight handles through cone gates, outside-hand wing finishes, drop-step defensive slides and a dribble-finish shuttle to finish tired.",
     "drills": [
       {
-        "id": "daily-2026-12-31-1",
-        "name": "In-and-Out Lane Walks",
+        "id": "daily-2027-01-01-1",
+        "name": "Cone Gate Crossovers",
         "category": "BH",
         "seconds": 180,
-        "equipment": "1 ball",
-        "summary": "Sell a crossover with your shoulders but keep the ball in the same hand.",
+        "equipment": "1 ball, 4 cones",
+        "summary": "Snap the ball through tight gates and keep your eyes up.",
         "steps": [
-          "Start on the baseline with the ball in your right hand.",
-          "Walk forward and push the ball toward your left foot.",
-          "Turn your wrist over the top and pull it back out to the right.",
-          "Do it every two steps up the floor and back.",
-          "Switch to your left hand on the next trip."
+          "Set 4 cones in a line, about 2 steps apart.",
+          "Walk the line and cross the ball over low between each pair of cones.",
+          "Second time through, jog it and keep the dribble below your knee.",
+          "Last time through, go at game speed and finish with a hard push dribble past the last cone."
         ],
         "cues": [
-          "Sell with shoulders",
-          "Hand on top",
-          "Eyes up"
+          "Eyes up",
+          "Low and quick",
+          "Snap it across"
         ]
       },
       {
-        "id": "daily-2026-12-31-2",
-        "name": "Square-Corner Bank Jumpers",
-        "category": "SH",
-        "seconds": 240,
-        "equipment": "1 ball, 1 basket",
-        "summary": "Use the top corner of the box to bank in short jumpers from the 45.",
-        "steps": [
-          "Start on the right block, one step out from the lane.",
-          "Aim for the top near corner of the small square and shoot.",
-          "Make 3, then take one step back.",
-          "Keep going until you reach the free throw line extended.",
-          "Repeat on the left side."
-        ],
-        "cues": [
-          "Hit the corner",
-          "Soft touch",
-          "Hold the follow-through"
-        ]
-      },
-      {
-        "id": "daily-2026-12-31-3",
-        "name": "Wrong-Foot Layup Series",
+        "id": "daily-2027-01-01-2",
+        "name": "Outside-Hand Wing Layups",
         "category": "FN",
-        "seconds": 240,
-        "equipment": "1 ball, 1 basket",
-        "summary": "Finish off the wrong foot to throw off a shot blocker's timing.",
+        "seconds": 180,
+        "equipment": "1 ball, 1 hoop",
+        "summary": "Drive from the wing and finish with the hand farthest from the defender.",
         "steps": [
-          "Start at the right wing with the ball.",
-          "Take two dribbles toward the rim.",
-          "Jump off your right foot and finish with your right hand off the glass.",
-          "Do 5 makes, then switch to the left side and left hand.",
-          "Finish with 5 makes each side at game speed."
+          "Start on the right wing, ball in triple threat.",
+          "Take two hard dribbles to the rim with your right hand.",
+          "Finish with your right hand off the glass, ball high and away from your body.",
+          "Make 5, then switch to the left wing and finish lefty.",
+          "Keep going side to side until time runs out."
         ],
         "cues": [
-          "Change the timing",
-          "High off glass",
-          "Protect the ball"
+          "Outside hand",
+          "Ball high",
+          "Soft off glass"
         ]
       },
       {
-        "id": "daily-2026-12-31-4",
-        "name": "Corner-to-Corner Glass Sprints",
+        "id": "daily-2027-01-01-3",
+        "name": "Drop-Step Swing Slides",
+        "category": "DF",
+        "seconds": 180,
+        "equipment": "2 cones",
+        "summary": "Open your hips fast when the ball handler blows by, then slide back in front.",
+        "steps": [
+          "Set 2 cones about 4 big steps apart, one on each lane line.",
+          "Start in a low stance at the first cone.",
+          "Drop step and open your hips toward the second cone, then slide hard to it.",
+          "Stop in balance, drop step the other way and slide back.",
+          "Repeat for 30 seconds on, 15 seconds off."
+        ],
+        "cues": [
+          "Open the hips",
+          "Stay low",
+          "Don't cross feet"
+        ]
+      },
+      {
+        "id": "daily-2027-01-01-4",
+        "name": "Dribble-Finish Shuttle Rounds",
         "category": "CN",
         "seconds": 240,
-        "equipment": "1 ball, 1 basket",
-        "summary": "Push the ball hard, then finish clean off the glass while tired.",
+        "equipment": "1 ball, 1 hoop, 1 cone",
+        "summary": "Speed dribble out and back, then finish strong while your legs are tired.",
         "steps": [
-          "Start in one corner under the basket.",
-          "Speed dribble to the far corner and touch the line.",
-          "Sprint dribble back and finish a layup off the glass.",
-          "Rebound and go again from the other corner.",
-          "Rest 20 seconds after every 3 makes."
+          "Put a cone at half court or the end of the driveway.",
+          "Start under the hoop and speed dribble to the cone with your right hand.",
+          "Touch the cone, speed dribble back with your left hand.",
+          "Finish with a layup, grab the ball and go again right away.",
+          "Work 40 seconds, rest 20 seconds, for 4 rounds."
         ],
         "cues": [
           "Push the pace",
-          "Slow at the rim",
-          "Use the glass"
+          "Make the layup",
+          "No walking"
         ]
       }
     ]
