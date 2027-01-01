@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-02",
+  "name": "Pivots, Cuts & Finishes",
+  "summary": "Loosen up with wide crossovers, score off a dead dribble, read a partner's denial signal to cut, then finish tired with timed layup rounds.",
+  "drills": [
+    {
+      "id": "daily-2027-01-02-1",
+      "name": "Wide-Push Crossover Lines",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball",
+      "summary": "Push the crossover wide so it moves the defender, not just the ball.",
+      "steps": [
+        "Start on the baseline in a low stance.",
+        "Walk forward and cross the ball wide, past your opposite hip.",
+        "Step with the same foot as the ball on every cross.",
+        "At half-court, turn and jog back doing the same move.",
+        "Last minute, go at 75% speed and keep it just as wide."
+      ],
+      "cues": [
+        "Push it wide",
+        "Eyes up",
+        "Stay low"
+      ]
+    },
+    {
+      "id": "daily-2027-01-02-2",
+      "name": "Dead-Ball Pivot Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Pick up your dribble, pivot into space and knock down a short jumper.",
+      "steps": [
+        "Start at the elbow with the ball. Dribble toward the lane.",
+        "Jump stop and pick up the ball hard into your chin.",
+        "Front pivot once, rise and shoot.",
+        "Next rep, reverse pivot before you shoot.",
+        "Alternate elbows every 5 shots."
+      ],
+      "cues": [
+        "Chin the ball",
+        "Pivot strong",
+        "Feet set first"
+      ]
+    },
+    {
+      "id": "daily-2027-01-02-3",
+      "name": "Signal Read Backdoor Cuts",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Read your partner's signal and pick the right cut: backdoor or pop out.",
+      "steps": [
+        "Partner stands at the top of the key with the ball. You start on the wing.",
+        "Partner points up to say the defender is overplaying you.",
+        "If they point up, plant and cut backdoor for a bounce pass layup.",
+        "If they point out, pop to the wing, catch and shoot.",
+        "Partner mixes signals. Switch roles halfway through."
+      ],
+      "cues": [
+        "Read the signal",
+        "Plant and go",
+        "Show your hands"
+      ]
+    },
+    {
+      "id": "daily-2027-01-02-4",
+      "name": "30-On Rim Run Rounds",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Score as many layups as you can in 30 seconds, rest 30, repeat.",
+      "steps": [
+        "Start at half-court with the ball.",
+        "Speed dribble in and finish a layup.",
+        "Grab the ball, dribble back and touch half-court.",
+        "Keep going until 30 seconds are up. Count your makes.",
+        "Rest 30 seconds. Switch hands each round. Do 4 rounds."
+      ],
+      "cues": [
+        "Sprint the ball",
+        "Finish soft",
+        "Beat your count"
+      ]
+    }
+  ]
+}
