@@ -1,171 +1,173 @@
 {
-  "date": "2027-01-01",
-  "name": "Attacking From the Wing",
-  "summary": "Tight handles through cone gates, outside-hand wing finishes, drop-step defensive slides and a dribble-finish shuttle to finish tired.",
+  "date": "2027-01-02",
+  "name": "Pivots, Cuts & Finishes",
+  "summary": "Loosen up with wide crossovers, score off a dead dribble, read a partner's denial signal to cut, then finish tired with timed layup rounds.",
   "drills": [
     {
-      "id": "daily-2027-01-01-1",
-      "name": "Cone Gate Crossovers",
+      "id": "daily-2027-01-02-1",
+      "name": "Wide-Push Crossover Lines",
       "category": "BH",
       "seconds": 180,
-      "equipment": "1 ball, 4 cones",
-      "summary": "Snap the ball through tight gates and keep your eyes up.",
+      "equipment": "1 ball",
+      "summary": "Push the crossover wide so it moves the defender, not just the ball.",
       "steps": [
-        "Set 4 cones in a line, about 2 steps apart.",
-        "Walk the line and cross the ball over low between each pair of cones.",
-        "Second time through, jog it and keep the dribble below your knee.",
-        "Last time through, go at game speed and finish with a hard push dribble past the last cone."
+        "Start on the baseline in a low stance.",
+        "Walk forward and cross the ball wide, past your opposite hip.",
+        "Step with the same foot as the ball on every cross.",
+        "At half-court, turn and jog back doing the same move.",
+        "Last minute, go at 75% speed and keep it just as wide."
       ],
       "cues": [
+        "Push it wide",
         "Eyes up",
-        "Low and quick",
-        "Snap it across"
+        "Stay low"
       ]
     },
     {
-      "id": "daily-2027-01-01-2",
-      "name": "Outside-Hand Wing Layups",
-      "category": "FN",
-      "seconds": 180,
-      "equipment": "1 ball, 1 hoop",
-      "summary": "Drive from the wing and finish with the hand farthest from the defender.",
+      "id": "daily-2027-01-02-2",
+      "name": "Dead-Ball Pivot Jumpers",
+      "category": "SH",
+      "seconds": 240,
+      "equipment": "1 ball",
+      "summary": "Pick up your dribble, pivot into space and knock down a short jumper.",
       "steps": [
-        "Start on the right wing, ball in triple threat.",
-        "Take two hard dribbles to the rim with your right hand.",
-        "Finish with your right hand off the glass, ball high and away from your body.",
-        "Make 5, then switch to the left wing and finish lefty.",
-        "Keep going side to side until time runs out."
+        "Start at the elbow with the ball. Dribble toward the lane.",
+        "Jump stop and pick up the ball hard into your chin.",
+        "Front pivot once, rise and shoot.",
+        "Next rep, reverse pivot before you shoot.",
+        "Alternate elbows every 5 shots."
       ],
       "cues": [
-        "Outside hand",
-        "Ball high",
-        "Soft off glass"
+        "Chin the ball",
+        "Pivot strong",
+        "Feet set first"
       ]
     },
     {
-      "id": "daily-2027-01-01-3",
-      "name": "Drop-Step Swing Slides",
-      "category": "DF",
-      "seconds": 180,
-      "equipment": "2 cones",
-      "summary": "Open your hips fast when the ball handler blows by, then slide back in front.",
+      "id": "daily-2027-01-02-3",
+      "name": "Signal Read Backdoor Cuts",
+      "category": "IQ",
+      "seconds": 240,
+      "equipment": "1 ball, partner",
+      "summary": "Read your partner's signal and pick the right cut: backdoor or pop out.",
       "steps": [
-        "Set 2 cones about 4 big steps apart, one on each lane line.",
-        "Start in a low stance at the first cone.",
-        "Drop step and open your hips toward the second cone, then slide hard to it.",
-        "Stop in balance, drop step the other way and slide back.",
-        "Repeat for 30 seconds on, 15 seconds off."
+        "Partner stands at the top of the key with the ball. You start on the wing.",
+        "Partner points up to say the defender is overplaying you.",
+        "If they point up, plant and cut backdoor for a bounce pass layup.",
+        "If they point out, pop to the wing, catch and shoot.",
+        "Partner mixes signals. Switch roles halfway through."
       ],
       "cues": [
-        "Open the hips",
-        "Stay low",
-        "Don't cross feet"
+        "Read the signal",
+        "Plant and go",
+        "Show your hands"
       ]
     },
     {
-      "id": "daily-2027-01-01-4",
-      "name": "Dribble-Finish Shuttle Rounds",
+      "id": "daily-2027-01-02-4",
+      "name": "30-On Rim Run Rounds",
       "category": "CN",
       "seconds": 240,
-      "equipment": "1 ball, 1 hoop, 1 cone",
-      "summary": "Speed dribble out and back, then finish strong while your legs are tired.",
+      "equipment": "1 ball",
+      "summary": "Score as many layups as you can in 30 seconds, rest 30, repeat.",
       "steps": [
-        "Put a cone at half court or the end of the driveway.",
-        "Start under the hoop and speed dribble to the cone with your right hand.",
-        "Touch the cone, speed dribble back with your left hand.",
-        "Finish with a layup, grab the ball and go again right away.",
-        "Work 40 seconds, rest 20 seconds, for 4 rounds."
+        "Start at half-court with the ball.",
+        "Speed dribble in and finish a layup.",
+        "Grab the ball, dribble back and touch half-court.",
+        "Keep going until 30 seconds are up. Count your makes.",
+        "Rest 30 seconds. Switch hands each round. Do 4 rounds."
       ],
       "cues": [
-        "Push the pace",
-        "Make the layup",
-        "No walking"
+        "Sprint the ball",
+        "Finish soft",
+        "Beat your count"
       ]
     }
   ],
   "next": {
-    "date": "2027-01-02",
-    "name": "Pivots, Cuts & Finishes",
-    "summary": "Loosen up with wide crossovers, score off a dead dribble, read a partner's denial signal to cut, then finish tired with timed layup rounds.",
+    "date": "2027-01-03",
+    "name": "Handles, Reads & Finishing",
+    "summary": "Tighten your handle, read the help, then finish strong off the glass while you're tired.",
     "drills": [
       {
-        "id": "daily-2027-01-02-1",
-        "name": "Wide-Push Crossover Lines",
+        "id": "daily-2027-01-03-1",
+        "name": "Cone Orbit Handles",
         "category": "BH",
         "seconds": 180,
-        "equipment": "1 ball",
-        "summary": "Push the crossover wide so it moves the defender, not just the ball.",
+        "equipment": "1 ball, 1 cone",
+        "summary": "Circle a cone with the ball on your outside hand to build control on the move.",
         "steps": [
-          "Start on the baseline in a low stance.",
-          "Walk forward and cross the ball wide, past your opposite hip.",
-          "Step with the same foot as the ball on every cross.",
-          "At half-court, turn and jog back doing the same move.",
-          "Last minute, go at 75% speed and keep it just as wide."
+          "Set a cone at the free throw line.",
+          "Dribble a tight circle around it with your outside hand, keeping the ball low.",
+          "After two laps, cross over and circle the other way with the other hand.",
+          "Speed up each set but keep the circle tight.",
+          "Finish with one lap of in-and-outs on each side."
         ],
         "cues": [
-          "Push it wide",
+          "Ball on outside",
           "Eyes up",
           "Stay low"
         ]
       },
       {
-        "id": "daily-2027-01-02-2",
-        "name": "Dead-Ball Pivot Jumpers",
-        "category": "SH",
-        "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Pick up your dribble, pivot into space and knock down a short jumper.",
+        "id": "daily-2027-01-03-2",
+        "name": "Coin-Flip Help Reads",
+        "category": "IQ",
+        "seconds": 180,
+        "equipment": "1 ball, 2 cones, 1 coin",
+        "summary": "Drive, read where the help came from, and make the right play fast.",
         "steps": [
-          "Start at the elbow with the ball. Dribble toward the lane.",
-          "Jump stop and pick up the ball hard into your chin.",
-          "Front pivot once, rise and shoot.",
-          "Next rep, reverse pivot before you shoot.",
-          "Alternate elbows every 5 shots."
+          "Put one cone on the block as a help defender and one in the corner as your teammate.",
+          "Flip the coin and leave it where it lands without looking.",
+          "Drive from the wing, then look at the coin at the elbow.",
+          "Heads means help stepped up: jump stop and pass to the corner cone spot with a chest pass off the wall or net.",
+          "Tails means no help: finish the layup.",
+          "Go 10 reps from each wing."
+        ],
+        "cues": [
+          "See it early",
+          "Jump stop",
+          "Make the play"
+        ]
+      },
+      {
+        "id": "daily-2027-01-03-3",
+        "name": "Cone-Dodge Glass Finishes",
+        "category": "FN",
+        "seconds": 240,
+        "equipment": "1 ball, 1 cone",
+        "summary": "Get around a help defender and finish high off the glass with the far hand.",
+        "steps": [
+          "Set a cone two steps outside the block as the help defender.",
+          "Start at the wing and drive hard at the cone.",
+          "Take your last dribble past the cone and gather with two hands.",
+          "Finish off the glass with the hand away from the cone.",
+          "Rotate through both wings and both hands."
         ],
         "cues": [
           "Chin the ball",
-          "Pivot strong",
-          "Feet set first"
+          "High off glass",
+          "Far hand finish"
         ]
       },
       {
-        "id": "daily-2027-01-02-3",
-        "name": "Signal Read Backdoor Cuts",
-        "category": "IQ",
-        "seconds": 240,
-        "equipment": "1 ball, partner",
-        "summary": "Read your partner's signal and pick the right cut: backdoor or pop out.",
-        "steps": [
-          "Partner stands at the top of the key with the ball. You start on the wing.",
-          "Partner points up to say the defender is overplaying you.",
-          "If they point up, plant and cut backdoor for a bounce pass layup.",
-          "If they point out, pop to the wing, catch and shoot.",
-          "Partner mixes signals. Switch roles halfway through."
-        ],
-        "cues": [
-          "Read the signal",
-          "Plant and go",
-          "Show your hands"
-        ]
-      },
-      {
-        "id": "daily-2027-01-02-4",
-        "name": "30-On Rim Run Rounds",
+        "id": "daily-2027-01-03-4",
+        "name": "Cone Weave Sprint Finishes",
         "category": "CN",
         "seconds": 240,
-        "equipment": "1 ball",
-        "summary": "Score as many layups as you can in 30 seconds, rest 30, repeat.",
+        "equipment": "1 ball, 4 cones",
+        "summary": "Weave full court with the ball, finish, and sprint back to build game legs.",
         "steps": [
-          "Start at half-court with the ball.",
-          "Speed dribble in and finish a layup.",
-          "Grab the ball, dribble back and touch half-court.",
-          "Keep going until 30 seconds are up. Count your makes.",
-          "Rest 30 seconds. Switch hands each round. Do 4 rounds."
+          "Set four cones in a zig-zag line up the floor.",
+          "Speed dribble through the cones with a crossover at each one.",
+          "Finish a layup at the far rim.",
+          "Sprint back to the start without the dribble slowing you down.",
+          "Work 40 seconds, rest 20 seconds, four rounds."
         ],
         "cues": [
-          "Sprint the ball",
-          "Finish soft",
-          "Beat your count"
+          "Push the pace",
+          "Finish strong",
+          "Sprint back"
         ]
       }
     ]

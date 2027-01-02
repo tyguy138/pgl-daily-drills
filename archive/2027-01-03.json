@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-03",
+  "name": "Handles, Reads & Finishing",
+  "summary": "Tighten your handle, read the help, then finish strong off the glass while you're tired.",
+  "drills": [
+    {
+      "id": "daily-2027-01-03-1",
+      "name": "Cone Orbit Handles",
+      "category": "BH",
+      "seconds": 180,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Circle a cone with the ball on your outside hand to build control on the move.",
+      "steps": [
+        "Set a cone at the free throw line.",
+        "Dribble a tight circle around it with your outside hand, keeping the ball low.",
+        "After two laps, cross over and circle the other way with the other hand.",
+        "Speed up each set but keep the circle tight.",
+        "Finish with one lap of in-and-outs on each side."
+      ],
+      "cues": [
+        "Ball on outside",
+        "Eyes up",
+        "Stay low"
+      ]
+    },
+    {
+      "id": "daily-2027-01-03-2",
+      "name": "Coin-Flip Help Reads",
+      "category": "IQ",
+      "seconds": 180,
+      "equipment": "1 ball, 2 cones, 1 coin",
+      "summary": "Drive, read where the help came from, and make the right play fast.",
+      "steps": [
+        "Put one cone on the block as a help defender and one in the corner as your teammate.",
+        "Flip the coin and leave it where it lands without looking.",
+        "Drive from the wing, then look at the coin at the elbow.",
+        "Heads means help stepped up: jump stop and pass to the corner cone spot with a chest pass off the wall or net.",
+        "Tails means no help: finish the layup.",
+        "Go 10 reps from each wing."
+      ],
+      "cues": [
+        "See it early",
+        "Jump stop",
+        "Make the play"
+      ]
+    },
+    {
+      "id": "daily-2027-01-03-3",
+      "name": "Cone-Dodge Glass Finishes",
+      "category": "FN",
+      "seconds": 240,
+      "equipment": "1 ball, 1 cone",
+      "summary": "Get around a help defender and finish high off the glass with the far hand.",
+      "steps": [
+        "Set a cone two steps outside the block as the help defender.",
+        "Start at the wing and drive hard at the cone.",
+        "Take your last dribble past the cone and gather with two hands.",
+        "Finish off the glass with the hand away from the cone.",
+        "Rotate through both wings and both hands."
+      ],
+      "cues": [
+        "Chin the ball",
+        "High off glass",
+        "Far hand finish"
+      ]
+    },
+    {
+      "id": "daily-2027-01-03-4",
+      "name": "Cone Weave Sprint Finishes",
+      "category": "CN",
+      "seconds": 240,
+      "equipment": "1 ball, 4 cones",
+      "summary": "Weave full court with the ball, finish, and sprint back to build game legs.",
+      "steps": [
+        "Set four cones in a zig-zag line up the floor.",
+        "Speed dribble through the cones with a crossover at each one.",
+        "Finish a layup at the far rim.",
+        "Sprint back to the start without the dribble slowing you down.",
+        "Work 40 seconds, rest 20 seconds, four rounds."
+      ],
+      "cues": [
+        "Push the pace",
+        "Finish strong",
+        "Sprint back"
+      ]
+    }
+  ]
+}
